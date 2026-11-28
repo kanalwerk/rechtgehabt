@@ -5,19 +5,19 @@
   "messages": [
    {
     "type": "text",
-    "text": "Deine Antwort gilt für Fall 014 «Paketbote flüchtet aufs Auto»."
+    "text": "Deine Antwort gilt für Fall 015 «Muss die Firma dein Homeoffice-Internet zahlen»."
    }
   ],
   "actions": [
    {
     "action": "set_field_value",
     "field_name": "fall",
-    "value": "014"
+    "value": "015"
    },
    {
     "action": "set_field_value",
     "field_name": "fall_titel",
-    "value": "Paketbote flüchtet aufs Auto"
+    "value": "Muss die Firma dein Homeoffice-Internet zahlen"
    }
   ],
   "quick_replies": []

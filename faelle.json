@@ -1047,7 +1047,7 @@
   },
   {
    "nr": "015",
-   "status": "geplant",
+   "status": "verwendet",
    "land": "AT",
    "bereich": "Arbeit",
    "thema": "Arbeit: Internet im Homeoffice",
@@ -1138,7 +1138,7 @@
      "lauf": "woche (Primärquelle gelesen)"
     }
    ],
-   "verwendet_am": null,
+   "verwendet_am": "2026-11-28",
    "geplant_fuer": "2026-11-28"
   },
   {
