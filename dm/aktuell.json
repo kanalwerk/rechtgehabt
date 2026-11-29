@@ -5,19 +5,19 @@
   "messages": [
    {
     "type": "text",
-    "text": "Deine Antwort gilt für Fall 015 «Muss die Firma dein Homeoffice-Internet zahlen»."
+    "text": "Deine Antwort gilt für Fall 016 «Kaputter Dekohase»."
    }
   ],
   "actions": [
    {
     "action": "set_field_value",
     "field_name": "fall",
-    "value": "015"
+    "value": "016"
    },
    {
     "action": "set_field_value",
     "field_name": "fall_titel",
-    "value": "Muss die Firma dein Homeoffice-Internet zahlen"
+    "value": "Kaputter Dekohase"
    }
   ],
   "quick_replies": []
