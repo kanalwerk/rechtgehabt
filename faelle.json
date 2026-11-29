@@ -1143,7 +1143,7 @@
   },
   {
    "nr": "016",
-   "status": "geplant",
+   "status": "verwendet",
    "land": "DE",
    "bereich": "Nachbarn",
    "thema": "Nachbarn: Dekohase im Hof",
@@ -1229,7 +1229,7 @@
      "lauf": "woche (Primärquelle gelesen)"
     }
    ],
-   "verwendet_am": null,
+   "verwendet_am": "2026-11-29",
    "geplant_fuer": "2026-11-29"
   },
   {
