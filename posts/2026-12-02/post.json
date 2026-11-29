@@ -15,8 +15,10 @@
   "cover": "cover.jpg",
   "nr": "019",
   "land": "DE",
-  "bild": "../../img/6778196.jpg",
-  "bild_pos": "35% 50%",
+  "bild": "../../img/3355958.jpg",
+  "bild_pos": "50% 30%",
+  "foto_y": 320,
+  "stempel_y": 820,
   "vor": "Ab vor Gericht",
   "gross": "[477 €] Rabatt – und den alten Kühlschrank behalten?",
   "stempel": "DOPPELT?!",
@@ -70,8 +72,8 @@
     ],
     "quelle": "AG München, Urteil vom 06.06.2025, 172 C 24940/24 (rechtskräftig)",
     "hinweis": "Gilt für Deutschland · Keine Rechtsberatung",
-    "bild": "../../img/6778196.jpg",
-    "bild_pos": "35% 50%"
+    "bild": "../../img/3355958.jpg",
+    "bild_pos": "50% 30%"
    }
   },
   {
@@ -79,8 +81,8 @@
    "format": "story",
    "folie": {
     "layout": "titel",
-    "bild": "../../img/6778196.jpg",
-    "bild_pos": "35% 50%",
+    "bild": "../../img/3355958.jpg",
+    "bild_pos": "50% 30%",
     "position": "unten",
     "label": "Fall 019",
     "badge": "DE",

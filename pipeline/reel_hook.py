@@ -1,7 +1,7 @@
 """Recht gehabt? – Reel mit starkem Einstieg (seit 27.11.2026, Entscheid Timo).
 
   python3 pipeline/reel_hook.py posts/<datum>/post.json <out> [--audio musik.wav]
-Liest post["reel"] mit art «hook»: nr, land, bild, bild_pos, vor, gross, stempel, zeilen [[emoji, text]], frage,
+Liest post["reel"] mit art «hook»: nr, land, bild, bild_pos, foto_y (Foto in px nach unten schieben, z. B. damit ein Gesicht ganz sichtbar ist), stempel_y (Abstand des Stempels von oben, Standard 380; Augen nie verdecken), vor, gross, stempel, zeilen [[emoji, text]], frage,
 optionen {A, B}. [eckige Klammern] im Text werden gelb markiert. Schreibt <out>/reel.mp4, cover.jpg und
 <out>/pruefung/reel_kontaktbogen.png. Ablauf: Einstieg mit Foto und Stempel (2,8 s) · Fall Zeile für Zeile
 (je 1,8 s, danach 3 s Lesezeit) · Frage mit A/B und Aufruf (4,4 s).
@@ -111,9 +111,9 @@ def seite(r, design, base):
     t1, t2 = 2.8, 2.8 + 0.1 + (n - 1) * 1.8 + 0.5 + 3.0
     ende = t2 + 4.4
     body = f"""
-<div class="s" id="s1"><div class="foto" id="foto" style="background-image:url({foto});background-position:{r.get('bild_pos', '50% 50%')}"></div>
+<div class="s" id="s1"><div class="foto" id="foto" style="top:{-300 + r.get("foto_y", 0)}px;bottom:{180 - r.get("foto_y", 0)}px;background-image:url({foto});background-position:{r.get('bild_pos', '50% 50%')}"></div>
  <div class="verlauf"></div>{kopf(f'<span class="fall">FALL {r["nr"]}</span>')}
- <div class="blitz" id="blitz"></div><div class="stempel" id="stempel" style="font-size:{78 if len(r["stempel"]) <= 10 else 64}px">{html.escape(r["stempel"])}</div>
+ <div class="blitz" id="blitz"></div><div class="stempel" id="stempel" style="top:{r.get("stempel_y", 380)}px;font-size:{78 if len(r["stempel"]) <= 10 else 64}px">{html.escape(r["stempel"])}</div>
  <div class="hook"><div class="vor">{html.escape(r.get("vor", "Ab vor Gericht"))}</div>
   <div class="gross" style="font-size:{gpx}px">{mark(r["gross"])}</div></div></div>
 <div class="s s2" id="s2">{kopf('<span class="label">DER FALL</span>')}<div class="zeilen">{zeilen}</div></div>
