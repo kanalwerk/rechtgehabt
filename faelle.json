@@ -1257,8 +1257,9 @@
    ],
    "richtig": "A",
    "bild": {
-    "pixabay": 3475656,
-    "pos": "30% 50%"
+    "pixabay": 2191104,
+    "pos": "50% 35%",
+    "story_position": "oben"
    },
    "texte": {
     "de": {
@@ -1444,8 +1445,10 @@
    ],
    "richtig": "B",
    "bild": {
-    "pixabay": 6778196,
-    "pos": "35% 50%"
+    "pixabay": 3355958,
+    "pos": "50% 30%",
+    "reel_y": 320,
+    "stempel_y": 820
    },
    "texte": {
     "de": {

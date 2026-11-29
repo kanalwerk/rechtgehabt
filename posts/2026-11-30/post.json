@@ -20,8 +20,9 @@
   "cover": "cover.jpg",
   "nr": "017",
   "land": "CH",
-  "bild": "../../img/3475656.jpg",
-  "bild_pos": "30% 50%",
+  "bild": "../../img/2191104.jpg",
+  "bild_pos": "50% 35%",
+  "foto_y": 0,
   "vor": "Ab vor Gericht",
   "gross": "[Airbnb] im Haus: Dürfen die Nachbarn es verbieten?",
   "stempel": "VERBOTEN!",
@@ -75,8 +76,8 @@
     ],
     "quelle": "Bundesgericht, Urteil vom 11.09.2026, 5A_102/2026",
     "hinweis": "Gilt für die Schweiz · Keine Rechtsberatung",
-    "bild": "../../img/3475656.jpg",
-    "bild_pos": "30% 50%"
+    "bild": "../../img/2191104.jpg",
+    "bild_pos": "50% 35%"
    }
   },
   {
@@ -84,9 +85,9 @@
    "format": "story",
    "folie": {
     "layout": "titel",
-    "bild": "../../img/3475656.jpg",
-    "bild_pos": "30% 50%",
-    "position": "unten",
+    "bild": "../../img/2191104.jpg",
+    "bild_pos": "50% 35%",
+    "position": "oben",
     "label": "Fall 017",
     "badge": "CH",
     "titel": "Airbnb im Haus: Dürfen die Nachbarn es verbieten?",

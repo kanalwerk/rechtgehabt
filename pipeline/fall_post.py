@@ -41,7 +41,7 @@ def post(f, datum):
     land, nr = f["land"], f["nr"]
     bild, pos = f"../../img/{f['bild']['pixabay']}.jpg", f["bild"]["pos"]
     opt = [{"key": k, "text": t["optionen"][k]} for k in ("A", "B")]
-    titel = {"layout": "titel", "bild": bild, "bild_pos": pos, "position": "unten", "label": f"Fall {nr}",
+    titel = {"layout": "titel", "bild": bild, "bild_pos": pos, "position": f["bild"].get("story_position", "unten"), "label": f"Fall {nr}",
              "badge": land, "titel": t["titel"], "unter": "Wie hat das Gericht entschieden?"}
     fall = {"layout": "frage", "thema": "hell", "label": "Der Fall", "badge": land, "sachverhalt": t["sachverhalt"],
             "wortmarke": False}
@@ -56,7 +56,7 @@ def post(f, datum):
     if t.get("reel"):  # seit 27.11.2026: Reel mit Einstieg, Stempel und Emojis -> pipeline/reel_hook.py
         h = t["reel"]
         reel = {"art": "hook", "datei": "reel.mp4", "cover": "cover.jpg", "nr": nr, "land": land, "bild": bild,
-                "bild_pos": pos, "vor": h.get("vor", "Ab vor Gericht"), "gross": h["gross"], "stempel": h["stempel"],
+                "bild_pos": pos, "foto_y": f["bild"].get("reel_y", 0), "stempel_y": f["bild"].get("stempel_y", 380), "vor": h.get("vor", "Ab vor Gericht"), "gross": h["gross"], "stempel": h["stempel"],
                 "zeilen": h["zeilen"], "frage": t["frage"], "optionen": t["optionen"]}
     sv_dauer = 6.6 if sum(len(s) for s in t["sachverhalt"]) > 240 else 6.0
     if not t.get("reel"):
