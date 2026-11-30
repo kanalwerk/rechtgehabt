@@ -1234,7 +1234,7 @@
   },
   {
    "nr": "017",
-   "status": "geplant",
+   "status": "verwendet",
    "land": "CH",
    "bereich": "Wohnen und Miete",
    "thema": "Wohnen: Airbnb-Verbot",
@@ -1326,7 +1326,7 @@
      "lauf": "woche (Primärquelle gelesen)"
     }
    ],
-   "verwendet_am": null,
+   "verwendet_am": "2026-11-30",
    "geplant_fuer": "2026-11-30"
   },
   {
