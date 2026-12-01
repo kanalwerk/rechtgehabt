@@ -72,6 +72,15 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#18213A;font-fam
 .grichtig .k{color:#fff}
 .gtext{font-weight:700;font-size:48px;line-height:1.15}
 .gfrage{margin-top:26px;font-weight:700;font-size:44px;color:#5A6378}
+.s4k{background:#18213A;color:#fff}
+.akopf{position:absolute;left:80px;right:80px;top:150px}
+.alabel{font-weight:900;font-size:48px;letter-spacing:.14em;color:#FFD34D}
+.atitel{margin-top:10px;font-family:'Source Serif 4';font-weight:900;font-size:120px;line-height:1;letter-spacing:-.03em}
+.karte{position:absolute;left:70px;width:940px;top:400px;border-radius:30px;overflow:hidden;box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.karte img{display:block;width:100%}
+.folgek{position:absolute;left:50px;right:50px;top:1300px;background:#C8372D;color:#fff;border-radius:32px;padding:46px 50px;box-shadow:0 -20px 60px rgba(0,0,0,.5)}
+.folgek .folge1{font-size:92px}.folgek .folge1 b{color:#fff;display:block}
+.folgek .folge2{color:#FFE7E3;font-size:44px}
 .folge{position:absolute;left:80px;right:150px;top:1180px;background:#18213A;color:#fff;border-radius:28px;padding:40px 40px}
 .folge1{font-family:'Source Serif 4';font-weight:900;font-size:66px;line-height:1.05}
 .folge1 b{color:#FFD34D}
@@ -99,8 +108,12 @@ window.render=function(t){
   $('oa').style.opacity=a;$('oa').style.transform=`translateX(${(1-a)*-160}px)`;
   $('ob').style.opacity=b;$('ob').style.transform=`translateX(${(1-b)*160}px)`;
   $('cta').style.opacity=ease(ein(t,T2+1.6,0.45));
-  const g=ease(ein(t,END,0.4));$('g').style.opacity=g;$('g').style.transform=`translateY(${(1-g)*40}px)`;
-  const fo=ease(ein(t,END+0.9,0.45));$('folge').style.opacity=fo;$('folge').style.transform=`scale(${0.94+0.06*fo})`;
+  const g=ease(ein(t,END,0.4));
+  if($('karte')){const k=ease(ein(t,END+0.15,0.5));$('g').style.opacity=g;$('g').style.transform=`scale(${1.15-0.15*g})`;
+    $('karte').style.opacity=k;$('karte').style.transform=`translateY(${(1-k)*500}px) rotate(${(1-k)*4}deg)`;
+    const fo=ease(ein(t,END+1.3,0.4));$('folge').style.opacity=fo>0?1:0;$('folge').style.transform=`translateY(${(1-fo)*700}px)`;}
+  else{$('g').style.opacity=g;$('g').style.transform=`translateY(${(1-g)*40}px)`;
+    const fo=ease(ein(t,END+0.9,0.45));$('folge').style.opacity=fo;$('folge').style.transform=`scale(${0.94+0.06*fo})`;}
   $('bar').style.width=(100*(1-cl((t-(T2+1.6))/(END-T2-1.6))))+'%';
 };
 const fr=$('frage'),op=document.querySelector('.opts');op.style.top=(fr.offsetTop+fr.offsetHeight+70)+'px';
@@ -125,12 +138,26 @@ def seite(r, design, base):
     t1, t2 = 2.8, 2.8 + 0.1 + (n - 1) * 1.8 + 0.5 + 3.0
     ende = t2 + 4.4
     g = r.get("gestern")
+    karte = BASIS / "karten" / str(g["nr"]) / "aufloesung.png" if g else None
+    if karte and karte.exists():
+        b64 = base64.b64encode(karte.read_bytes()).decode()
+        s4 = (f'<div class="s s4k" id="s4"><div class="akopf" id="g"><div class="alabel">AUFLÖSUNG VON GESTERN</div>'
+              f'<div class="atitel">Fall {g["nr"]}</div></div>'
+              f'<div class="karte" id="karte"><img src="data:image/png;base64,{b64}"></div>'
+              f'<div class="folgek" id="folge"><div class="folge1">Folge<b>@rechtgehabt</b></div>'
+              f'<div class="folge2">Jeden Abend ein neuer echter Fall – und morgen die Auflösung von heute.</div></div></div>')
+    else:
+        s4 = None
     if g:
         gestern_html = (f'<div class="g" id="g"><div class="glabel">FALL {g["nr"]}</div><div class="gtitel">{html.escape(g["titel"])}</div>'
                         f'<div class="grichtig"><span class="k" style="background:{"#2457C5" if g["richtig"] == "A" else "#D9822B"}">{g["richtig"]}</span>'
                         f'<span class="gtext">{html.escape(g["text"])}</span></div><div class="gfrage">Hättest du recht gehabt?</div></div>')
     else:
         gestern_html = '<div class="g" id="g"><div class="gtitel">Jeden Tag ein echtes Urteil aus DE · AT · CH.</div><div class="gfrage">Wie oft liegst du richtig?</div></div>'
+    if not s4:
+        s4 = (f'<div class="s s4" id="s4">{kopf(chr(60) + "span class=\"label\">" + ("GESTERN" if g else "RECHT GEHABT?") + "</span>")}{gestern_html}'
+              '<div class="folge" id="folge"><div class="folge1">Folge <b>@rechtgehabt</b></div>'
+              '<div class="folge2">Jeden Abend um 18:15 ein neuer echter Fall – und die Auflösung von heute.</div></div></div>')
     body = f"""
 <div class="s" id="s1"><div class="foto" id="foto" style="top:{-300 + r.get("foto_y", 0)}px;bottom:{180 - r.get("foto_y", 0)}px;background-image:url({foto});background-position:{r.get('bild_pos', '50% 50%')}"></div>
  <div class="verlauf"></div>{kopf(f'<span class="fall">FALL {r["nr"]}</span>')}
@@ -145,11 +172,9 @@ def seite(r, design, base):
   <div class="o" id="ob"><span class="k" style="background:#D9822B">B</span><span class="ot">{html.escape(r["optionen"]["B"])}</span></div>
   <div class="cta" id="cta"><div class="cta1">Kommentiere <b>A</b> oder <b>B</b> 👇</div>
    <div class="balken"><i id="bar"></i></div><div class="cta2">Auflösung sofort per DM – oder morgen hier.</div></div></div></div>
-<div class="s s4" id="s4">{kopf('<span class="label">' + ('GESTERN' if g else 'RECHT GEHABT?') + '</span>')}{gestern_html}
- <div class="folge" id="folge"><div class="folge1">Folge <b>@rechtgehabt</b></div>
-  <div class="folge2">Jeden Abend um 18:15 ein neuer echter Fall – und die Auflösung von heute.</div></div></div>"""
+{s4}"""
     js = f"const T1={t1},T2={t2:.2f},END={ende:.2f};const ZEILEN={json.dumps([f'z{i}' for i in range(n)])};" + JS
-    return f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}<script>{js}</script></body></html>', ende + 3.4
+    return f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}<script>{js}</script></body></html>', ende + 4.0
 
 
 def main(a):
