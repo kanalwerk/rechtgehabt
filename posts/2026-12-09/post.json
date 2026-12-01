@@ -1,0 +1,140 @@
+{
+ "datum": "2026-12-09",
+ "thema": "Wohnen: Drohne über dem Dach",
+ "land": "DE",
+ "quellen": [
+  {
+   "titel": "AG München, Pressemitteilung 4/2026",
+   "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/amtsgerichte/muenchen/presse/2026/4.php",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "026",
+  "land": "DE",
+  "bild": "../../img/7142035.jpg",
+  "bild_pos": "50% 50%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "Eine [Drohne] mit Kamera fliegt über deine Wohnung?",
+  "stempel": "SPIONAGE?!",
+  "zeilen": [
+   [
+    "🏠",
+    "Eine Baufirma will das Dach eines Münchner Hauses vermessen."
+   ],
+   [
+    "🚁",
+    "Dafür soll eine [Drohne mit Kamera] über das Dach fliegen."
+   ],
+   [
+    "😠",
+    "Der Mann in der Dachwohnung will das [verbieten] lassen."
+   ]
+  ],
+  "frage": "Darf die Drohne fliegen?",
+  "optionen": {
+   "A": "Ja, die Firma darf das Dach filmen.",
+   "B": "Nein, das verletzt seine Privatsphäre."
+  },
+  "gestern": {
+   "nr": "020",
+   "titel": "Verbotener Hundetyp",
+   "richtig": "B",
+   "text": "Nein, er muss aus dem Kanton weg."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "DE",
+    "label": "Auflösung · Fall 026",
+    "ergebnis": {
+     "key": "A",
+     "text": "Richtig: Ja, sie darf fliegen."
+    },
+    "headline": "Die Drohne darf das Dach vermessen",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Das Gericht lehnt das Verbot ab. Die Baufirma darf die Drohne fliegen lassen."
+     ],
+     [
+      "Warum",
+      "Der Flug dauert nur wenige Minuten und wurde angekündigt. Ein Gerüst und Leute auf dem Dach wären ein stärkerer Eingriff."
+     ],
+     [
+      "Gut zu wissen",
+      "Die Firma hatte zugesagt, erkennbare Personen auf den Aufnahmen unkenntlich zu machen."
+     ]
+    ],
+    "quelle": "AG München, Beschluss vom 05.01.2026, 222 C 2/26 (rechtskräftig)",
+    "hinweis": "Gilt für Deutschland · Keine Rechtsberatung",
+    "bild": "../../img/7142035.jpg",
+    "bild_pos": "50% 50%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/7142035.jpg",
+    "bild_pos": "50% 50%",
+    "position": "unten",
+    "label": "Fall 026",
+    "badge": "DE",
+    "titel": "Drohne über dem Dach: Darf sie fliegen?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 026",
+    "badge": "DE",
+    "sachverhalt": [
+     "Eine Baufirma will das Dach eines Münchner Hauses für eine Sanierung vermessen.",
+     "Dafür soll eine Drohne mit Kamera über das Dach fliegen. Ein Aushang im Hausflur kündigt den Flug an.",
+     "Der Besitzer der Dachgeschosswohnung will das vor Gericht verbieten lassen."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 026",
+    "badge": "DE",
+    "frage": "Darf die Drohne fliegen?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, die Firma darf das Dach filmen."
+     },
+     {
+      "key": "B",
+      "text": "Nein, das verletzt seine Privatsphäre."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Drohne über dem Dach – darf die Drohne fliegen?\nA: Ja, die Firma darf das Dach filmen.\nB: Nein, das verletzt seine Privatsphäre.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nWohnst du unterm Dach? Schick's weiter.\n\nFall 026: AG München, Beschluss vom 05.01.2026, 222 C 2/26 (rechtskräftig) · Gilt für Deutschland · Keine Rechtsberatung · Mit KI erstellt\n#drohne #wohnen #deutschland #urteil"
+}

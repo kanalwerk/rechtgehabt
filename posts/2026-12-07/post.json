@@ -1,0 +1,140 @@
+{
+ "datum": "2026-12-07",
+ "thema": "Auto: Gebrauchtwagen verliert Öl",
+ "land": "AT",
+ "quellen": [
+  {
+   "titel": "OGH, Entscheidung 3 Ob 122/26a",
+   "url": "https://www.ogh.gv.at/entscheidungen/entscheidungen-ogh/oelverlust-eines-gebrauchten-fahrzeugs-fuehrt-nicht-zwangslaeufig-zur-aufhebung-des-kaufvertrags/",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "025",
+  "land": "AT",
+  "bild": "../../img/274175.jpg",
+  "bild_pos": "65% 40%",
+  "foto_y": 0,
+  "stempel_y": 760,
+  "vor": "Ab vor Gericht",
+  "gross": "Auto [verliert Öl] – Geld zurück?",
+  "stempel": "ÖL-ALARM!",
+  "zeilen": [
+   [
+    "🚗",
+    "Ein Mann kauft beim Händler einen Gebrauchtwagen, «genügend fahrbereit»."
+   ],
+   [
+    "🛢️",
+    "Nach der Übergabe verliert das Auto Öl – es ist [nicht verkehrssicher]."
+   ],
+   [
+    "😤",
+    "Der Händler will reparieren. Der Käufer will [sein Geld zurück]."
+   ]
+  ],
+  "frage": "Muss er das Auto behalten?",
+  "optionen": {
+   "A": "Ja, der Händler darf es reparieren.",
+   "B": "Nein, er bekommt sein Geld zurück."
+  },
+  "gestern": {
+   "nr": "024",
+   "titel": "Unbestellte Gartenarbeit",
+   "richtig": "B",
+   "text": "Nein, er hat nichts bestellt."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "AT",
+    "label": "Auflösung · Fall 025",
+    "ergebnis": {
+     "key": "A",
+     "text": "Richtig: Ja, es wird repariert."
+    },
+    "headline": "Ölverlust: Reparatur statt Geld zurück",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Der OGH gibt dem Händler recht. Der Käufer kann den Kauf nicht rückgängig machen."
+     ],
+     [
+      "Warum",
+      "Ein Mangel, der die Sicherheit betrifft, reicht allein nicht. Lässt er sich im Verhältnis zum Kaufpreis günstig beheben, wird zuerst repariert."
+     ],
+     [
+      "Gut zu wissen",
+      "Der OGH stützt sich auf ein Urteil des EuGH. Entscheidend ist immer eine Abwägung im Einzelfall."
+     ]
+    ],
+    "quelle": "OGH, Entscheidung vom 20.07.2026, 3 Ob 122/26a",
+    "hinweis": "Gilt für Österreich · Keine Rechtsberatung",
+    "bild": "../../img/274175.jpg",
+    "bild_pos": "65% 40%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/274175.jpg",
+    "bild_pos": "65% 40%",
+    "position": "unten",
+    "label": "Fall 025",
+    "badge": "AT",
+    "titel": "Auto verliert Öl: Geld zurück?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 025",
+    "badge": "AT",
+    "sachverhalt": [
+     "Ein Mann kauft bei einem Händler einen Gebrauchtwagen, laut Händler «genügend fahrbereit».",
+     "Nach der Übergabe verliert das Auto Öl und ist so nicht mehr verkehrssicher.",
+     "Der Händler will den Schaden günstig reparieren. Der Käufer will den Kauf rückgängig machen."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 025",
+    "badge": "AT",
+    "frage": "Muss er das Auto behalten?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, der Händler darf es reparieren."
+     },
+     {
+      "key": "B",
+      "text": "Nein, er bekommt sein Geld zurück."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Auto verliert Öl – muss er das Auto behalten?\nA: Ja, der Händler darf es reparieren.\nB: Nein, er bekommt sein Geld zurück.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nWillst du bald ein Auto kaufen? Schick's weiter.\n\nFall 025: OGH, Entscheidung vom 20.07.2026, 3 Ob 122/26a · Gilt für Österreich · Keine Rechtsberatung · Mit KI erstellt\n#auto #gebrauchtwagen #österreich #urteil"
+}

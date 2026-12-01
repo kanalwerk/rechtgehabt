@@ -1,5 +1,5 @@
 {
- "naechste_nr": 21,
+ "naechste_nr": 27,
  "faelle": [
   {
    "nr": "001",
@@ -1520,7 +1520,7 @@
   },
   {
    "nr": "020",
-   "status": "vorrat",
+   "status": "geplant",
    "land": "CH",
    "bereich": "Tiere",
    "thema": "Tiere: Verbotener Rassetyp",
@@ -1543,8 +1543,8 @@
    ],
    "richtig": "B",
    "bild": {
-    "pixabay": 4071702,
-    "pos": "45% 50%"
+    "pixabay": 7185274,
+    "pos": "50% 30%"
    },
    "texte": {
     "de": {
@@ -1584,7 +1584,25 @@
       "#schweiz",
       "#urteil",
       "#rechtgehabt"
-     ]
+     ],
+     "reel": {
+      "gross": "Sein Hund ist [nie aufgefallen] – trotzdem muss er weg?",
+      "stempel": "MUSS WEG?!",
+      "zeilen": [
+       [
+        "🐕",
+        "Ein Mann lebt mit seinem Mischlingshund im Kanton Zürich."
+       ],
+       [
+        "🩺",
+        "Ein Amtstierarzt sagt: Das Tier ist ein [verbotener Rassetyp]."
+       ],
+       [
+        "🥺",
+        "Der Hund ist nie aufgefallen. Der Halter will ihn mit Maulkorb behalten."
+       ]
+      ]
+     }
     }
    },
    "geprueft": [
@@ -1593,7 +1611,570 @@
      "lauf": "woche (Primärquelle gelesen)"
     }
    ],
-   "verwendet_am": null
+   "verwendet_am": null,
+   "gefuehl": "Mitleid",
+   "geplant_fuer": "2026-12-08"
+  },
+  {
+   "nr": "021",
+   "status": "geplant",
+   "land": "DE",
+   "bereich": "Reisen",
+   "thema": "Reisen: Ausweis vor Kreuzfahrt gestohlen",
+   "gericht": "AG München",
+   "datum": "2025-01-28",
+   "aktenzeichen": "172 C 24667/24",
+   "rechtskraft": "rechtskräftig",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "AG München, Pressemitteilung 17/2026",
+     "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/amtsgerichte/muenchen/presse/2026/17.php",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "B",
+   "bild": {
+    "pixabay": 5951730,
+    "pos": "50% 35%"
+   },
+   "gefuehl": "Mitleid",
+   "texte": {
+    "de": {
+     "titel": "Ausweis geklaut: Geld zurück für die Kreuzfahrt?",
+     "sachverhalt": [
+      "Ein Ehepaar bucht eine Ostsee-Kreuzfahrt ab Kopenhagen für 2590 Euro.",
+      "Am Tag vor der Abfahrt wird der Frau der Personalausweis gestohlen.",
+      "Trotz Verlustmeldung der Polizei lässt die Reederei sie nicht an Bord. Das Paar fährt heim."
+     ],
+     "frage": "Bekommt das Paar die 2590 € zurück?",
+     "optionen": {
+      "A": "Ja, der Ausweis wurde ja gestohlen.",
+      "B": "Nein, nur einen kleinen Teil."
+     },
+     "ergebnis": "Richtig: Nein, nur 277,50 Euro.",
+     "headline": "Ausweis weg: Reise trotzdem bezahlt",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Die Reederei muss nur 277,50 Euro erstatten. Den Rest bekommt das Paar nicht zurück."
+      ],
+      [
+       "Warum",
+       "Für den Ausweis ist jeder Reisende selbst verantwortlich. Ein Diebstahl erlaubt keine kostenlose Absage."
+      ],
+      [
+       "Gut zu wissen",
+       "Eine Verlustmeldung der Polizei ersetzt den Ausweis an Bord nicht."
+      ]
+     ],
+     "quelle": "AG München, Urteil vom 28.01.2025, 172 C 24667/24 (rechtskräftig)",
+     "gilt": "Gilt für Deutschland",
+     "teilen": "Machst du bald eine Kreuzfahrt? Schick's weiter.",
+     "hashtags": [
+      "#reiserecht",
+      "#kreuzfahrt",
+      "#deutschland",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "[2590 €] weg, weil der Ausweis geklaut wurde?",
+      "stempel": "GEKLAUT!",
+      "zeilen": [
+       [
+        "🛳️",
+        "Ein Ehepaar bucht eine Kreuzfahrt ab Kopenhagen für [2590 Euro]."
+       ],
+       [
+        "🪪",
+        "Am Tag vor der Abfahrt wird der Frau der [Ausweis gestohlen]."
+       ],
+       [
+        "🚫",
+        "Die Reederei lässt sie nicht an Bord – trotz Verlustmeldung der Polizei."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-01",
+     "lauf": "woche (Primärquelle gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-03"
+  },
+  {
+   "nr": "022",
+   "status": "geplant",
+   "land": "AT",
+   "bereich": "Versicherung",
+   "thema": "Versicherung: Bergführer stürzt in Schlucht",
+   "gericht": "OGH",
+   "datum": "2026-10-19",
+   "aktenzeichen": "7 Ob 121/26h",
+   "rechtskraft": "Höchstgericht",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "OGH, Entscheidung 7 Ob 121/26h",
+     "url": "https://www.ogh.gv.at/entscheidungen/entscheidungen-ogh/keine-unfallversicherungsschutz-des-gestuerzten-bergfuehrers-bei-sanierungsarbeiten-in-einer-schlucht/",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "A",
+   "bild": {
+    "pixabay": 60030,
+    "pos": "50% 40%"
+   },
+   "gefuehl": "Mitleid",
+   "texte": {
+    "de": {
+     "titel": "Sturz in der Schlucht: Darf die Versicherung ablehnen?",
+     "sachverhalt": [
+      "Ein Bergführer hat eine Unfallversicherung für Berg- und Schluchtenführer.",
+      "Für einen Tourismusverband saniert er einen künstlichen Wasserfall in einer Schlucht, den er selbst angelegt hat.",
+      "Dabei stürzt er und verletzt sich. Er verlangt 35.000 Euro von der Versicherung."
+     ],
+     "frage": "Darf die Versicherung die Zahlung verweigern?",
+     "optionen": {
+      "A": "Ja, diese Arbeit war nicht versichert.",
+      "B": "Nein, er ist ja als Bergführer versichert."
+     },
+     "ergebnis": "Richtig: Ja, sie muss nicht zahlen.",
+     "headline": "Bauarbeit in der Schlucht ist keine Bergtour",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Der Bergführer verliert. Der OGH weist seine Revision zurück, die Versicherung muss die 35.000 Euro nicht zahlen."
+      ],
+      [
+       "Warum",
+       "Versichert waren laut Vertrag ausschliesslich Bergfahrten und Schluchtentouren. Andere bezahlte Arbeiten waren ausdrücklich ausgenommen."
+      ],
+      [
+       "Gut zu wissen",
+       "Wer neben dem Hauptberuf Aufträge annimmt, sollte prüfen, ob die Versicherung diese Arbeit auch abdeckt."
+      ]
+     ],
+     "quelle": "OGH, Beschluss vom 19.10.2026, 7 Ob 121/26h",
+     "gilt": "Gilt für Österreich",
+     "teilen": "Kennst du jemanden, der in den Bergen arbeitet? Schick's weiter.",
+     "hashtags": [
+      "#bergführer",
+      "#versicherung",
+      "#österreich",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Sturz in der Schlucht – und die Versicherung zahlt [nichts]?",
+      "stempel": "ABGESTÜRZT!",
+      "zeilen": [
+       [
+        "🧗",
+        "Ein Bergführer ist extra für Berg- und Schluchtentouren versichert."
+       ],
+       [
+        "💦",
+        "Für einen Tourismusverband repariert er einen [künstlichen Wasserfall] in einer Schlucht."
+       ],
+       [
+        "🚑",
+        "Er stürzt, ist verletzt und will [35.000 Euro] von der Versicherung."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-01",
+     "lauf": "woche (Primärquelle gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-04"
+  },
+  {
+   "nr": "023",
+   "status": "geplant",
+   "land": "CH",
+   "bereich": "Nachbarn und Bauen",
+   "thema": "Bauen: Plastikgarten mit Drahtseilen",
+   "gericht": "Bundesgericht",
+   "datum": "2026-07-23",
+   "aktenzeichen": "1C_417/2025",
+   "rechtskraft": "Höchstgericht",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "Bundesgericht 1C_417/2025",
+     "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza://23-07-2026-1C_417-2025&lang=de&type=show_document",
+     "art": "primaer"
+    },
+    {
+     "titel": "Beobachter",
+     "url": "https://www.beobachter.ch/gesetze-recht/justiz/berner-heimwerker-baut-plastikgarten-dann-kommt-der-nachbar-960091",
+     "art": "hinweis"
+    }
+   ],
+   "richtig": "A",
+   "bild": {
+    "pixabay": 75218,
+    "pos": "50% 0%",
+    "reel_y": 300,
+    "stempel_y": 600,
+    "story_position": "unten"
+   },
+   "gefuehl": "Schadenfreude",
+   "texte": {
+    "de": {
+     "titel": "Plastikgarten: Muss er zurückbauen?",
+     "sachverhalt": [
+      "Ein Hausbesitzer in Wohlen bei Bern spannt auf seiner Terrasse dünne Drahtseile statt eines Geländers.",
+      "Im Garten verlegt er Kunstrasen, stellt Plastikpflanzen auf und baut einen Sichtschutz aus Sonnensegeln.",
+      "Der Nachbar fotografiert alles und schickt es der Gemeinde. Die Baupolizei verlangt den Rückbau."
+     ],
+     "frage": "Muss er zurückbauen?",
+     "optionen": {
+      "A": "Ja, das Plastik-Paradies muss weg.",
+      "B": "Nein, das steht schon zu lange."
+     },
+     "ergebnis": "Richtig: Ja, er muss zurückbauen.",
+     "headline": "Das Plastik-Paradies muss weg",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Das Bundesgericht weist die Beschwerde ab. Er muss den bewilligten Zustand herstellen und 4000 Franken Gerichtskosten zahlen."
+      ],
+      [
+       "Warum",
+       "Er ist bewusst von der Baubewilligung abgewichen. Beim Geländer geht es zudem um die Sicherheit, auch für spätere Bewohner."
+      ],
+      [
+       "Gut zu wissen",
+       "Nach fünf Jahren ist ein Rückbau in Bern nur ausgeschlossen, wenn der Bauherr beweist, dass die Gemeinde davon wusste."
+      ]
+     ],
+     "quelle": "Bundesgericht, Urteil vom 23.07.2026, 1C_417/2025",
+     "gilt": "Gilt für die Schweiz",
+     "teilen": "Hast du auch so einen Nachbarn? Schick's weiter.",
+     "hashtags": [
+      "#nachbarn",
+      "#garten",
+      "#schweiz",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Kunstrasen, Plastikpflanzen – und der [Nachbar] schaut zu",
+      "stempel": "ALLES PLASTIK!",
+      "zeilen": [
+       [
+        "🌵",
+        "Ein Berner baut sich ein Paradies aus [Kunstrasen] und Plastikpflanzen."
+       ],
+       [
+        "🪢",
+        "Statt eines Geländers spannt er auf der Terrasse dünne Drahtseile."
+       ],
+       [
+        "📸",
+        "Der Nachbar fotografiert alles und schickt es der Gemeinde."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-01",
+     "lauf": "woche (Primärquelle gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-05"
+  },
+  {
+   "nr": "024",
+   "status": "geplant",
+   "land": "DE",
+   "bereich": "Einkaufen und Verträge",
+   "thema": "Verträge: Unbestellte Gartenarbeit",
+   "gericht": "AG München",
+   "datum": "2025-08-05",
+   "aktenzeichen": "172 C 28655/24",
+   "rechtskraft": "rechtskräftig",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "AG München, Pressemitteilung 6/2026",
+     "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/amtsgerichte/muenchen/presse/2026/6.php",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "B",
+   "bild": {
+    "pixabay": 7216044,
+    "pos": "50% 40%"
+   },
+   "gefuehl": "Empörung",
+   "texte": {
+    "de": {
+     "titel": "Unbestellte Gartenarbeit: Muss er zahlen?",
+     "sachverhalt": [
+      "Zwei Nachbarn kaufen im Gartencenter Pflanzen für ihre gemeinsame Grenze und erhalten den Kontakt eines Gartenbaubetriebs.",
+      "Ein Mitarbeiter schaut sich unangekündigt den Garten an. Später pflanzt der Betrieb alles ein.",
+      "Dann kommt die Rechnung über 3874,16 Euro. Der Nachbar sagt, er habe nie einen Auftrag erteilt."
+     ],
+     "frage": "Muss er die 3874 € zahlen?",
+     "optionen": {
+      "A": "Ja, die Pflanzen sind ja gesetzt.",
+      "B": "Nein, er hat nichts bestellt."
+     },
+     "ergebnis": "Richtig: Nein, er zahlt nichts.",
+     "headline": "Keine Bestellung, keine Rechnung",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Das Gericht weist die Klage des Gartenbaubetriebs ab. Der Nachbar muss nichts zahlen."
+      ],
+      [
+       "Warum",
+       "Im Gartencenter wurden nur Pflanzen gekauft. Ein Auftrag zum Einpflanzen kam nie zustande, und das wusste auch der Betrieb."
+      ],
+      [
+       "Gut zu wissen",
+       "Wer ungefragt eine Leistung erbringt, kann dafür in der Regel nichts verlangen."
+      ]
+     ],
+     "quelle": "AG München, Urteil vom 05.08.2025, 172 C 28655/24 (rechtskräftig)",
+     "gilt": "Gilt für Deutschland",
+     "teilen": "Hast du einen Garten? Schick's weiter.",
+     "hashtags": [
+      "#garten",
+      "#verbraucherrecht",
+      "#deutschland",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "[3874 €] für Gartenarbeit, die niemand bestellt hat?",
+      "stempel": "ABZOCKE?!",
+      "zeilen": [
+       [
+        "🌱",
+        "Zwei Nachbarn kaufen im Gartencenter Pflanzen für ihre Grenze."
+       ],
+       [
+        "👷",
+        "Ein Gartenbaubetrieb taucht auf und [pflanzt alles ein]."
+       ],
+       [
+        "🧾",
+        "Dann kommt die Rechnung: [3874 Euro]. Der Nachbar: «Ich habe nichts bestellt!»"
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-01",
+     "lauf": "woche (Primärquelle gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-06"
+  },
+  {
+   "nr": "025",
+   "status": "geplant",
+   "land": "AT",
+   "bereich": "Auto und Verkehr",
+   "thema": "Auto: Gebrauchtwagen verliert Öl",
+   "gericht": "OGH",
+   "datum": "2026-07-20",
+   "aktenzeichen": "3 Ob 122/26a",
+   "rechtskraft": "Höchstgericht",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "OGH, Entscheidung 3 Ob 122/26a",
+     "url": "https://www.ogh.gv.at/entscheidungen/entscheidungen-ogh/oelverlust-eines-gebrauchten-fahrzeugs-fuehrt-nicht-zwangslaeufig-zur-aufhebung-des-kaufvertrags/",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "A",
+   "bild": {
+    "pixabay": 274175,
+    "pos": "65% 40%",
+    "stempel_y": 760
+   },
+   "gefuehl": "Wut",
+   "texte": {
+    "de": {
+     "titel": "Auto verliert Öl: Geld zurück?",
+     "sachverhalt": [
+      "Ein Mann kauft bei einem Händler einen Gebrauchtwagen, laut Händler «genügend fahrbereit».",
+      "Nach der Übergabe verliert das Auto Öl und ist so nicht mehr verkehrssicher.",
+      "Der Händler will den Schaden günstig reparieren. Der Käufer will den Kauf rückgängig machen."
+     ],
+     "frage": "Muss er das Auto behalten?",
+     "optionen": {
+      "A": "Ja, der Händler darf es reparieren.",
+      "B": "Nein, er bekommt sein Geld zurück."
+     },
+     "ergebnis": "Richtig: Ja, es wird repariert.",
+     "headline": "Ölverlust: Reparatur statt Geld zurück",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Der OGH gibt dem Händler recht. Der Käufer kann den Kauf nicht rückgängig machen."
+      ],
+      [
+       "Warum",
+       "Ein Mangel, der die Sicherheit betrifft, reicht allein nicht. Lässt er sich im Verhältnis zum Kaufpreis günstig beheben, wird zuerst repariert."
+      ],
+      [
+       "Gut zu wissen",
+       "Der OGH stützt sich auf ein Urteil des EuGH. Entscheidend ist immer eine Abwägung im Einzelfall."
+      ]
+     ],
+     "quelle": "OGH, Entscheidung vom 20.07.2026, 3 Ob 122/26a",
+     "gilt": "Gilt für Österreich",
+     "teilen": "Willst du bald ein Auto kaufen? Schick's weiter.",
+     "hashtags": [
+      "#auto",
+      "#gebrauchtwagen",
+      "#österreich",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Auto [verliert Öl] – Geld zurück?",
+      "stempel": "ÖL-ALARM!",
+      "zeilen": [
+       [
+        "🚗",
+        "Ein Mann kauft beim Händler einen Gebrauchtwagen, «genügend fahrbereit»."
+       ],
+       [
+        "🛢️",
+        "Nach der Übergabe verliert das Auto Öl – es ist [nicht verkehrssicher]."
+       ],
+       [
+        "😤",
+        "Der Händler will reparieren. Der Käufer will [sein Geld zurück]."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-01",
+     "lauf": "woche (Primärquelle gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-07"
+  },
+  {
+   "nr": "026",
+   "status": "geplant",
+   "land": "DE",
+   "bereich": "Wohnen",
+   "thema": "Wohnen: Drohne über dem Dach",
+   "gericht": "AG München",
+   "datum": "2026-01-05",
+   "aktenzeichen": "222 C 2/26",
+   "rechtskraft": "rechtskräftig",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "AG München, Pressemitteilung 4/2026",
+     "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/amtsgerichte/muenchen/presse/2026/4.php",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "A",
+   "bild": {
+    "pixabay": 7142035,
+    "pos": "50% 50%"
+   },
+   "gefuehl": "Empörung",
+   "texte": {
+    "de": {
+     "titel": "Drohne über dem Dach: Darf sie fliegen?",
+     "sachverhalt": [
+      "Eine Baufirma will das Dach eines Münchner Hauses für eine Sanierung vermessen.",
+      "Dafür soll eine Drohne mit Kamera über das Dach fliegen. Ein Aushang im Hausflur kündigt den Flug an.",
+      "Der Besitzer der Dachgeschosswohnung will das vor Gericht verbieten lassen."
+     ],
+     "frage": "Darf die Drohne fliegen?",
+     "optionen": {
+      "A": "Ja, die Firma darf das Dach filmen.",
+      "B": "Nein, das verletzt seine Privatsphäre."
+     },
+     "ergebnis": "Richtig: Ja, sie darf fliegen.",
+     "headline": "Die Drohne darf das Dach vermessen",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Das Gericht lehnt das Verbot ab. Die Baufirma darf die Drohne fliegen lassen."
+      ],
+      [
+       "Warum",
+       "Der Flug dauert nur wenige Minuten und wurde angekündigt. Ein Gerüst und Leute auf dem Dach wären ein stärkerer Eingriff."
+      ],
+      [
+       "Gut zu wissen",
+       "Die Firma hatte zugesagt, erkennbare Personen auf den Aufnahmen unkenntlich zu machen."
+      ]
+     ],
+     "quelle": "AG München, Beschluss vom 05.01.2026, 222 C 2/26 (rechtskräftig)",
+     "gilt": "Gilt für Deutschland",
+     "teilen": "Wohnst du unterm Dach? Schick's weiter.",
+     "hashtags": [
+      "#drohne",
+      "#wohnen",
+      "#deutschland",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Eine [Drohne] mit Kamera fliegt über deine Wohnung?",
+      "stempel": "SPIONAGE?!",
+      "zeilen": [
+       [
+        "🏠",
+        "Eine Baufirma will das Dach eines Münchner Hauses vermessen."
+       ],
+       [
+        "🚁",
+        "Dafür soll eine [Drohne mit Kamera] über das Dach fliegen."
+       ],
+       [
+        "😠",
+        "Der Mann in der Dachwohnung will das [verbieten] lassen."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-01",
+     "lauf": "woche (Primärquelle gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-09"
   }
  ]
 }

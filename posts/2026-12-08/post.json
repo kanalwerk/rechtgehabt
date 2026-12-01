@@ -1,0 +1,145 @@
+{
+ "datum": "2026-12-08",
+ "thema": "Tiere: Verbotener Rassetyp",
+ "land": "CH",
+ "quellen": [
+  {
+   "titel": "Bundesgericht 2C_436/2023",
+   "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza://14-10-2025-2C_436-2023&lang=de&type=show_document",
+   "art": "primaer"
+  },
+  {
+   "titel": "Beobachter",
+   "url": "https://www.beobachter.ch/gesetze-recht/bundesgericht-trennt-hund-und-herrchen-895968",
+   "art": "hinweis"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "020",
+  "land": "CH",
+  "bild": "../../img/7185274.jpg",
+  "bild_pos": "50% 30%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "Sein Hund ist [nie aufgefallen] – trotzdem muss er weg?",
+  "stempel": "MUSS WEG?!",
+  "zeilen": [
+   [
+    "🐕",
+    "Ein Mann lebt mit seinem Mischlingshund im Kanton Zürich."
+   ],
+   [
+    "🩺",
+    "Ein Amtstierarzt sagt: Das Tier ist ein [verbotener Rassetyp]."
+   ],
+   [
+    "🥺",
+    "Der Hund ist nie aufgefallen. Der Halter will ihn mit Maulkorb behalten."
+   ]
+  ],
+  "frage": "Darf der Hund in Zürich bleiben?",
+  "optionen": {
+   "A": "Ja, mit Maulkorb und Leine.",
+   "B": "Nein, er muss aus dem Kanton weg."
+  },
+  "gestern": {
+   "nr": "025",
+   "titel": "Auto verliert Öl",
+   "richtig": "A",
+   "text": "Ja, der Händler darf es reparieren."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "CH",
+    "label": "Auflösung · Fall 020",
+    "ergebnis": {
+     "key": "B",
+     "text": "Richtig: Nein, er muss weg."
+    },
+    "headline": "Verbotener Rassetyp: Maulkorb reicht nicht",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Das Bundesgericht weist die Beschwerde ab. Der Hund muss in einen anderen Kanton, oder der Halter zieht mit ihm weg."
+     ],
+     [
+      "Warum",
+      "Zürich verbietet bestimmte Rassetypen ganz. Maulkorb und Leine würden dieses Ziel des Gesetzes unterlaufen."
+     ],
+     [
+      "Gut zu wissen",
+      "Wer einen Hund kauft, muss die Rasse selbst abklären. Der Halter trägt 2000 Franken Gerichtskosten."
+     ]
+    ],
+    "quelle": "Bundesgericht, Urteil vom 14.10.2025, 2C_436/2023",
+    "hinweis": "Gilt für die Schweiz · Keine Rechtsberatung",
+    "bild": "../../img/7185274.jpg",
+    "bild_pos": "50% 30%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/7185274.jpg",
+    "bild_pos": "50% 30%",
+    "position": "unten",
+    "label": "Fall 020",
+    "badge": "CH",
+    "titel": "Verbotener Hundetyp: Reicht ein Maulkorb?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 020",
+    "badge": "CH",
+    "sachverhalt": [
+     "Ein Mann kauft einen Mischlingshund und lebt mit ihm im Kanton Zürich.",
+     "Ein Amtstierarzt stuft das Tier nach dem Aussehen als verbotenen Rassetyp ein.",
+     "Laut Halter ist der Hund nie aufgefallen. Er will ihn mit Maulkorb behalten."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 020",
+    "badge": "CH",
+    "frage": "Darf der Hund in Zürich bleiben?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, mit Maulkorb und Leine."
+     },
+     {
+      "key": "B",
+      "text": "Nein, er muss aus dem Kanton weg."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Verbotener Hundetyp – darf der Hund in Zürich bleiben?\nA: Ja, mit Maulkorb und Leine.\nB: Nein, er muss aus dem Kanton weg.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nHast du einen Hund? Schick's weiter.\n\nFall 020: Bundesgericht, Urteil vom 14.10.2025, 2C_436/2023 · Gilt für die Schweiz · Keine Rechtsberatung · Mit KI erstellt\n#hund #hundehalter #schweiz #urteil"
+}

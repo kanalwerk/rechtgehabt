@@ -1,0 +1,140 @@
+{
+ "datum": "2026-12-04",
+ "thema": "Versicherung: Bergführer stürzt in Schlucht",
+ "land": "AT",
+ "quellen": [
+  {
+   "titel": "OGH, Entscheidung 7 Ob 121/26h",
+   "url": "https://www.ogh.gv.at/entscheidungen/entscheidungen-ogh/keine-unfallversicherungsschutz-des-gestuerzten-bergfuehrers-bei-sanierungsarbeiten-in-einer-schlucht/",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "022",
+  "land": "AT",
+  "bild": "../../img/60030.jpg",
+  "bild_pos": "50% 40%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "Sturz in der Schlucht – und die Versicherung zahlt [nichts]?",
+  "stempel": "ABGESTÜRZT!",
+  "zeilen": [
+   [
+    "🧗",
+    "Ein Bergführer ist extra für Berg- und Schluchtentouren versichert."
+   ],
+   [
+    "💦",
+    "Für einen Tourismusverband repariert er einen [künstlichen Wasserfall] in einer Schlucht."
+   ],
+   [
+    "🚑",
+    "Er stürzt, ist verletzt und will [35.000 Euro] von der Versicherung."
+   ]
+  ],
+  "frage": "Darf die Versicherung die Zahlung verweigern?",
+  "optionen": {
+   "A": "Ja, diese Arbeit war nicht versichert.",
+   "B": "Nein, er ist ja als Bergführer versichert."
+  },
+  "gestern": {
+   "nr": "021",
+   "titel": "Ausweis geklaut",
+   "richtig": "B",
+   "text": "Nein, nur einen kleinen Teil."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "AT",
+    "label": "Auflösung · Fall 022",
+    "ergebnis": {
+     "key": "A",
+     "text": "Richtig: Ja, sie muss nicht zahlen."
+    },
+    "headline": "Bauarbeit in der Schlucht ist keine Bergtour",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Der Bergführer verliert. Der OGH weist seine Revision zurück, die Versicherung muss die 35.000 Euro nicht zahlen."
+     ],
+     [
+      "Warum",
+      "Versichert waren laut Vertrag ausschliesslich Bergfahrten und Schluchtentouren. Andere bezahlte Arbeiten waren ausdrücklich ausgenommen."
+     ],
+     [
+      "Gut zu wissen",
+      "Wer neben dem Hauptberuf Aufträge annimmt, sollte prüfen, ob die Versicherung diese Arbeit auch abdeckt."
+     ]
+    ],
+    "quelle": "OGH, Beschluss vom 19.10.2026, 7 Ob 121/26h",
+    "hinweis": "Gilt für Österreich · Keine Rechtsberatung",
+    "bild": "../../img/60030.jpg",
+    "bild_pos": "50% 40%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/60030.jpg",
+    "bild_pos": "50% 40%",
+    "position": "unten",
+    "label": "Fall 022",
+    "badge": "AT",
+    "titel": "Sturz in der Schlucht: Darf die Versicherung ablehnen?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 022",
+    "badge": "AT",
+    "sachverhalt": [
+     "Ein Bergführer hat eine Unfallversicherung für Berg- und Schluchtenführer.",
+     "Für einen Tourismusverband saniert er einen künstlichen Wasserfall in einer Schlucht, den er selbst angelegt hat.",
+     "Dabei stürzt er und verletzt sich. Er verlangt 35.000 Euro von der Versicherung."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 022",
+    "badge": "AT",
+    "frage": "Darf die Versicherung die Zahlung verweigern?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, diese Arbeit war nicht versichert."
+     },
+     {
+      "key": "B",
+      "text": "Nein, er ist ja als Bergführer versichert."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Sturz in der Schlucht – darf die Versicherung die Zahlung verweigern?\nA: Ja, diese Arbeit war nicht versichert.\nB: Nein, er ist ja als Bergführer versichert.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nKennst du jemanden, der in den Bergen arbeitet? Schick's weiter.\n\nFall 022: OGH, Beschluss vom 19.10.2026, 7 Ob 121/26h · Gilt für Österreich · Keine Rechtsberatung · Mit KI erstellt\n#bergführer #versicherung #österreich #urteil"
+}

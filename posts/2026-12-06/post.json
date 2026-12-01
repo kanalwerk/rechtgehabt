@@ -1,0 +1,140 @@
+{
+ "datum": "2026-12-06",
+ "thema": "Verträge: Unbestellte Gartenarbeit",
+ "land": "DE",
+ "quellen": [
+  {
+   "titel": "AG München, Pressemitteilung 6/2026",
+   "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/amtsgerichte/muenchen/presse/2026/6.php",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "024",
+  "land": "DE",
+  "bild": "../../img/7216044.jpg",
+  "bild_pos": "50% 40%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "[3874 €] für Gartenarbeit, die niemand bestellt hat?",
+  "stempel": "ABZOCKE?!",
+  "zeilen": [
+   [
+    "🌱",
+    "Zwei Nachbarn kaufen im Gartencenter Pflanzen für ihre Grenze."
+   ],
+   [
+    "👷",
+    "Ein Gartenbaubetrieb taucht auf und [pflanzt alles ein]."
+   ],
+   [
+    "🧾",
+    "Dann kommt die Rechnung: [3874 Euro]. Der Nachbar: «Ich habe nichts bestellt!»"
+   ]
+  ],
+  "frage": "Muss er die 3874 € zahlen?",
+  "optionen": {
+   "A": "Ja, die Pflanzen sind ja gesetzt.",
+   "B": "Nein, er hat nichts bestellt."
+  },
+  "gestern": {
+   "nr": "023",
+   "titel": "Plastikgarten",
+   "richtig": "A",
+   "text": "Ja, das Plastik-Paradies muss weg."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "DE",
+    "label": "Auflösung · Fall 024",
+    "ergebnis": {
+     "key": "B",
+     "text": "Richtig: Nein, er zahlt nichts."
+    },
+    "headline": "Keine Bestellung, keine Rechnung",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Das Gericht weist die Klage des Gartenbaubetriebs ab. Der Nachbar muss nichts zahlen."
+     ],
+     [
+      "Warum",
+      "Im Gartencenter wurden nur Pflanzen gekauft. Ein Auftrag zum Einpflanzen kam nie zustande, und das wusste auch der Betrieb."
+     ],
+     [
+      "Gut zu wissen",
+      "Wer ungefragt eine Leistung erbringt, kann dafür in der Regel nichts verlangen."
+     ]
+    ],
+    "quelle": "AG München, Urteil vom 05.08.2025, 172 C 28655/24 (rechtskräftig)",
+    "hinweis": "Gilt für Deutschland · Keine Rechtsberatung",
+    "bild": "../../img/7216044.jpg",
+    "bild_pos": "50% 40%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/7216044.jpg",
+    "bild_pos": "50% 40%",
+    "position": "unten",
+    "label": "Fall 024",
+    "badge": "DE",
+    "titel": "Unbestellte Gartenarbeit: Muss er zahlen?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 024",
+    "badge": "DE",
+    "sachverhalt": [
+     "Zwei Nachbarn kaufen im Gartencenter Pflanzen für ihre gemeinsame Grenze und erhalten den Kontakt eines Gartenbaubetriebs.",
+     "Ein Mitarbeiter schaut sich unangekündigt den Garten an. Später pflanzt der Betrieb alles ein.",
+     "Dann kommt die Rechnung über 3874,16 Euro. Der Nachbar sagt, er habe nie einen Auftrag erteilt."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 024",
+    "badge": "DE",
+    "frage": "Muss er die 3874 € zahlen?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, die Pflanzen sind ja gesetzt."
+     },
+     {
+      "key": "B",
+      "text": "Nein, er hat nichts bestellt."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Unbestellte Gartenarbeit – muss er die 3874 € zahlen?\nA: Ja, die Pflanzen sind ja gesetzt.\nB: Nein, er hat nichts bestellt.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nHast du einen Garten? Schick's weiter.\n\nFall 024: AG München, Urteil vom 05.08.2025, 172 C 28655/24 (rechtskräftig) · Gilt für Deutschland · Keine Rechtsberatung · Mit KI erstellt\n#garten #verbraucherrecht #deutschland #urteil"
+}
