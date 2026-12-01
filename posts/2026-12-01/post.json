@@ -22,6 +22,8 @@
   "land": "AT",
   "bild": "../../img/5096691.jpg",
   "bild_pos": "50% 50%",
+  "foto_y": 0,
+  "stempel_y": 380,
   "vor": "Ab vor Gericht",
   "gross": "[33’000 €] Schaden durch den Nachbarbaum?",
   "stempel": "WURZEL-ALARM!",
@@ -43,6 +45,12 @@
   "optionen": {
    "A": "Ja, die Bäume stehen zu nah an der Grenze.",
    "B": "Nein, die Gefahr war nicht erkennbar."
+  },
+  "gestern": {
+   "nr": "017",
+   "titel": "Airbnb im Haus",
+   "richtig": "A",
+   "text": "Ja, die Mehrheit durfte es beschliessen."
   }
  },
  "bilder": [
