@@ -1,0 +1,140 @@
+{
+ "datum": "2026-12-03",
+ "thema": "Reisen: Ausweis vor Kreuzfahrt gestohlen",
+ "land": "DE",
+ "quellen": [
+  {
+   "titel": "AG München, Pressemitteilung 17/2026",
+   "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/amtsgerichte/muenchen/presse/2026/17.php",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "021",
+  "land": "DE",
+  "bild": "../../img/5951730.jpg",
+  "bild_pos": "50% 35%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "[2590 €] weg, weil der Ausweis geklaut wurde?",
+  "stempel": "GEKLAUT!",
+  "zeilen": [
+   [
+    "🛳️",
+    "Ein Ehepaar bucht eine Kreuzfahrt ab Kopenhagen für [2590 Euro]."
+   ],
+   [
+    "🪪",
+    "Am Tag vor der Abfahrt wird der Frau der [Ausweis gestohlen]."
+   ],
+   [
+    "🚫",
+    "Die Reederei lässt sie nicht an Bord – trotz Verlustmeldung der Polizei."
+   ]
+  ],
+  "frage": "Bekommt das Paar die 2590 € zurück?",
+  "optionen": {
+   "A": "Ja, der Ausweis wurde ja gestohlen.",
+   "B": "Nein, nur einen kleinen Teil."
+  },
+  "gestern": {
+   "nr": "019",
+   "titel": "Rabatt auf neuen Kühlschrank",
+   "richtig": "B",
+   "text": "Nein, sonst fällt der Rabatt weg."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "DE",
+    "label": "Auflösung · Fall 021",
+    "ergebnis": {
+     "key": "B",
+     "text": "Richtig: Nein, nur 277,50 Euro."
+    },
+    "headline": "Ausweis weg: Reise trotzdem bezahlt",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Die Reederei muss nur 277,50 Euro erstatten. Den Rest bekommt das Paar nicht zurück."
+     ],
+     [
+      "Warum",
+      "Für den Ausweis ist jeder Reisende selbst verantwortlich. Ein Diebstahl erlaubt keine kostenlose Absage."
+     ],
+     [
+      "Gut zu wissen",
+      "Eine Verlustmeldung der Polizei ersetzt den Ausweis an Bord nicht."
+     ]
+    ],
+    "quelle": "AG München, Urteil vom 28.01.2025, 172 C 24667/24 (rechtskräftig)",
+    "hinweis": "Gilt für Deutschland · Keine Rechtsberatung",
+    "bild": "../../img/5951730.jpg",
+    "bild_pos": "50% 35%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/5951730.jpg",
+    "bild_pos": "50% 35%",
+    "position": "unten",
+    "label": "Fall 021",
+    "badge": "DE",
+    "titel": "Ausweis geklaut: Geld zurück für die Kreuzfahrt?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 021",
+    "badge": "DE",
+    "sachverhalt": [
+     "Ein Ehepaar bucht eine Ostsee-Kreuzfahrt ab Kopenhagen für 2590 Euro.",
+     "Am Tag vor der Abfahrt wird der Frau der Personalausweis gestohlen.",
+     "Trotz Verlustmeldung der Polizei lässt die Reederei sie nicht an Bord. Das Paar fährt heim."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 021",
+    "badge": "DE",
+    "frage": "Bekommt das Paar die 2590 € zurück?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, der Ausweis wurde ja gestohlen."
+     },
+     {
+      "key": "B",
+      "text": "Nein, nur einen kleinen Teil."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Ausweis geklaut – bekommt das Paar die 2590 € zurück?\nA: Ja, der Ausweis wurde ja gestohlen.\nB: Nein, nur einen kleinen Teil.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nMachst du bald eine Kreuzfahrt? Schick's weiter.\n\nFall 021: AG München, Urteil vom 28.01.2025, 172 C 24667/24 (rechtskräftig) · Gilt für Deutschland · Keine Rechtsberatung · Mit KI erstellt\n#reiserecht #kreuzfahrt #deutschland #urteil"
+}

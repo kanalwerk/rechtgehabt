@@ -1,0 +1,145 @@
+{
+ "datum": "2026-12-05",
+ "thema": "Bauen: Plastikgarten mit Drahtseilen",
+ "land": "CH",
+ "quellen": [
+  {
+   "titel": "Bundesgericht 1C_417/2025",
+   "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza://23-07-2026-1C_417-2025&lang=de&type=show_document",
+   "art": "primaer"
+  },
+  {
+   "titel": "Beobachter",
+   "url": "https://www.beobachter.ch/gesetze-recht/justiz/berner-heimwerker-baut-plastikgarten-dann-kommt-der-nachbar-960091",
+   "art": "hinweis"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "023",
+  "land": "CH",
+  "bild": "../../img/75218.jpg",
+  "bild_pos": "50% 0%",
+  "foto_y": 300,
+  "stempel_y": 600,
+  "vor": "Ab vor Gericht",
+  "gross": "Kunstrasen, Plastikpflanzen – und der [Nachbar] schaut zu",
+  "stempel": "ALLES PLASTIK!",
+  "zeilen": [
+   [
+    "🌵",
+    "Ein Berner baut sich ein Paradies aus [Kunstrasen] und Plastikpflanzen."
+   ],
+   [
+    "🪢",
+    "Statt eines Geländers spannt er auf der Terrasse dünne Drahtseile."
+   ],
+   [
+    "📸",
+    "Der Nachbar fotografiert alles und schickt es der Gemeinde."
+   ]
+  ],
+  "frage": "Muss er zurückbauen?",
+  "optionen": {
+   "A": "Ja, das Plastik-Paradies muss weg.",
+   "B": "Nein, das steht schon zu lange."
+  },
+  "gestern": {
+   "nr": "022",
+   "titel": "Sturz in der Schlucht",
+   "richtig": "A",
+   "text": "Ja, diese Arbeit war nicht versichert."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "CH",
+    "label": "Auflösung · Fall 023",
+    "ergebnis": {
+     "key": "A",
+     "text": "Richtig: Ja, er muss zurückbauen."
+    },
+    "headline": "Das Plastik-Paradies muss weg",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Das Bundesgericht weist die Beschwerde ab. Er muss den bewilligten Zustand herstellen und 4000 Franken Gerichtskosten zahlen."
+     ],
+     [
+      "Warum",
+      "Er ist bewusst von der Baubewilligung abgewichen. Beim Geländer geht es zudem um die Sicherheit, auch für spätere Bewohner."
+     ],
+     [
+      "Gut zu wissen",
+      "Nach fünf Jahren ist ein Rückbau in Bern nur ausgeschlossen, wenn der Bauherr beweist, dass die Gemeinde davon wusste."
+     ]
+    ],
+    "quelle": "Bundesgericht, Urteil vom 23.07.2026, 1C_417/2025",
+    "hinweis": "Gilt für die Schweiz · Keine Rechtsberatung",
+    "bild": "../../img/75218.jpg",
+    "bild_pos": "50% 0%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/75218.jpg",
+    "bild_pos": "50% 0%",
+    "position": "unten",
+    "label": "Fall 023",
+    "badge": "CH",
+    "titel": "Plastikgarten: Muss er zurückbauen?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 023",
+    "badge": "CH",
+    "sachverhalt": [
+     "Ein Hausbesitzer in Wohlen bei Bern spannt auf seiner Terrasse dünne Drahtseile statt eines Geländers.",
+     "Im Garten verlegt er Kunstrasen, stellt Plastikpflanzen auf und baut einen Sichtschutz aus Sonnensegeln.",
+     "Der Nachbar fotografiert alles und schickt es der Gemeinde. Die Baupolizei verlangt den Rückbau."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 023",
+    "badge": "CH",
+    "frage": "Muss er zurückbauen?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, das Plastik-Paradies muss weg."
+     },
+     {
+      "key": "B",
+      "text": "Nein, das steht schon zu lange."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Plastikgarten – muss er zurückbauen?\nA: Ja, das Plastik-Paradies muss weg.\nB: Nein, das steht schon zu lange.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nHast du auch so einen Nachbarn? Schick's weiter.\n\nFall 023: Bundesgericht, Urteil vom 23.07.2026, 1C_417/2025 · Gilt für die Schweiz · Keine Rechtsberatung · Mit KI erstellt\n#nachbarn #garten #schweiz #urteil"
+}
