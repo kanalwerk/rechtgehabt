@@ -1,7 +1,7 @@
 """Recht gehabt? – Vorstellungs-Reel (zum Anheften im Profil, Ansichtsexemplar 01.12.2026).
 
   python3 pipeline/reel_vorstellung.py <out> [--audio musik.wav]
-Ablauf (12 s): schnelle Bildfolge mit Stempeln · «Jeden Abend 18:15 ein echter Fall aus DE · AT · CH» ·
+Ablauf (12 s): schnelle Bildfolge mit Stempeln · «Jeden Abend ein echter Fall aus DE · AT · CH» ·
 «Du tippst A oder B – wir sagen dir, ob du recht gehabt hast» · «Folge @rechtgehabt».
 """
 import base64
@@ -32,7 +32,7 @@ html,body{width:1080px;height:1920px;overflow:hidden;background:#18213A;font-fam
 .gross{font-family:'Source Serif 4';font-weight:900;font-size:124px;line-height:.98;letter-spacing:-.035em}
 .mark{background:#FFD34D;color:#18213A;padding:0 14px;border-radius:10px;display:inline-block}
 .mitte{position:absolute;left:80px;right:150px;top:520px}
-.zeit{font-weight:900;font-size:150px;letter-spacing:-.03em;color:#FFD34D}
+.zeit{font-weight:900;font-size:136px;line-height:1;letter-spacing:-.03em;color:#FFD34D}
 .txt{font-family:'Source Serif 4';font-weight:900;font-size:92px;line-height:1.02;letter-spacing:-.03em;margin-top:10px}
 .laender{display:flex;gap:22px;margin-top:60px}
 .p{font-weight:900;font-size:64px;letter-spacing:.08em;border:5px solid #fff;border-radius:999px;padding:12px 40px;background:#C8372D;border-color:#C8372D}
@@ -55,14 +55,14 @@ def seite():
     body = f"""
 <div class="s" id="s1">{fotos}<div class="verlauf"></div>{stempel}
  <div class="hook"><div class="vor">Echte Urteile</div><div class="gross">Hättest <span class="mark">du</span> recht bekommen?</div></div></div>
-<div class="s" id="s2"><div class="mitte"><div class="zeit" id="zeit">18:15</div>
- <div class="txt" id="t2">Jeden Abend ein echter Gerichtsfall.</div>
+<div class="s" id="s2"><div class="mitte"><div class="zeit" id="zeit">Jeden Abend</div>
+ <div class="txt" id="t2">ein echter Gerichtsfall.</div>
  <div class="laender" id="la"><span class="p" id="p0">DE</span><span class="p" id="p1">AT</span><span class="p" id="p2">CH</span></div></div></div>
 <div class="s" id="s3"><div class="mitte"><div class="txt" id="t3">Du tippst auf A oder B.</div>
  <div class="ab"><span class="k" id="ka" style="background:#2457C5">A</span><span class="k" id="kb" style="background:#D9822B">B</span></div>
  <div class="txt" id="t3b" style="margin-top:70px">Wir sagen dir, ob du <span class="mark">recht gehabt</span> hast.</div></div></div>
 <div class="s s4" id="s4"><div class="mitte"><div class="folge" id="fo">Folge<b>@rechtgehabt</b></div>
- <div class="unter" id="un">Wie oft liegst du richtig? Jeden Abend um 18:15 ein neuer Fall.</div></div></div>"""
+ <div class="unter" id="un">Wie oft liegst du richtig? Jeden Abend ein neuer Fall.</div></div></div>"""
     js = r"""
 const $=id=>document.getElementById(id);const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x));
 const ein=(t,s,d)=>cl((t-s)/d);const ease=x=>1-Math.pow(1-x,3);
