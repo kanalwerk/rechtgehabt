@@ -40,6 +40,12 @@
   "optionen": {
    "A": "Ja, der alte gehört ja ihm.",
    "B": "Nein, sonst fällt der Rabatt weg."
+  },
+  "gestern": {
+   "nr": "018",
+   "titel": "Wurzeln vom Nachbarbaum",
+   "richtig": "B",
+   "text": "Nein, die Gefahr war nicht erkennbar."
   }
  },
  "bilder": [

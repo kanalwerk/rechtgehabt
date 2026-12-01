@@ -7,6 +7,7 @@ Danach rendern: python3 pipeline/rendern.py posts/<datum>/post.json <out> --desi
 und das Reel: python3 pipeline/reel_hook.py posts/<datum>/post.json <out> --audio musik.wav (Fälle mit texte.de.reel)
 und karten/<nr>/aufloesung.png aus <out>/dm_aufloesung.png kopieren.
 """
+import datetime
 import json
 import pathlib
 import sys
@@ -36,7 +37,7 @@ def bildunterschrift(f):
             f"Fall {f['nr']}: {t['quelle']} · {GILT[f['land']]} · Keine Rechtsberatung · Mit KI erstellt\n{tags}")
 
 
-def post(f, datum):
+def post(f, datum, alle=()):
     t = f["texte"]["de"]
     land, nr = f["land"], f["nr"]
     bild, pos = f"../../img/{f['bild']['pixabay']}.jpg", f["bild"]["pos"]
@@ -53,11 +54,18 @@ def post(f, datum):
                 "aufruf": "Kommentiere A oder B"}
     sv_kurz = {"layout": "frage", "thema": "hell", "label": f"Fall {nr}", "badge": land,
                "sachverhalt": t["sachverhalt"], "optionen": opt, "wortmarke": False}
+    gestern = None  # seit 01.12.2026: Auflösung des Vortags am Reel-Ende (Grund zu folgen)
+    vortag = (datetime.date.fromisoformat(datum) - datetime.timedelta(days=1)).isoformat()
+    for g in alle:
+        if g.get("geplant_fuer") == vortag:
+            gt = g["texte"]["de"]
+            gestern = {"nr": g["nr"], "titel": gt["titel"].replace("\u00ad", "").split(":")[0].strip(),
+                       "richtig": g["richtig"], "text": gt["optionen"][g["richtig"]]}
     if t.get("reel"):  # seit 27.11.2026: Reel mit Einstieg, Stempel und Emojis -> pipeline/reel_hook.py
         h = t["reel"]
         reel = {"art": "hook", "datei": "reel.mp4", "cover": "cover.jpg", "nr": nr, "land": land, "bild": bild,
                 "bild_pos": pos, "foto_y": f["bild"].get("reel_y", 0), "stempel_y": f["bild"].get("stempel_y", 380), "vor": h.get("vor", "Ab vor Gericht"), "gross": h["gross"], "stempel": h["stempel"],
-                "zeilen": h["zeilen"], "frage": t["frage"], "optionen": t["optionen"]}
+                "zeilen": h["zeilen"], "frage": t["frage"], "optionen": t["optionen"], "gestern": gestern}
     sv_dauer = 6.6 if sum(len(s) for s in t["sachverhalt"]) > 240 else 6.0
     if not t.get("reel"):
         reel = {"datei": "reel.mp4", "cover": "cover.jpg", "schleife": True, "szenen": [
@@ -86,7 +94,7 @@ def main(a):
     f = next(x for x in db["faelle"] if x["nr"] == nr)
     ziel = BASIS / "posts" / datum
     ziel.mkdir(parents=True, exist_ok=True)
-    (ziel / "post.json").write_text(json.dumps(post(f, datum), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+    (ziel / "post.json").write_text(json.dumps(post(f, datum, db["faelle"]), ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     for k in ("A", "B"):
         inhalt = json.dumps(dm(nr, k == f["richtig"]), ensure_ascii=False, indent=1) + "\n"
         for name in (nr, str(int(nr))):
