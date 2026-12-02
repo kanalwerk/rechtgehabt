@@ -1427,7 +1427,7 @@
   },
   {
    "nr": "019",
-   "status": "geplant",
+   "status": "verwendet",
    "land": "DE",
    "bereich": "Einkaufen und Verträge",
    "thema": "Einkaufen: Kühlschrank-Kulanz",
@@ -1515,7 +1515,7 @@
      "lauf": "woche (Primärquelle gelesen)"
     }
    ],
-   "verwendet_am": null,
+   "verwendet_am": "2026-12-02",
    "geplant_fuer": "2026-12-02"
   },
   {
