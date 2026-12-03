@@ -5,19 +5,19 @@
   "messages": [
    {
     "type": "text",
-    "text": "Deine Antwort gilt für Fall 019 «Rabatt auf neuen Kühlschrank»."
+    "text": "Deine Antwort gilt für Fall 021 «Ausweis geklaut»."
    }
   ],
   "actions": [
    {
     "action": "set_field_value",
     "field_name": "fall",
-    "value": "019"
+    "value": "021"
    },
    {
     "action": "set_field_value",
     "field_name": "fall_titel",
-    "value": "Rabatt auf neuen Kühlschrank"
+    "value": "Ausweis geklaut"
    }
   ],
   "quick_replies": []

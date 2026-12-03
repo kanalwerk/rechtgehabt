@@ -1617,7 +1617,7 @@
   },
   {
    "nr": "021",
-   "status": "geplant",
+   "status": "verwendet",
    "land": "DE",
    "bereich": "Reisen",
    "thema": "Reisen: Ausweis vor Kreuzfahrt gestohlen",
@@ -1704,7 +1704,7 @@
      "lauf": "woche (Primärquelle gelesen)"
     }
    ],
-   "verwendet_am": null,
+   "verwendet_am": "2026-12-03",
    "geplant_fuer": "2026-12-03"
   },
   {
