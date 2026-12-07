@@ -5,19 +5,19 @@
   "messages": [
    {
     "type": "text",
-    "text": "Deine Antwort gilt für Fall 024 «Unbestellte Gartenarbeit»."
+    "text": "Deine Antwort gilt für Fall 025 «Auto verliert Öl»."
    }
   ],
   "actions": [
    {
     "action": "set_field_value",
     "field_name": "fall",
-    "value": "024"
+    "value": "025"
    },
    {
     "action": "set_field_value",
     "field_name": "fall_titel",
-    "value": "Unbestellte Gartenarbeit"
+    "value": "Auto verliert Öl"
    }
   ],
   "quick_replies": []
