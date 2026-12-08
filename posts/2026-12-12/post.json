@@ -1,0 +1,140 @@
+{
+ "datum": "2026-12-12",
+ "thema": "Reisen: Wohnmobil ohne Strom",
+ "land": "DE",
+ "quellen": [
+  {
+   "titel": "AG München, Pressemitteilung 12/2026",
+   "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/amtsgerichte/muenchen/presse/2026/12.php",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "029",
+  "land": "DE",
+  "bild": "../../img/2788677.jpg",
+  "bild_pos": "50% 60%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "[3612 €] für ein Wohnmobil – und plötzlich kein Strom",
+  "stempel": "STROM WEG!",
+  "zeilen": [
+   [
+    "🚐",
+    "Ein Mann mietet für [vier Wochen] ein Wohnmobil und fährt nach Dänemark."
+   ],
+   [
+    "🔌",
+    "In der ersten Nacht fallen die [Steckdosen] aus."
+   ],
+   [
+    "📵",
+    "Der Vermieter kann nicht helfen. Der Mann bricht ab und will sein Geld zurück."
+   ]
+  ],
+  "frage": "Bekommt er sein Geld zurück?",
+  "optionen": {
+   "A": "Ja, fast den ganzen Mietpreis.",
+   "B": "Nein, das ist nur ein kleiner Mangel."
+  },
+  "gestern": {
+   "nr": "028",
+   "titel": "Gold verschwunden",
+   "richtig": "B",
+   "text": "Nein, sie hätte ihn zuerst anhören müssen."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "DE",
+    "label": "Auflösung · Fall 029",
+    "ergebnis": {
+     "key": "A",
+     "text": "Richtig: Ja, 3412,71 Euro."
+    },
+    "headline": "Ohne Strom keine Ferien",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Das Gericht spricht ihm 3412,71 Euro zu. Nur für die ersten Tage behält der Vermieter einen Teil."
+     ],
+     [
+      "Warum",
+      "Ein Wohnmobil dient auch zum Wohnen. Fällt der Strom aus und hilft der Vermieter nicht, darf man fristlos kündigen."
+     ],
+     [
+      "Gut zu wissen",
+      "Mängel sofort melden und dem Vermieter Gelegenheit geben, sie zu beheben."
+     ]
+    ],
+    "quelle": "AG München, Urteil vom 04.12.2025, 233 C 16119/24 (rechtskräftig)",
+    "hinweis": "Gilt für Deutschland · Keine Rechtsberatung",
+    "bild": "../../img/2788677.jpg",
+    "bild_pos": "50% 60%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/2788677.jpg",
+    "bild_pos": "50% 60%",
+    "position": "unten",
+    "label": "Fall 029",
+    "badge": "DE",
+    "titel": "Wohnmobil ohne Strom: Geld zurück?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 029",
+    "badge": "DE",
+    "sachverhalt": [
+     "Ein Mann mietet für vier Wochen ein Wohnmobil für 3612 Euro und fährt nach Dänemark.",
+     "In der ersten Nacht fallen die 12-Volt-Steckdosen aus. Der Vermieter kann weder reparieren noch ein Ersatzfahrzeug stellen.",
+     "Der Mann bricht ab, kündigt fristlos und will sein Geld zurück."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 029",
+    "badge": "DE",
+    "frage": "Bekommt er sein Geld zurück?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, fast den ganzen Mietpreis."
+     },
+     {
+      "key": "B",
+      "text": "Nein, das ist nur ein kleiner Mangel."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Wohnmobil ohne Strom – bekommt er sein Geld zurück?\nA: Ja, fast den ganzen Mietpreis.\nB: Nein, das ist nur ein kleiner Mangel.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nPlanst du Ferien im Wohnmobil? Schick's weiter.\n\nFall 029: AG München, Urteil vom 04.12.2025, 233 C 16119/24 (rechtskräftig) · Gilt für Deutschland · Keine Rechtsberatung · Mit KI erstellt\n#wohnmobil #reiserecht #deutschland #urteil"
+}

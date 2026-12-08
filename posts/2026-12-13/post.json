@@ -1,0 +1,140 @@
+{
+ "datum": "2026-12-13",
+ "thema": "Handwerk: Hausbau teurer als Kostenvoranschlag",
+ "land": "AT",
+ "quellen": [
+  {
+   "titel": "OGH 6 Ob 90/26t",
+   "url": "https://www.ogh.gv.at/entscheidungen/entscheidungen-ogh/keine-betraechtliche-ueberschreitung-eines-kostenvoranschlags/",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "030",
+  "land": "AT",
+  "bild": "../../img/5737012.jpg",
+  "bild_pos": "50% 45%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "Das Haus kostet plötzlich [16.000 € mehr]",
+  "stempel": "TEURER!",
+  "zeilen": [
+   [
+    "🏗️",
+    "Ein Paar lässt den Rohbau seines Hauses bauen. Angebot: [197.551 Euro]."
+   ],
+   [
+    "🧾",
+    "Am Ende kostet der Bau rund 213.000 Euro – etwa [8 Prozent mehr]."
+   ],
+   [
+    "✋",
+    "Das Paar zahlt mehrere Rechnungen nicht. Die Baufirma klagt."
+   ]
+  ],
+  "frage": "Dürfen sie die Mehrkosten verweigern?",
+  "optionen": {
+   "A": "Ja, ausgemacht ist ausgemacht.",
+   "B": "Nein, 8 Prozent mehr müssen sie hinnehmen."
+  },
+  "gestern": {
+   "nr": "029",
+   "titel": "Wohnmobil ohne Strom",
+   "richtig": "A",
+   "text": "Ja, fast den ganzen Mietpreis."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "AT",
+    "label": "Auflösung · Fall 030",
+    "ergebnis": {
+     "key": "B",
+     "text": "Richtig: Nein, sie müssen zahlen."
+    },
+    "headline": "8 Prozent mehr sind noch erlaubt",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Der OGH gibt der Baufirma recht. Die Mehrkosten sind nicht beträchtlich, das Paar muss zahlen."
+     ],
+     [
+      "Warum",
+      "Bei einem Kostenvoranschlag ohne Garantie muss man kleinere Überschreitungen hinnehmen. Früher galten erst 14 oder 30 Prozent als beträchtlich."
+     ],
+     [
+      "Gut zu wissen",
+      "Wer sicher sein will, verlangt einen Kostenvoranschlag mit Garantie oder einen Fixpreis."
+     ]
+    ],
+    "quelle": "OGH, Entscheidung vom 29.09.2026, 6 Ob 90/26t",
+    "hinweis": "Gilt für Österreich · Keine Rechtsberatung",
+    "bild": "../../img/5737012.jpg",
+    "bild_pos": "50% 45%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/5737012.jpg",
+    "bild_pos": "50% 45%",
+    "position": "unten",
+    "label": "Fall 030",
+    "badge": "AT",
+    "titel": "Hausbau teurer als geplant: Müssen sie zahlen?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 030",
+    "badge": "AT",
+    "sachverhalt": [
+     "Ein Paar lässt den Rohbau seines Einfamilienhauses bauen. Das Angebot lautet auf 197.551 Euro.",
+     "Am Ende kostet der Bau rund 213.000 Euro, etwa 8 Prozent mehr.",
+     "Das Paar bezahlt mehrere Rechnungen nicht. Die Baufirma klagt."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 030",
+    "badge": "AT",
+    "frage": "Dürfen sie die Mehrkosten verweigern?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, ausgemacht ist ausgemacht."
+     },
+     {
+      "key": "B",
+      "text": "Nein, 8 Prozent mehr müssen sie hinnehmen."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Hausbau teurer als geplant – dürfen sie die Mehrkosten verweigern?\nA: Ja, ausgemacht ist ausgemacht.\nB: Nein, 8 Prozent mehr müssen sie hinnehmen.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nBaust oder renovierst du gerade? Schick's weiter.\n\nFall 030: OGH, Entscheidung vom 29.09.2026, 6 Ob 90/26t · Gilt für Österreich · Keine Rechtsberatung · Mit KI erstellt\n#hausbau #handwerker #österreich #urteil"
+}

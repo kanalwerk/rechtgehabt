@@ -1,0 +1,145 @@
+{
+ "datum": "2026-12-16",
+ "thema": "Wohnen: Balkonkraftwerk sichtbar montiert",
+ "land": "DE",
+ "quellen": [
+  {
+   "titel": "BGH VIII ZR 248/25 (Pressemitteilung)",
+   "url": "https://dejure.org/dienste/vernetzung/rechtsprechung?Gericht=BGH&Datum=25.11.2026&Aktenzeichen=VIII%20ZR%20248%2F25",
+   "art": "primaer"
+  },
+  {
+   "titel": "beck-aktuell",
+   "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-viiizr24825-wohnungsgenossenschaft-muss-solarpeneels-an-balkon-dulden-2026-11-26",
+   "art": "hinweis"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "033",
+  "land": "DE",
+  "bild": "../../img/8141275.jpg",
+  "bild_pos": "50% 60%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "[Solarstrom] vom Balkon – muss er abmontieren?",
+  "stempel": "ABHÄNGEN?!",
+  "zeilen": [
+   [
+    "☀️",
+    "Ein Mieter darf ein Balkonkraftwerk anbringen – aber nur [unsichtbar]."
+   ],
+   [
+    "🔧",
+    "Er hängt die Paneele trotzdem gut sichtbar aussen an den Balkon."
+   ],
+   [
+    "🏢",
+    "Die Genossenschaft klagt: Die Paneele [müssen weg]!"
+   ]
+  ],
+  "frage": "Darf er die Solarpaneele hängen lassen?",
+  "optionen": {
+   "A": "Ja, sie dürfen bleiben.",
+   "B": "Nein, er hat sich nicht an die Auflage gehalten."
+  },
+  "gestern": {
+   "nr": "032",
+   "titel": "Schweinegestank",
+   "richtig": "B",
+   "text": "Nein, er muss ihn machen lassen."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "DE",
+    "label": "Auflösung · Fall 033",
+    "ergebnis": {
+     "key": "A",
+     "text": "Richtig: Ja, die Paneele bleiben."
+    },
+    "headline": "Balkonkraftwerke gehören zum modernen Wohnen",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Der BGH weist die Klage der Genossenschaft ab. Der Mieter darf die Paneele hängen lassen."
+     ],
+     [
+      "Warum",
+      "Mieter haben einen Anspruch auf ein Balkonkraftwerk. Eine bloss optische Veränderung reicht nicht, um es zu verbieten."
+     ],
+     [
+      "Gut zu wissen",
+      "Eine Erlaubnis braucht es trotzdem. Der Vermieter darf sie aber nur aus wichtigen Gründen verweigern."
+     ]
+    ],
+    "quelle": "BGH, Urteil vom 25.11.2026, VIII ZR 248/25",
+    "hinweis": "Gilt für Deutschland · Keine Rechtsberatung",
+    "bild": "../../img/8141275.jpg",
+    "bild_pos": "50% 60%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/8141275.jpg",
+    "bild_pos": "50% 60%",
+    "position": "unten",
+    "label": "Fall 033",
+    "badge": "DE",
+    "titel": "Balkonkraftwerk: Darf es bleiben?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 033",
+    "badge": "DE",
+    "sachverhalt": [
+     "Ein Mieter darf ein Balkonkraftwerk anbringen, aber nur unsichtbar unter der Brüstung.",
+     "Er hängt die Solarpaneele trotzdem gut sichtbar aussen an den Balkon.",
+     "Die Wohnungsgenossenschaft mahnt ihn ab und klagt auf Entfernung."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 033",
+    "badge": "DE",
+    "frage": "Darf er die Solarpaneele hängen lassen?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, sie dürfen bleiben."
+     },
+     {
+      "key": "B",
+      "text": "Nein, er hat sich nicht an die Auflage gehalten."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Balkonkraftwerk – darf er die Solarpaneele hängen lassen?\nA: Ja, sie dürfen bleiben.\nB: Nein, er hat sich nicht an die Auflage gehalten.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nWillst du Strom vom Balkon? Schick's weiter.\n\nFall 033: BGH, Urteil vom 25.11.2026, VIII ZR 248/25 · Gilt für Deutschland · Keine Rechtsberatung · Mit KI erstellt\n#balkonkraftwerk #mietrecht #deutschland #urteil"
+}

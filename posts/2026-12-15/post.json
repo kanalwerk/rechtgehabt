@@ -1,0 +1,145 @@
+{
+ "datum": "2026-12-15",
+ "thema": "Nachbarn: Schweinestall stinkt",
+ "land": "CH",
+ "quellen": [
+  {
+   "titel": "Bundesgericht 1C_30/2026",
+   "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza://04-08-2026-1C_30-2026&lang=de&type=show_document",
+   "art": "primaer"
+  },
+  {
+   "titel": "Aargauer Zeitung",
+   "url": "https://www.aargauerzeitung.ch/aargau/zurzibiet/aargauer-schweinestall-muss-nach-bundesgericht-entscheid-saniert-werden-ld.4218591",
+   "art": "hinweis"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "032",
+  "land": "CH",
+  "bild": "../../img/2613125.jpg",
+  "bild_pos": "50% 45%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "Testpersonen sollen am [Schweinestall] schnüffeln",
+  "stempel": "STINKT'S?!",
+  "zeilen": [
+   [
+    "🐷",
+    "Ein Bauer hält Mastschweine direkt neben einer [Wohnzone]."
+   ],
+   [
+    "🤢",
+    "Die Nachbarn klagen seit Jahren über den Gestank. Der Kanton verlangt einen Umbau."
+   ],
+   [
+    "👃",
+    "Danach sollen [Testpersonen] ein Jahr lang riechen. Der Bauer wehrt sich."
+   ]
+  ],
+  "frage": "Kann er den Geruchstest verhindern?",
+  "optionen": {
+   "A": "Ja, der Test ist unverhältnismässig.",
+   "B": "Nein, er muss ihn machen lassen."
+  },
+  "gestern": {
+   "nr": "031",
+   "titel": "Gekaufte Krankschreibung",
+   "richtig": "A",
+   "text": "Ja, er hat die Firma getäuscht."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "CH",
+    "label": "Auflösung · Fall 032",
+    "ergebnis": {
+     "key": "B",
+     "text": "Richtig: Nein, der Test kommt."
+    },
+    "headline": "Jetzt wird nachgeschnüffelt",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Das Bundesgericht weist die Beschwerde des Bauern ab. Er muss sanieren, den Test zulassen und 4000 Franken Gerichtskosten zahlen."
+     ],
+     [
+      "Warum",
+      "Nur mit Testpersonen lässt sich prüfen, ob der Gestank nach der Sanierung wirklich erträglich ist."
+     ],
+     [
+      "Gut zu wissen",
+      "Auch Landwirtschaft muss Rücksicht auf Wohnzonen nehmen. Bei übermässigem Geruch kann der Kanton eine Sanierung anordnen."
+     ]
+    ],
+    "quelle": "Bundesgericht, Urteil vom 04.08.2026, 1C_30/2026",
+    "hinweis": "Gilt für die Schweiz · Keine Rechtsberatung",
+    "bild": "../../img/2613125.jpg",
+    "bild_pos": "50% 45%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/2613125.jpg",
+    "bild_pos": "50% 45%",
+    "position": "unten",
+    "label": "Fall 032",
+    "badge": "CH",
+    "titel": "Schweinegestank: Muss er zum Test?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 032",
+    "badge": "CH",
+    "sachverhalt": [
+     "Ein Bauer im Aargau hält Mastschweine direkt neben einer Wohnzone. Die Nachbarn klagen seit Jahren über den Gestank.",
+     "Der Kanton verlangt weniger Schweine, einen Abluftwäscher und Windschutznetze.",
+     "Danach sollen Testpersonen ein Jahr lang riechen, ob es besser ist. Der Bauer findet das unnötig."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 032",
+    "badge": "CH",
+    "frage": "Kann er den Geruchstest verhindern?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, der Test ist unverhältnismässig."
+     },
+     {
+      "key": "B",
+      "text": "Nein, er muss ihn machen lassen."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Schweinegestank – kann er den Geruchstest verhindern?\nA: Ja, der Test ist unverhältnismässig.\nB: Nein, er muss ihn machen lassen.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nWohnst du auf dem Land? Schick's weiter.\n\nFall 032: Bundesgericht, Urteil vom 04.08.2026, 1C_30/2026 · Gilt für die Schweiz · Keine Rechtsberatung · Mit KI erstellt\n#nachbarn #landwirtschaft #schweiz #urteil"
+}

@@ -1,0 +1,145 @@
+{
+ "datum": "2026-12-11",
+ "thema": "Arbeit: Uhrmacher wegen Verdacht entlassen",
+ "land": "CH",
+ "quellen": [
+  {
+   "titel": "Bundesgericht 4A_524/2025",
+   "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza://11-05-2026-4A_524-2025&lang=de&type=show_document",
+   "art": "primaer"
+  },
+  {
+   "titel": "Beobachter",
+   "url": "https://www.beobachter.ch/gesetze-recht/uhrmacher-von-der-polizei-abgefuhrt-am-ende-zahlt-der-chef-10000-franken-977778",
+   "art": "hinweis"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "028",
+  "land": "CH",
+  "bild": "../../img/8735031.jpg",
+  "bild_pos": "40% 40%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "Gold weg – und er wird [vor allen abgeführt]",
+  "stempel": "VERDÄCHTIG?!",
+  "zeilen": [
+   [
+    "⌚",
+    "In einer Uhrenfabrik liegen [60 Gramm Goldspäne] in einer Schublade."
+   ],
+   [
+    "📹",
+    "Die Kamera zeigt: Ein Angestellter greift nach dem Schrank in seine Tasche."
+   ],
+   [
+    "🚓",
+    "Die Polizei führt ihn ab, findet nichts. Er wird [fristlos entlassen]."
+   ]
+  ],
+  "frage": "Durfte die Fabrik ihn fristlos entlassen?",
+  "optionen": {
+   "A": "Ja, das Video war verdächtig genug.",
+   "B": "Nein, sie hätte ihn zuerst anhören müssen."
+  },
+  "gestern": {
+   "nr": "027",
+   "titel": "Like unter Beleidigung",
+   "richtig": "B",
+   "text": "Nein, ein Like heisst nicht volle Zustimmung."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "CH",
+    "label": "Auflösung · Fall 028",
+    "ergebnis": {
+     "key": "B",
+     "text": "Richtig: Nein, die Entlassung war ungerechtfertigt."
+    },
+    "headline": "Erst fragen, dann feuern",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Das Bundesgericht weist die Beschwerde der Fabrik ab. Sie zahlt den Lohn bis zum ordentlichen Ende und 10'000 Franken Entschädigung."
+     ],
+     [
+      "Warum",
+      "Bei einem Verdacht muss die Firma den Fall sofort abklären. Sie hätte ihn anhören und mit dem Video konfrontieren müssen."
+     ],
+     [
+      "Gut zu wissen",
+      "Die Abführung vor den Kollegen war für ihn besonders belastend. Das floss in die Entschädigung ein."
+     ]
+    ],
+    "quelle": "Bundesgericht, Urteil vom 11.05.2026, 4A_524/2025",
+    "hinweis": "Gilt für die Schweiz · Keine Rechtsberatung",
+    "bild": "../../img/8735031.jpg",
+    "bild_pos": "40% 40%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/8735031.jpg",
+    "bild_pos": "40% 40%",
+    "position": "unten",
+    "label": "Fall 028",
+    "badge": "CH",
+    "titel": "Gold verschwunden: Durfte die Fabrik ihn feuern?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 028",
+    "badge": "CH",
+    "sachverhalt": [
+     "In einer Uhrenfabrik liegen 60 Gramm Goldspäne in einer Schublade. Eine Kamera filmt den Schrank.",
+     "Ein Angestellter beugt sich kurz vor den Schrank und greift danach in seine Tasche. Die Firma ruft die Polizei.",
+     "Die Polizei führt ihn vor den Kollegen ab und findet nichts. Er wird trotzdem fristlos entlassen."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 028",
+    "badge": "CH",
+    "frage": "Durfte die Fabrik ihn fristlos entlassen?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, das Video war verdächtig genug."
+     },
+     {
+      "key": "B",
+      "text": "Nein, sie hätte ihn zuerst anhören müssen."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Gold verschwunden – durfte die Fabrik ihn fristlos entlassen?\nA: Ja, das Video war verdächtig genug.\nB: Nein, sie hätte ihn zuerst anhören müssen.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nKennst du jemanden, der schon unter Verdacht stand? Schick's weiter.\n\nFall 028: Bundesgericht, Urteil vom 11.05.2026, 4A_524/2025 · Gilt für die Schweiz · Keine Rechtsberatung · Mit KI erstellt\n#arbeit #kündigung #schweiz #urteil"
+}

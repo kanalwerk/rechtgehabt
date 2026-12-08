@@ -1,0 +1,140 @@
+{
+ "datum": "2026-12-14",
+ "thema": "Arbeit: Krankschreibung online gekauft",
+ "land": "DE",
+ "quellen": [
+  {
+   "titel": "LAG Hamm 14 SLa 145/25 (NRWE)",
+   "url": "https://nrwe.justiz.nrw.de/arbgs/hamm/lag_hamm/j2025/14_SLa_145_25_Urteil_20250905.html",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "031",
+  "land": "DE",
+  "bild": "../../img/1979674.jpg",
+  "bild_pos": "50% 50%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "Krank per Klick – ganz [ohne Arzt]",
+  "stempel": "ERWISCHT!",
+  "zeilen": [
+   [
+    "🛋️",
+    "Ein IT-Berater meldet sich für [eine Woche] krank."
+   ],
+   [
+    "📱",
+    "Die Krankschreibung kauft er online: nur ein Fragebogen, [kein Arzt]."
+   ],
+   [
+    "📩",
+    "Die Firma merkt es und kündigt ihm fristlos."
+   ]
+  ],
+  "frage": "Durfte die Firma ihn fristlos kündigen?",
+  "optionen": {
+   "A": "Ja, er hat die Firma getäuscht.",
+   "B": "Nein, er hatte ja eine Krankschreibung."
+  },
+  "gestern": {
+   "nr": "030",
+   "titel": "Hausbau teurer als geplant",
+   "richtig": "B",
+   "text": "Nein, 8 Prozent mehr müssen sie hinnehmen."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "DE",
+    "label": "Auflösung · Fall 031",
+    "ergebnis": {
+     "key": "A",
+     "text": "Richtig: Ja, die Kündigung gilt."
+    },
+    "headline": "Gekaufte Krankschreibung kostet den Job",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Das Landesarbeitsgericht weist seine Klage ab. Die fristlose Kündigung ist wirksam, auch ohne Abmahnung."
+     ],
+     [
+      "Warum",
+      "Er hat so getan, als hätte ihn ein Arzt untersucht. Das ist ein schwerer Vertrauensbruch."
+     ],
+     [
+      "Gut zu wissen",
+      "Eine Krankschreibung braucht immer einen echten Arztkontakt, in der Praxis, per Video oder am Telefon."
+     ]
+    ],
+    "quelle": "LAG Hamm, Urteil vom 05.09.2025, 14 SLa 145/25 (Revision nicht zugelassen)",
+    "hinweis": "Gilt für Deutschland · Keine Rechtsberatung",
+    "bild": "../../img/1979674.jpg",
+    "bild_pos": "50% 50%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/1979674.jpg",
+    "bild_pos": "50% 50%",
+    "position": "unten",
+    "label": "Fall 031",
+    "badge": "DE",
+    "titel": "Gekaufte Krankschreibung: Kündigung ok?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 031",
+    "badge": "DE",
+    "sachverhalt": [
+     "Ein IT-Berater meldet sich für eine Woche krank.",
+     "Die Krankschreibung hat er online gekauft. Er füllte nur einen Fragebogen aus, mit keinem Arzt hat er gesprochen.",
+     "Die Firma findet das heraus und kündigt ihm fristlos."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 031",
+    "badge": "DE",
+    "frage": "Durfte die Firma ihn fristlos kündigen?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, er hat die Firma getäuscht."
+     },
+     {
+      "key": "B",
+      "text": "Nein, er hatte ja eine Krankschreibung."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Gekaufte Krankschreibung – durfte die Firma ihn fristlos kündigen?\nA: Ja, er hat die Firma getäuscht.\nB: Nein, er hatte ja eine Krankschreibung.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nKennst du jemanden, der so etwas versuchen würde? Schick's weiter.\n\nFall 031: LAG Hamm, Urteil vom 05.09.2025, 14 SLa 145/25 (Revision nicht zugelassen) · Gilt für Deutschland · Keine Rechtsberatung · Mit KI erstellt\n#arbeit #krankschreibung #deutschland #urteil"
+}

@@ -1,5 +1,5 @@
 {
- "naechste_nr": 27,
+ "naechste_nr": 34,
  "faelle": [
   {
    "nr": "001",
@@ -2175,6 +2175,665 @@
    ],
    "verwendet_am": null,
    "geplant_fuer": "2026-12-09"
+  },
+  {
+   "nr": "027",
+   "status": "geplant",
+   "land": "AT",
+   "bereich": "Internet und Handy",
+   "thema": "Internet: Like unter Beleidigung",
+   "gericht": "OGH",
+   "datum": "2026-05-26",
+   "aktenzeichen": "6 Ob 26/26f",
+   "rechtskraft": "Höchstgericht",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "OGH 6 Ob 26/26f",
+     "url": "https://www.ogh.gv.at/entscheidungen/entscheidungen-ogh/keine-ehrenbeleidigung-durch-das-liken-des-posting-eines-dritten-in-einem-sozialen-medium/",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "B",
+   "bild": {
+    "pixabay": 533232,
+    "pos": "75% 50%"
+   },
+   "gefuehl": "Neugier",
+   "texte": {
+    "de": {
+     "titel": "Like unter Beleidigung: Kann man es verbieten?",
+     "sachverhalt": [
+      "Ein Mann postet auf Facebook ein Foto von einer Familienfeier mit seiner Frau.",
+      "Ein anderer schreibt einen beleidigenden Kommentar darunter.",
+      "Eine Frau setzt unter diesen Kommentar ein «Gefällt mir». Der Mann will ihr das gerichtlich verbieten lassen."
+     ],
+     "frage": "Kann er ihr das Liken verbieten lassen?",
+     "optionen": {
+      "A": "Ja, das Like ist auch eine Beleidigung.",
+      "B": "Nein, ein Like heisst nicht volle Zustimmung."
+     },
+     "ergebnis": "Richtig: Nein, das Like bleibt erlaubt.",
+     "headline": "Ein Like ist noch keine Beleidigung",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Der OGH weist den Antrag ab. Die Frau muss nichts unterlassen und nichts zahlen."
+      ],
+      [
+       "Warum",
+       "Entscheidend ist, wie andere das Like verstehen. Hier drückte es nur allgemeine Abneigung aus, keine Zustimmung zu jedem Wort."
+      ],
+      [
+       "Gut zu wissen",
+       "Ob ein Like eine Beleidigung ist, hängt vom Zusammenhang ab. In einem anderen Fall kann es anders ausgehen."
+      ]
+     ],
+     "quelle": "OGH, Beschluss vom 26.05.2026, 6 Ob 26/26f",
+     "gilt": "Gilt für Österreich",
+     "teilen": "Likest du schnell mal was? Schick's weiter.",
+     "hashtags": [
+      "#socialmedia",
+      "#like",
+      "#österreich",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Ein [Like] unter einer Beleidigung – vor Gericht?",
+      "stempel": "GEFÄLLT MIR?!",
+      "zeilen": [
+       [
+        "📸",
+        "Ein Mann postet ein Foto von einer Familienfeier mit seiner Frau."
+       ],
+       [
+        "💬",
+        "Jemand schreibt einen [beleidigenden] Kommentar darunter."
+       ],
+       [
+        "👍",
+        "Eine Frau likt den Kommentar. Er will ihr das [verbieten] lassen."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-08",
+     "lauf": "woche (Primärquelle gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-10"
+  },
+  {
+   "nr": "028",
+   "status": "geplant",
+   "land": "CH",
+   "bereich": "Arbeit",
+   "thema": "Arbeit: Uhrmacher wegen Verdacht entlassen",
+   "gericht": "Bundesgericht",
+   "datum": "2026-05-11",
+   "aktenzeichen": "4A_524/2025",
+   "rechtskraft": "Höchstgericht",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "Bundesgericht 4A_524/2025",
+     "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza://11-05-2026-4A_524-2025&lang=de&type=show_document",
+     "art": "primaer"
+    },
+    {
+     "titel": "Beobachter",
+     "url": "https://www.beobachter.ch/gesetze-recht/uhrmacher-von-der-polizei-abgefuhrt-am-ende-zahlt-der-chef-10000-franken-977778",
+     "art": "hinweis"
+    }
+   ],
+   "richtig": "B",
+   "bild": {
+    "pixabay": 8735031,
+    "pos": "40% 40%"
+   },
+   "gefuehl": "Mitleid",
+   "texte": {
+    "de": {
+     "titel": "Gold verschwunden: Durfte die Fabrik ihn feuern?",
+     "sachverhalt": [
+      "In einer Uhrenfabrik liegen 60 Gramm Goldspäne in einer Schublade. Eine Kamera filmt den Schrank.",
+      "Ein Angestellter beugt sich kurz vor den Schrank und greift danach in seine Tasche. Die Firma ruft die Polizei.",
+      "Die Polizei führt ihn vor den Kollegen ab und findet nichts. Er wird trotzdem fristlos entlassen."
+     ],
+     "frage": "Durfte die Fabrik ihn fristlos entlassen?",
+     "optionen": {
+      "A": "Ja, das Video war verdächtig genug.",
+      "B": "Nein, sie hätte ihn zuerst anhören müssen."
+     },
+     "ergebnis": "Richtig: Nein, die Entlassung war ungerechtfertigt.",
+     "headline": "Erst fragen, dann feuern",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Das Bundesgericht weist die Beschwerde der Fabrik ab. Sie zahlt den Lohn bis zum ordentlichen Ende und 10'000 Franken Entschädigung."
+      ],
+      [
+       "Warum",
+       "Bei einem Verdacht muss die Firma den Fall sofort abklären. Sie hätte ihn anhören und mit dem Video konfrontieren müssen."
+      ],
+      [
+       "Gut zu wissen",
+       "Die Abführung vor den Kollegen war für ihn besonders belastend. Das floss in die Entschädigung ein."
+      ]
+     ],
+     "quelle": "Bundesgericht, Urteil vom 11.05.2026, 4A_524/2025",
+     "gilt": "Gilt für die Schweiz",
+     "teilen": "Kennst du jemanden, der schon unter Verdacht stand? Schick's weiter.",
+     "hashtags": [
+      "#arbeit",
+      "#kündigung",
+      "#schweiz",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Gold weg – und er wird [vor allen abgeführt]",
+      "stempel": "VERDÄCHTIG?!",
+      "zeilen": [
+       [
+        "⌚",
+        "In einer Uhrenfabrik liegen [60 Gramm Goldspäne] in einer Schublade."
+       ],
+       [
+        "📹",
+        "Die Kamera zeigt: Ein Angestellter greift nach dem Schrank in seine Tasche."
+       ],
+       [
+        "🚓",
+        "Die Polizei führt ihn ab, findet nichts. Er wird [fristlos entlassen]."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-08",
+     "lauf": "woche (Primärquelle gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-11"
+  },
+  {
+   "nr": "029",
+   "status": "geplant",
+   "land": "DE",
+   "bereich": "Reisen",
+   "thema": "Reisen: Wohnmobil ohne Strom",
+   "gericht": "AG München",
+   "datum": "2025-12-04",
+   "aktenzeichen": "233 C 16119/24",
+   "rechtskraft": "rechtskräftig",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "AG München, Pressemitteilung 12/2026",
+     "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/amtsgerichte/muenchen/presse/2026/12.php",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "A",
+   "bild": {
+    "pixabay": 2788677,
+    "pos": "50% 60%"
+   },
+   "gefuehl": "Ärger",
+   "texte": {
+    "de": {
+     "titel": "Wohnmobil ohne Strom: Geld zurück?",
+     "sachverhalt": [
+      "Ein Mann mietet für vier Wochen ein Wohnmobil für 3612 Euro und fährt nach Dänemark.",
+      "In der ersten Nacht fallen die 12-Volt-Steckdosen aus. Der Vermieter kann weder reparieren noch ein Ersatzfahrzeug stellen.",
+      "Der Mann bricht ab, kündigt fristlos und will sein Geld zurück."
+     ],
+     "frage": "Bekommt er sein Geld zurück?",
+     "optionen": {
+      "A": "Ja, fast den ganzen Mietpreis.",
+      "B": "Nein, das ist nur ein kleiner Mangel."
+     },
+     "ergebnis": "Richtig: Ja, 3412,71 Euro.",
+     "headline": "Ohne Strom keine Ferien",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Das Gericht spricht ihm 3412,71 Euro zu. Nur für die ersten Tage behält der Vermieter einen Teil."
+      ],
+      [
+       "Warum",
+       "Ein Wohnmobil dient auch zum Wohnen. Fällt der Strom aus und hilft der Vermieter nicht, darf man fristlos kündigen."
+      ],
+      [
+       "Gut zu wissen",
+       "Mängel sofort melden und dem Vermieter Gelegenheit geben, sie zu beheben."
+      ]
+     ],
+     "quelle": "AG München, Urteil vom 04.12.2025, 233 C 16119/24 (rechtskräftig)",
+     "gilt": "Gilt für Deutschland",
+     "teilen": "Planst du Ferien im Wohnmobil? Schick's weiter.",
+     "hashtags": [
+      "#wohnmobil",
+      "#reiserecht",
+      "#deutschland",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "[3612 €] für ein Wohnmobil – und plötzlich kein Strom",
+      "stempel": "STROM WEG!",
+      "zeilen": [
+       [
+        "🚐",
+        "Ein Mann mietet für [vier Wochen] ein Wohnmobil und fährt nach Dänemark."
+       ],
+       [
+        "🔌",
+        "In der ersten Nacht fallen die [Steckdosen] aus."
+       ],
+       [
+        "📵",
+        "Der Vermieter kann nicht helfen. Der Mann bricht ab und will sein Geld zurück."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-08",
+     "lauf": "woche (Primärquelle gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-12"
+  },
+  {
+   "nr": "030",
+   "status": "geplant",
+   "land": "AT",
+   "bereich": "Einkaufen und Verträge",
+   "thema": "Handwerk: Hausbau teurer als Kostenvoranschlag",
+   "gericht": "OGH",
+   "datum": "2026-09-29",
+   "aktenzeichen": "6 Ob 90/26t",
+   "rechtskraft": "Höchstgericht",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "OGH 6 Ob 90/26t",
+     "url": "https://www.ogh.gv.at/entscheidungen/entscheidungen-ogh/keine-betraechtliche-ueberschreitung-eines-kostenvoranschlags/",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "B",
+   "bild": {
+    "pixabay": 5737012,
+    "pos": "50% 45%"
+   },
+   "gefuehl": "Ärger",
+   "texte": {
+    "de": {
+     "titel": "Hausbau teurer als geplant: Müssen sie zahlen?",
+     "sachverhalt": [
+      "Ein Paar lässt den Rohbau seines Einfamilienhauses bauen. Das Angebot lautet auf 197.551 Euro.",
+      "Am Ende kostet der Bau rund 213.000 Euro, etwa 8 Prozent mehr.",
+      "Das Paar bezahlt mehrere Rechnungen nicht. Die Baufirma klagt."
+     ],
+     "frage": "Dürfen sie die Mehrkosten verweigern?",
+     "optionen": {
+      "A": "Ja, ausgemacht ist ausgemacht.",
+      "B": "Nein, 8 Prozent mehr müssen sie hinnehmen."
+     },
+     "ergebnis": "Richtig: Nein, sie müssen zahlen.",
+     "headline": "8 Prozent mehr sind noch erlaubt",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Der OGH gibt der Baufirma recht. Die Mehrkosten sind nicht beträchtlich, das Paar muss zahlen."
+      ],
+      [
+       "Warum",
+       "Bei einem Kostenvoranschlag ohne Garantie muss man kleinere Überschreitungen hinnehmen. Früher galten erst 14 oder 30 Prozent als beträchtlich."
+      ],
+      [
+       "Gut zu wissen",
+       "Wer sicher sein will, verlangt einen Kostenvoranschlag mit Garantie oder einen Fixpreis."
+      ]
+     ],
+     "quelle": "OGH, Entscheidung vom 29.09.2026, 6 Ob 90/26t",
+     "gilt": "Gilt für Österreich",
+     "teilen": "Baust oder renovierst du gerade? Schick's weiter.",
+     "hashtags": [
+      "#hausbau",
+      "#handwerker",
+      "#österreich",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Das Haus kostet plötzlich [16.000 € mehr]",
+      "stempel": "TEURER!",
+      "zeilen": [
+       [
+        "🏗️",
+        "Ein Paar lässt den Rohbau seines Hauses bauen. Angebot: [197.551 Euro]."
+       ],
+       [
+        "🧾",
+        "Am Ende kostet der Bau rund 213.000 Euro – etwa [8 Prozent mehr]."
+       ],
+       [
+        "✋",
+        "Das Paar zahlt mehrere Rechnungen nicht. Die Baufirma klagt."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-08",
+     "lauf": "woche (Primärquelle gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-13"
+  },
+  {
+   "nr": "031",
+   "status": "geplant",
+   "land": "DE",
+   "bereich": "Arbeit",
+   "thema": "Arbeit: Krankschreibung online gekauft",
+   "gericht": "LAG Hamm",
+   "datum": "2025-09-05",
+   "aktenzeichen": "14 SLa 145/25",
+   "rechtskraft": "Revision nicht zugelassen",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "LAG Hamm 14 SLa 145/25 (NRWE)",
+     "url": "https://nrwe.justiz.nrw.de/arbgs/hamm/lag_hamm/j2025/14_SLa_145_25_Urteil_20250905.html",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "A",
+   "bild": {
+    "pixabay": 1979674,
+    "pos": "50% 50%"
+   },
+   "gefuehl": "Schadenfreude",
+   "texte": {
+    "de": {
+     "titel": "Gekaufte Krankschreibung: Kündigung ok?",
+     "sachverhalt": [
+      "Ein IT-Berater meldet sich für eine Woche krank.",
+      "Die Krankschreibung hat er online gekauft. Er füllte nur einen Fragebogen aus, mit keinem Arzt hat er gesprochen.",
+      "Die Firma findet das heraus und kündigt ihm fristlos."
+     ],
+     "frage": "Durfte die Firma ihn fristlos kündigen?",
+     "optionen": {
+      "A": "Ja, er hat die Firma getäuscht.",
+      "B": "Nein, er hatte ja eine Krankschreibung."
+     },
+     "ergebnis": "Richtig: Ja, die Kündigung gilt.",
+     "headline": "Gekaufte Krankschreibung kostet den Job",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Das Landesarbeitsgericht weist seine Klage ab. Die fristlose Kündigung ist wirksam, auch ohne Abmahnung."
+      ],
+      [
+       "Warum",
+       "Er hat so getan, als hätte ihn ein Arzt untersucht. Das ist ein schwerer Vertrauensbruch."
+      ],
+      [
+       "Gut zu wissen",
+       "Eine Krankschreibung braucht immer einen echten Arztkontakt, in der Praxis, per Video oder am Telefon."
+      ]
+     ],
+     "quelle": "LAG Hamm, Urteil vom 05.09.2025, 14 SLa 145/25 (Revision nicht zugelassen)",
+     "gilt": "Gilt für Deutschland",
+     "teilen": "Kennst du jemanden, der so etwas versuchen würde? Schick's weiter.",
+     "hashtags": [
+      "#arbeit",
+      "#krankschreibung",
+      "#deutschland",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Krank per Klick – ganz [ohne Arzt]",
+      "stempel": "ERWISCHT!",
+      "zeilen": [
+       [
+        "🛋️",
+        "Ein IT-Berater meldet sich für [eine Woche] krank."
+       ],
+       [
+        "📱",
+        "Die Krankschreibung kauft er online: nur ein Fragebogen, [kein Arzt]."
+       ],
+       [
+        "📩",
+        "Die Firma merkt es und kündigt ihm fristlos."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-08",
+     "lauf": "woche (Primärquelle gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-14"
+  },
+  {
+   "nr": "032",
+   "status": "geplant",
+   "land": "CH",
+   "bereich": "Nachbarn",
+   "thema": "Nachbarn: Schweinestall stinkt",
+   "gericht": "Bundesgericht",
+   "datum": "2026-08-04",
+   "aktenzeichen": "1C_30/2026",
+   "rechtskraft": "Höchstgericht",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "Bundesgericht 1C_30/2026",
+     "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza://04-08-2026-1C_30-2026&lang=de&type=show_document",
+     "art": "primaer"
+    },
+    {
+     "titel": "Aargauer Zeitung",
+     "url": "https://www.aargauerzeitung.ch/aargau/zurzibiet/aargauer-schweinestall-muss-nach-bundesgericht-entscheid-saniert-werden-ld.4218591",
+     "art": "hinweis"
+    }
+   ],
+   "richtig": "B",
+   "bild": {
+    "pixabay": 2613125,
+    "pos": "50% 45%"
+   },
+   "gefuehl": "Schadenfreude",
+   "texte": {
+    "de": {
+     "titel": "Schweinegestank: Muss er zum Test?",
+     "sachverhalt": [
+      "Ein Bauer im Aargau hält Mastschweine direkt neben einer Wohnzone. Die Nachbarn klagen seit Jahren über den Gestank.",
+      "Der Kanton verlangt weniger Schweine, einen Abluftwäscher und Windschutznetze.",
+      "Danach sollen Testpersonen ein Jahr lang riechen, ob es besser ist. Der Bauer findet das unnötig."
+     ],
+     "frage": "Kann er den Geruchstest verhindern?",
+     "optionen": {
+      "A": "Ja, der Test ist unverhältnismässig.",
+      "B": "Nein, er muss ihn machen lassen."
+     },
+     "ergebnis": "Richtig: Nein, der Test kommt.",
+     "headline": "Jetzt wird nachgeschnüffelt",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Das Bundesgericht weist die Beschwerde des Bauern ab. Er muss sanieren, den Test zulassen und 4000 Franken Gerichtskosten zahlen."
+      ],
+      [
+       "Warum",
+       "Nur mit Testpersonen lässt sich prüfen, ob der Gestank nach der Sanierung wirklich erträglich ist."
+      ],
+      [
+       "Gut zu wissen",
+       "Auch Landwirtschaft muss Rücksicht auf Wohnzonen nehmen. Bei übermässigem Geruch kann der Kanton eine Sanierung anordnen."
+      ]
+     ],
+     "quelle": "Bundesgericht, Urteil vom 04.08.2026, 1C_30/2026",
+     "gilt": "Gilt für die Schweiz",
+     "teilen": "Wohnst du auf dem Land? Schick's weiter.",
+     "hashtags": [
+      "#nachbarn",
+      "#landwirtschaft",
+      "#schweiz",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Testpersonen sollen am [Schweinestall] schnüffeln",
+      "stempel": "STINKT'S?!",
+      "zeilen": [
+       [
+        "🐷",
+        "Ein Bauer hält Mastschweine direkt neben einer [Wohnzone]."
+       ],
+       [
+        "🤢",
+        "Die Nachbarn klagen seit Jahren über den Gestank. Der Kanton verlangt einen Umbau."
+       ],
+       [
+        "👃",
+        "Danach sollen [Testpersonen] ein Jahr lang riechen. Der Bauer wehrt sich."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-08",
+     "lauf": "woche (Primärquelle gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-15"
+  },
+  {
+   "nr": "033",
+   "status": "geplant",
+   "land": "DE",
+   "bereich": "Wohnen",
+   "thema": "Wohnen: Balkonkraftwerk sichtbar montiert",
+   "gericht": "BGH",
+   "datum": "2026-11-25",
+   "aktenzeichen": "VIII ZR 248/25",
+   "rechtskraft": "Höchstgericht",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "BGH VIII ZR 248/25 (Pressemitteilung)",
+     "url": "https://dejure.org/dienste/vernetzung/rechtsprechung?Gericht=BGH&Datum=25.11.2026&Aktenzeichen=VIII%20ZR%20248%2F25",
+     "art": "primaer"
+    },
+    {
+     "titel": "beck-aktuell",
+     "url": "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-viiizr24825-wohnungsgenossenschaft-muss-solarpeneels-an-balkon-dulden-2026-11-26",
+     "art": "hinweis"
+    }
+   ],
+   "richtig": "A",
+   "bild": {
+    "pixabay": 8141275,
+    "pos": "50% 60%"
+   },
+   "gefuehl": "Freude",
+   "texte": {
+    "de": {
+     "titel": "Balkonkraftwerk: Darf es bleiben?",
+     "sachverhalt": [
+      "Ein Mieter darf ein Balkonkraftwerk anbringen, aber nur unsichtbar unter der Brüstung.",
+      "Er hängt die Solarpaneele trotzdem gut sichtbar aussen an den Balkon.",
+      "Die Wohnungsgenossenschaft mahnt ihn ab und klagt auf Entfernung."
+     ],
+     "frage": "Darf er die Solarpaneele hängen lassen?",
+     "optionen": {
+      "A": "Ja, sie dürfen bleiben.",
+      "B": "Nein, er hat sich nicht an die Auflage gehalten."
+     },
+     "ergebnis": "Richtig: Ja, die Paneele bleiben.",
+     "headline": "Balkonkraftwerke gehören zum modernen Wohnen",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Der BGH weist die Klage der Genossenschaft ab. Der Mieter darf die Paneele hängen lassen."
+      ],
+      [
+       "Warum",
+       "Mieter haben einen Anspruch auf ein Balkonkraftwerk. Eine bloss optische Veränderung reicht nicht, um es zu verbieten."
+      ],
+      [
+       "Gut zu wissen",
+       "Eine Erlaubnis braucht es trotzdem. Der Vermieter darf sie aber nur aus wichtigen Gründen verweigern."
+      ]
+     ],
+     "quelle": "BGH, Urteil vom 25.11.2026, VIII ZR 248/25",
+     "gilt": "Gilt für Deutschland",
+     "teilen": "Willst du Strom vom Balkon? Schick's weiter.",
+     "hashtags": [
+      "#balkonkraftwerk",
+      "#mietrecht",
+      "#deutschland",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "[Solarstrom] vom Balkon – muss er abmontieren?",
+      "stempel": "ABHÄNGEN?!",
+      "zeilen": [
+       [
+        "☀️",
+        "Ein Mieter darf ein Balkonkraftwerk anbringen – aber nur [unsichtbar]."
+       ],
+       [
+        "🔧",
+        "Er hängt die Paneele trotzdem gut sichtbar aussen an den Balkon."
+       ],
+       [
+        "🏢",
+        "Die Genossenschaft klagt: Die Paneele [müssen weg]!"
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-08",
+     "lauf": "woche (Primärquelle gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-16"
   }
  ]
 }

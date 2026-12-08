@@ -1,0 +1,140 @@
+{
+ "datum": "2026-12-10",
+ "thema": "Internet: Like unter Beleidigung",
+ "land": "AT",
+ "quellen": [
+  {
+   "titel": "OGH 6 Ob 26/26f",
+   "url": "https://www.ogh.gv.at/entscheidungen/entscheidungen-ogh/keine-ehrenbeleidigung-durch-das-liken-des-posting-eines-dritten-in-einem-sozialen-medium/",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "027",
+  "land": "AT",
+  "bild": "../../img/533232.jpg",
+  "bild_pos": "75% 50%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "Ein [Like] unter einer Beleidigung – vor Gericht?",
+  "stempel": "GEFÄLLT MIR?!",
+  "zeilen": [
+   [
+    "📸",
+    "Ein Mann postet ein Foto von einer Familienfeier mit seiner Frau."
+   ],
+   [
+    "💬",
+    "Jemand schreibt einen [beleidigenden] Kommentar darunter."
+   ],
+   [
+    "👍",
+    "Eine Frau likt den Kommentar. Er will ihr das [verbieten] lassen."
+   ]
+  ],
+  "frage": "Kann er ihr das Liken verbieten lassen?",
+  "optionen": {
+   "A": "Ja, das Like ist auch eine Beleidigung.",
+   "B": "Nein, ein Like heisst nicht volle Zustimmung."
+  },
+  "gestern": {
+   "nr": "026",
+   "titel": "Drohne über dem Dach",
+   "richtig": "A",
+   "text": "Ja, die Firma darf das Dach filmen."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "AT",
+    "label": "Auflösung · Fall 027",
+    "ergebnis": {
+     "key": "B",
+     "text": "Richtig: Nein, das Like bleibt erlaubt."
+    },
+    "headline": "Ein Like ist noch keine Beleidigung",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Der OGH weist den Antrag ab. Die Frau muss nichts unterlassen und nichts zahlen."
+     ],
+     [
+      "Warum",
+      "Entscheidend ist, wie andere das Like verstehen. Hier drückte es nur allgemeine Abneigung aus, keine Zustimmung zu jedem Wort."
+     ],
+     [
+      "Gut zu wissen",
+      "Ob ein Like eine Beleidigung ist, hängt vom Zusammenhang ab. In einem anderen Fall kann es anders ausgehen."
+     ]
+    ],
+    "quelle": "OGH, Beschluss vom 26.05.2026, 6 Ob 26/26f",
+    "hinweis": "Gilt für Österreich · Keine Rechtsberatung",
+    "bild": "../../img/533232.jpg",
+    "bild_pos": "75% 50%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/533232.jpg",
+    "bild_pos": "75% 50%",
+    "position": "unten",
+    "label": "Fall 027",
+    "badge": "AT",
+    "titel": "Like unter Beleidigung: Kann man es verbieten?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 027",
+    "badge": "AT",
+    "sachverhalt": [
+     "Ein Mann postet auf Facebook ein Foto von einer Familienfeier mit seiner Frau.",
+     "Ein anderer schreibt einen beleidigenden Kommentar darunter.",
+     "Eine Frau setzt unter diesen Kommentar ein «Gefällt mir». Der Mann will ihr das gerichtlich verbieten lassen."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 027",
+    "badge": "AT",
+    "frage": "Kann er ihr das Liken verbieten lassen?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, das Like ist auch eine Beleidigung."
+     },
+     {
+      "key": "B",
+      "text": "Nein, ein Like heisst nicht volle Zustimmung."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Like unter Beleidigung – kann er ihr das Liken verbieten lassen?\nA: Ja, das Like ist auch eine Beleidigung.\nB: Nein, ein Like heisst nicht volle Zustimmung.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nLikest du schnell mal was? Schick's weiter.\n\nFall 027: OGH, Beschluss vom 26.05.2026, 6 Ob 26/26f · Gilt für Österreich · Keine Rechtsberatung · Mit KI erstellt\n#socialmedia #like #österreich #urteil"
+}
