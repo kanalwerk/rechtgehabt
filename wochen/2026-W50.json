@@ -1,0 +1,10 @@
+{"woche": 50, "von": "07.12.", "bis": "12.12.",
+ "quelle": "wird am 13.12. vom Sonntagslauf gefüllt",
+ "faelle": [
+  {"nr": "025", "stimmen": {"A": 0, "B": 0}},
+  {"nr": "020", "stimmen": {"A": 0, "B": 0}},
+  {"nr": "026", "stimmen": {"A": 0, "B": 0}},
+  {"nr": "027", "stimmen": {"A": 0, "B": 0}},
+  {"nr": "028", "stimmen": {"A": 0, "B": 0}},
+  {"nr": "029", "stimmen": {"A": 0, "B": 0}}
+ ]}
