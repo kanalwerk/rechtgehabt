@@ -1520,7 +1520,7 @@
   },
   {
    "nr": "020",
-   "status": "geplant",
+   "status": "verwendet",
    "land": "CH",
    "bereich": "Tiere",
    "thema": "Tiere: Verbotener Rassetyp",
@@ -1611,7 +1611,7 @@
      "lauf": "woche (Primärquelle gelesen)"
     }
    ],
-   "verwendet_am": null,
+   "verwendet_am": "2026-12-08",
    "gefuehl": "Mitleid",
    "geplant_fuer": "2026-12-08"
   },
