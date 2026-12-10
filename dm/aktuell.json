@@ -5,19 +5,19 @@
   "messages": [
    {
     "type": "text",
-    "text": "Deine Antwort gilt für Fall 026 «Drohne über dem Dach»."
+    "text": "Deine Antwort gilt für Fall 027 «Like unter Beleidigung»."
    }
   ],
   "actions": [
    {
     "action": "set_field_value",
     "field_name": "fall",
-    "value": "026"
+    "value": "027"
    },
    {
     "action": "set_field_value",
     "field_name": "fall_titel",
-    "value": "Drohne über dem Dach"
+    "value": "Like unter Beleidigung"
    }
   ],
   "quick_replies": []
