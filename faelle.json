@@ -2270,7 +2270,7 @@
   },
   {
    "nr": "028",
-   "status": "geplant",
+   "status": "verwendet",
    "land": "CH",
    "bereich": "Arbeit",
    "thema": "Arbeit: Uhrmacher wegen Verdacht entlassen",
@@ -2362,7 +2362,7 @@
      "lauf": "woche (Primärquelle gelesen)"
     }
    ],
-   "verwendet_am": null,
+   "verwendet_am": "2026-12-11",
    "geplant_fuer": "2026-12-11"
   },
   {
