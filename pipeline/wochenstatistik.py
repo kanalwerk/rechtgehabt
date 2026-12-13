@@ -81,7 +81,7 @@ def v1(w, faelle, summe, out):
 .verlauf{{position:absolute;inset:0;background:linear-gradient(180deg,rgba(24,33,58,.35) 0%,rgba(24,33,58,.92) 55%,{F['dunkel']} 100%)}}
 .inhalt{{position:absolute;left:80px;right:80px}}
 .label{{font-weight:800;font-size:30px;letter-spacing:.16em;color:#FFD34D}}
-.h1{{font-family:'Source Serif 4';font-weight:900;font-size:104px;line-height:1;letter-spacing:-.03em;margin-top:18px}}
+.h1{{font-family:'Source Serif 4';font-weight:900;font-size:104px;line-height:1.1;letter-spacing:-.03em;margin-top:18px}}
 .riesig{{font-family:'Source Serif 4';font-weight:900;font-size:300px;line-height:.9;color:#FFD34D;letter-spacing:-.04em}}
 .unter{{font-size:38px;color:{F['ged_dunkel']};margin-top:16px;line-height:1.3}}
 .wisch{{position:absolute;right:80px;bottom:70px;font-weight:800;font-size:34px;color:#fff}}
