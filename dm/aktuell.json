@@ -5,19 +5,19 @@
   "messages": [
    {
     "type": "text",
-    "text": "Deine Antwort gilt für Fall 029 «Wohnmobil ohne Strom»."
+    "text": "Deine Antwort gilt für Fall 030 «Hausbau teurer als geplant»."
    }
   ],
   "actions": [
    {
     "action": "set_field_value",
     "field_name": "fall",
-    "value": "029"
+    "value": "030"
    },
    {
     "action": "set_field_value",
     "field_name": "fall_titel",
-    "value": "Wohnmobil ohne Strom"
+    "value": "Hausbau teurer als geplant"
    }
   ],
   "quick_replies": []
