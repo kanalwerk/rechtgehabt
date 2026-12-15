@@ -2643,7 +2643,7 @@
   },
   {
    "nr": "032",
-   "status": "geplant",
+   "status": "verwendet",
    "land": "CH",
    "bereich": "Nachbarn",
    "thema": "Nachbarn: Schweinestall stinkt",
@@ -2735,7 +2735,7 @@
      "lauf": "woche (Primärquelle gelesen)"
     }
    ],
-   "verwendet_am": null,
+   "verwendet_am": "2026-12-15",
    "geplant_fuer": "2026-12-15"
   },
   {
