@@ -62,7 +62,12 @@ def pz(q):
     return "–" if q is None else f"{round(q * 100)} %"
 
 
+OHNE_ZAHL = False  # --ohne-stimmenzahl (Wunsch Timo 19.12.2026): Anzahl Stimmen nirgends zeigen, nur Quoten
+
+
 def stimmen(n):
+    if OHNE_ZAHL:
+        return ""
     return f"{n} Stimme" if n == 1 else f"{n} Stimmen"
 
 
@@ -116,7 +121,7 @@ def v1(w, faelle, summe, out):
 <div class="inhalt" style="top:120px"><div class="label">WOCHENSTATISTIK · {w['von']}–{w['bis']}</div>
 <div class="h1">Wie oft hattet ihr <span class="gelb">recht</span>?</div></div>
 <div class="inhalt" style="top:640px"><div class="riesig">{pz(summe['quote'])}</div>
-<div class="unter">der Antworten waren richtig<br>{stimmen(summe['n'])} · {len(faelle)} echte Fälle aus DE · AT · CH</div></div>
+<div class="unter">der Antworten waren richtig<br>{(stimmen(summe['n']) + ' · ') if not OHNE_ZAHL else ''}{len(faelle)} echte Fälle aus DE · AT · CH</div></div>
 <div class="wisch">Alle Fälle →</div></div>""")
     for x in faelle:
         bars = ""
@@ -126,7 +131,7 @@ def v1(w, faelle, summe, out):
             bars += (f'<div class="b{" ok" if ok else ""}"><div class="fill" style="width:{q*100:.0f}%;background:{F["option"][i]}"></div>'
                      f'<div class="k" style="background:{F["option"][i]}">{o}</div><div class="t">{W.esc(x["optionen"][o])}</div>'
                      f'<div class="p">{pz(q) if x["n"] else "–"}</div>{"<span class=ok-label>SO URTEILTE DAS GERICHT</span>" if ok else ""}</div>')
-        info = stimmen(x["n"]) if x["n"] else "Noch keine Stimmen"
+        info = ("" if OHNE_ZAHL else stimmen(x["n"])) if x["n"] else "Noch keine Stimmen"
         folien.append(f"""<div class="f hell"><div class="foto" style="background-image:url({W.bild_uri(x['bild'])});background-position:{x['pos']}"></div>
 <div class="stempel">{W.esc(x['stempel'])}</div>
 <div class="kopf">FALL {x['nr']}<span class="lp">{laender_pills(x['land'])}</span></div>
@@ -264,7 +269,7 @@ body{{width:1080px;height:1920px;background:{F['hell']};overflow:hidden;position
         land += f'<div class="l"><div class="n">{LAND[l].upper()}</div><div class="q">{pz(q)}</div><div class="bar"><i style="width:{(q or 0)*100:.0f}%"></i></div></div>'
     body = f"""<div class="kopf"><div class="label">WOCHENSTATISTIK · {w['von']}–{w['bis']}</div>
 <div class="h1">So oft hattet ihr recht</div></div>
-<div class="score"><div class="gross">{pz(summe['quote'])}</div><div class="rechts"><b>{summe['r']} von {summe['n']}</b> Antworten richtig<br><span>{stimmen(summe['n'])} zu {len(faelle)} Fällen</span></div></div>
+<div class="score"><div class="gross">{pz(summe['quote'])}</div><div class="rechts">{("der Antworten richtig<br><span>" + str(len(faelle)) + " echte Fälle</span>") if OHNE_ZAHL else ("<b>" + str(summe['r']) + " von " + str(summe['n']) + "</b> Antworten richtig<br><span>" + stimmen(summe['n']) + " zu " + str(len(faelle)) + " Fällen</span>")}</div></div>
 <div class="raster">{kacheln}</div><div class="laender">{land}</div>
 <div class="fuss"><b>Und du?</b> Wie viele Fälle hättest du richtig gehabt? Heute um 18:15 kommt der nächste Fall.</div>"""
     W.rendere_bilder([{"html": f"<html><head><style>{css}</style></head><body>{body}</body></html>", "w": 1080, "h": 1920,
@@ -275,7 +280,10 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("woche"), ap.add_argument("out")
     ap.add_argument("--variante", default="alle"), ap.add_argument("--audio")
+    ap.add_argument("--ohne-stimmenzahl", action="store_true", help="Anzahl Stimmen nicht zeigen, nur Quoten")
     a = ap.parse_args()
+    global OHNE_ZAHL
+    OHNE_ZAHL = a.ohne_stimmenzahl
     out = pathlib.Path(a.out)
     out.mkdir(parents=True, exist_ok=True)
     w, faelle, summe = daten(a.woche)
