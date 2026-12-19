@@ -1,0 +1,135 @@
+{
+ "datum": "2026-12-20",
+ "thema": "Auto: Hersteller schickt Rechnung für Garantiereparatur",
+ "land": "DE",
+ "quellen": [
+  {
+   "titel": "AG München, Pressemitteilung 35/2026",
+   "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/amtsgerichte/muenchen/presse/2026/35.php",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "034",
+  "land": "DE",
+  "bild": "../../img/7100320.jpg",
+  "bild_pos": "50% 22%",
+  "foto_y": 0,
+  "stempel_y": 720,
+  "vor": "Ab vor Gericht",
+  "gross": "Rechnung über [1333 €] für eine Garantiereparatur",
+  "stempel": "ZAHLEN?!",
+  "zeilen": [
+   [
+    "🚙",
+    "Ein Mann kauft einen gebrauchten SUV. Er hat [Mängel]."
+   ],
+   [
+    "📝",
+    "Die Werkstatt repariert. Auf dem Auftrag steht: Der Händler zahlt."
+   ],
+   [
+    "😳",
+    "Der Händler weigert sich. Die Rechnung geht an den [Kunden]."
+   ]
+  ],
+  "frage": "Muss der Kunde die 1333 Euro zahlen?",
+  "optionen": {
+   "A": "Ja, er hat den Auftrag unterschrieben.",
+   "B": "Nein, laut Auftrag zahlt der Händler."
+  },
+  "gestern": null
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "DE",
+    "label": "Auflösung · Fall 034",
+    "ergebnis": {
+     "key": "B",
+     "text": "Richtig: Nein, er muss nicht zahlen."
+    },
+    "headline": "Was auf dem Auftrag steht, gilt",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Das Amtsgericht München weist die Klage des Herstellers ab. Der Kunde zahlt nichts."
+     ],
+     [
+      "Warum",
+      "Auf dem Auftrag stand ausdrücklich: Der Händler trägt die Kosten. Dass man den Kunden mündlich anders informiert habe, konnte der Hersteller nicht beweisen."
+     ],
+     [
+      "Gut zu wissen",
+      "Lies vor der Abgabe in der Werkstatt, wer laut Auftrag bezahlt – und lass dir Zusagen schriftlich geben."
+     ]
+    ],
+    "quelle": "AG München, Urteil vom 19.05.2026, 172 C 16395/25 (rechtskräftig)",
+    "hinweis": "Gilt für Deutschland · Keine Rechtsberatung",
+    "bild": "../../img/7100320.jpg",
+    "bild_pos": "50% 22%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/7100320.jpg",
+    "bild_pos": "50% 22%",
+    "position": "unten",
+    "label": "Fall 034",
+    "badge": "DE",
+    "titel": "Werkstattrechnung: Muss der Kunde zahlen?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 034",
+    "badge": "DE",
+    "sachverhalt": [
+     "Ein Münchner kauft einen gebrauchten SUV und reklamiert Mängel beim Händler.",
+     "Die Werkstatt des Herstellers repariert. Auf dem Auftrag steht: Der Händler zahlt.",
+     "Der Händler weigert sich. Nun schickt der Hersteller dem Kunden die Rechnung: 1333 Euro."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 034",
+    "badge": "DE",
+    "frage": "Muss der Kunde die 1333 Euro zahlen?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, er hat den Auftrag unterschrieben."
+     },
+     {
+      "key": "B",
+      "text": "Nein, laut Auftrag zahlt der Händler."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Werkstattrechnung – muss der Kunde die 1333 Euro zahlen?\nA: Ja, er hat den Auftrag unterschrieben.\nB: Nein, laut Auftrag zahlt der Händler.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nKennst du jemanden mit Ärger in der Werkstatt? Schick's weiter.\n\nFall 034: AG München, Urteil vom 19.05.2026, 172 C 16395/25 (rechtskräftig) · Gilt für Deutschland · Keine Rechtsberatung · Mit KI erstellt\n#auto #werkstatt #deutschland #urteil"
+}

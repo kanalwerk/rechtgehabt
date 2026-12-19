@@ -1,5 +1,5 @@
 {
- "naechste_nr": 34,
+ "naechste_nr": 41,
  "faelle": [
   {
    "nr": "001",
@@ -2834,6 +2834,676 @@
    ],
    "verwendet_am": "2026-12-16",
    "geplant_fuer": "2026-12-16"
+  },
+  {
+   "nr": "034",
+   "status": "geplant",
+   "land": "DE",
+   "bereich": "Auto",
+   "thema": "Auto: Hersteller schickt Rechnung für Garantiereparatur",
+   "gericht": "AG München",
+   "datum": "2026-05-19",
+   "aktenzeichen": "172 C 16395/25",
+   "rechtskraft": "rechtskräftig",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "AG München, Pressemitteilung 35/2026",
+     "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/amtsgerichte/muenchen/presse/2026/35.php",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "B",
+   "bild": {
+    "pixabay": 7100320,
+    "pos": "50% 22%",
+    "stempel_y": 720
+   },
+   "gefuehl": "Empörung",
+   "texte": {
+    "de": {
+     "titel": "Werkstattrechnung: Muss der Kunde zahlen?",
+     "sachverhalt": [
+      "Ein Münchner kauft einen gebrauchten SUV und reklamiert Mängel beim Händler.",
+      "Die Werkstatt des Herstellers repariert. Auf dem Auftrag steht: Der Händler zahlt.",
+      "Der Händler weigert sich. Nun schickt der Hersteller dem Kunden die Rechnung: 1333 Euro."
+     ],
+     "frage": "Muss der Kunde die 1333 Euro zahlen?",
+     "optionen": {
+      "A": "Ja, er hat den Auftrag unterschrieben.",
+      "B": "Nein, laut Auftrag zahlt der Händler."
+     },
+     "ergebnis": "Richtig: Nein, er muss nicht zahlen.",
+     "headline": "Was auf dem Auftrag steht, gilt",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Das Amtsgericht München weist die Klage des Herstellers ab. Der Kunde zahlt nichts."
+      ],
+      [
+       "Warum",
+       "Auf dem Auftrag stand ausdrücklich: Der Händler trägt die Kosten. Dass man den Kunden mündlich anders informiert habe, konnte der Hersteller nicht beweisen."
+      ],
+      [
+       "Gut zu wissen",
+       "Lies vor der Abgabe in der Werkstatt, wer laut Auftrag bezahlt – und lass dir Zusagen schriftlich geben."
+      ]
+     ],
+     "quelle": "AG München, Urteil vom 19.05.2026, 172 C 16395/25 (rechtskräftig)",
+     "gilt": "Gilt für Deutschland",
+     "teilen": "Kennst du jemanden mit Ärger in der Werkstatt? Schick's weiter.",
+     "hashtags": [
+      "#auto",
+      "#werkstatt",
+      "#deutschland",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Rechnung über [1333 €] für eine Garantiereparatur",
+      "stempel": "ZAHLEN?!",
+      "zeilen": [
+       [
+        "🚙",
+        "Ein Mann kauft einen gebrauchten SUV. Er hat [Mängel]."
+       ],
+       [
+        "📝",
+        "Die Werkstatt repariert. Auf dem Auftrag steht: Der Händler zahlt."
+       ],
+       [
+        "😳",
+        "Der Händler weigert sich. Die Rechnung geht an den [Kunden]."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-19",
+     "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-20"
+  },
+  {
+   "nr": "035",
+   "status": "geplant",
+   "land": "AT",
+   "bereich": "Verkehr",
+   "thema": "Verkehr: Rettungswagen fährt bei Rot in die Kreuzung",
+   "gericht": "OGH",
+   "datum": "2026-09-15",
+   "aktenzeichen": "2 Ob 84/26f",
+   "rechtskraft": "Höchstgericht",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "OGH 2 Ob 84/26f",
+     "url": "https://www.ogh.gv.at/entscheidungen/entscheidungen-ogh/verkehrsunfall-bei-einer-einsatzfahrt-der-wiener-berufsrettung/",
+     "art": "primaer"
+    },
+    {
+     "titel": "RIS-Volltext",
+     "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20260915_OGH0002_0020OB00084_26F0000_000",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "A",
+   "bild": {
+    "pixabay": 4166901,
+    "pos": "38% 50%"
+   },
+   "gefuehl": "Angst",
+   "texte": {
+    "de": {
+     "titel": "Rettung bei Rot: Wer zahlt den Unfall?",
+     "sachverhalt": [
+      "Ein Rettungswagen fährt mit Blaulicht auf eine Kreuzung zu. Seine Ampel zeigt Rot.",
+      "Ein Lastwagen verdeckt die Sicht. Trotzdem fährt der Lenker hinein.",
+      "Er kracht in ein Auto, das bei Grün fährt. Dessen Lenker hat das Martinshorn nur einmal gehört."
+     ],
+     "frage": "Muss die Rettung den ganzen Schaden am Auto zahlen?",
+     "optionen": {
+      "A": "Ja, den ganzen Schaden.",
+      "B": "Nein, nur die Hälfte – es war ein Einsatz."
+     },
+     "ergebnis": "Richtig: Ja, den ganzen Schaden.",
+     "headline": "Blaulicht ist kein Freibrief",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Der Oberste Gerichtshof stellt das erste Urteil wieder her: Die Rettung muss den ganzen Schaden ersetzen."
+      ],
+      [
+       "Warum",
+       "Der Lenker des Rettungswagens war allein schuld. Er fuhr ohne Sicht bei Rot in die Kreuzung. Das zählt auch bei einer Einsatzfahrt."
+      ],
+      [
+       "Gut zu wissen",
+       "Einsatzfahrzeuge dürfen bei Rot fahren – aber nur, wenn sie niemanden gefährden."
+      ]
+     ],
+     "quelle": "OGH, 15.09.2026, 2 Ob 84/26f",
+     "gilt": "Gilt für Österreich",
+     "teilen": "Fährst du oft durch die Stadt? Schick's weiter.",
+     "hashtags": [
+      "#verkehr",
+      "#rettung",
+      "#österreich",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Rettungswagen kracht bei [Rot] in ein Auto",
+      "stempel": "CRASH!",
+      "zeilen": [
+       [
+        "🚑",
+        "Ein Rettungswagen rast mit [Blaulicht] auf eine Kreuzung zu."
+       ],
+       [
+        "🚦",
+        "Seine Ampel zeigt Rot, ein Lastwagen verdeckt die Sicht."
+       ],
+       [
+        "💥",
+        "Er kracht in ein Auto, das bei [Grün] fährt."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-19",
+     "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-21"
+  },
+  {
+   "nr": "036",
+   "status": "geplant",
+   "land": "CH",
+   "bereich": "Arbeit",
+   "thema": "Arbeit: Bewerbungen über Weihnachten",
+   "gericht": "Bundesgericht",
+   "datum": "2026-09-15",
+   "aktenzeichen": "8C_109/2026",
+   "rechtskraft": "Höchstgericht",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "Bundesgericht 8C_109/2026",
+     "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza://15-09-2026-8C_109-2026",
+     "art": "primaer"
+    },
+    {
+     "titel": "Beobachter",
+     "url": "https://www.beobachter.ch/gesetze-recht/arbeitslose-mussen-uber-weihnachten-liefern-wahrend-behorden-monatelang-trodeln-980785",
+     "art": "hinweis"
+    }
+   ],
+   "richtig": "A",
+   "bild": {
+    "pixabay": 6816316,
+    "pos": "75% 50%"
+   },
+   "gefuehl": "Empörung",
+   "texte": {
+    "de": {
+     "titel": "Jobsuche an Weihnachten: Pause erlaubt?",
+     "sachverhalt": [
+      "Einem Mann in Genf wird am 13. Dezember gekündigt.",
+      "Über die Feiertage schreibt er 3 Bewerbungen. Das Amt verlangt 5 und streicht ihm 8 Tage Taggeld.",
+      "Er findet: Zwischen Weihnachten und Neujahr stellt doch niemand ein."
+     ],
+     "frage": "Durfte das Amt ihn bestrafen?",
+     "optionen": {
+      "A": "Ja, er hätte 5 Bewerbungen schreiben müssen.",
+      "B": "Nein, über die Feiertage reichen 3."
+     },
+     "ergebnis": "Richtig: Ja, die Strafe gilt.",
+     "headline": "Die Jobsuche macht keine Weihnachtspause",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Das Bundesgericht gibt dem Arbeitsamt recht. Die 8 Einstelltage bleiben."
+      ],
+      [
+       "Warum",
+       "Wer gekündigt ist, muss sofort und ohne Unterbruch eine Stelle suchen. Bewerbungen gehen per E-Mail auch an Feiertagen."
+      ],
+      [
+       "Gut zu wissen",
+       "Ob in den Firmen zwischen den Feiertagen jemand arbeitet, spielt keine Rolle."
+      ]
+     ],
+     "quelle": "Bundesgericht, Urteil vom 15.09.2026, 8C_109/2026",
+     "gilt": "Gilt für die Schweiz",
+     "teilen": "Kennst du jemanden auf Jobsuche? Schick's weiter.",
+     "hashtags": [
+      "#arbeit",
+      "#arbeitslos",
+      "#schweiz",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Gekündigt – und [Bewerbungen] an Weihnachten?",
+      "stempel": "KEINE PAUSE!",
+      "zeilen": [
+       [
+        "📩",
+        "Einem Mann wird am [13. Dezember] gekündigt."
+       ],
+       [
+        "🎄",
+        "Über die Feiertage schreibt er 3 Bewerbungen. Das Amt verlangt 5."
+       ],
+       [
+        "✂️",
+        "Zur Strafe streicht es ihm [8 Tage] Taggeld."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-19",
+     "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-22"
+  },
+  {
+   "nr": "037",
+   "status": "geplant",
+   "land": "DE",
+   "bereich": "Versicherung",
+   "thema": "Versicherung: Essen ausgeliefert mit dem Privatauto",
+   "gericht": "AG München",
+   "datum": "2026-10-09",
+   "aktenzeichen": "338 C 7276/26",
+   "rechtskraft": "rechtskräftig",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "AG München, Pressemitteilung 36/2026",
+     "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/amtsgerichte/muenchen/presse/2026/36.php",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "B",
+   "bild": {
+    "pixabay": 358029,
+    "pos": "50% 50%"
+   },
+   "gefuehl": "Mitleid",
+   "texte": {
+    "de": {
+     "titel": "Pizza-Job mit Privatauto: Geld zurück?",
+     "sachverhalt": [
+      "Ein Mann versichert sein Auto für die private Nutzung.",
+      "Später fährt er im Minijob gelegentlich Essen aus, etwa 5 Stunden pro Woche.",
+      "Nach einem Unfall zahlt die Versicherung – und verlangt dann 6334 Euro zurück."
+     ],
+     "frage": "Muss er der Versicherung die 6334 Euro zurückzahlen?",
+     "optionen": {
+      "A": "Ja, er hat das Auto gewerblich genutzt.",
+      "B": "Nein, er darf das Geld behalten."
+     },
+     "ergebnis": "Richtig: Nein, er darf es behalten.",
+     "headline": "Ein bisschen Lieferdienst ist noch privat",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Das Amtsgericht München weist die Klage der Versicherung ab. Der Fahrer muss nichts zurückzahlen."
+      ],
+      [
+       "Warum",
+       "Den Job begann er erst Monate nach Vertragsschluss. Nur etwa 9 Prozent seiner Fahrten waren Lieferfahrten – das Auto wurde weiter überwiegend privat genutzt."
+      ],
+      [
+       "Gut zu wissen",
+       "Wer sein Auto regelmässig beruflich nutzt, sollte das der Versicherung melden."
+      ]
+     ],
+     "quelle": "AG München, Urteil vom 09.10.2026, 338 C 7276/26 (rechtskräftig)",
+     "gilt": "Gilt für Deutschland",
+     "teilen": "Kennst du jemanden mit Lieferjob? Schick's weiter.",
+     "hashtags": [
+      "#versicherung",
+      "#auto",
+      "#deutschland",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Versicherung will [6334 €] zurück – wegen Pizza",
+      "stempel": "ZURÜCK?!",
+      "zeilen": [
+       [
+        "🚗",
+        "Ein Mann versichert sein Auto [privat]."
+       ],
+       [
+        "🍕",
+        "Im Minijob liefert er damit ab und zu Essen aus."
+       ],
+       [
+        "💸",
+        "Nach einem Unfall will die Versicherung ihr Geld [zurück]."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-19",
+     "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-23"
+  },
+  {
+   "nr": "038",
+   "status": "geplant",
+   "land": "CH",
+   "bereich": "Einkaufen",
+   "thema": "Einkaufen: Rote Schoggikugeln von Aldi zu ähnlich wie Lindor",
+   "gericht": "Bundesgericht",
+   "datum": "2026-10-20",
+   "aktenzeichen": "4A_207/2026",
+   "rechtskraft": "Höchstgericht",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "Bundesgericht 4A_207/2026",
+     "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza://20-10-2026-4A_207-2026&lang=de&type=show_document",
+     "art": "primaer"
+    },
+    {
+     "titel": "SRF",
+     "url": "https://www.srf.ch/news/schweiz/urteil-des-bundesgerichts-streit-um-schoggi-kugeln-lindt-bekommt-teilweise-recht",
+     "art": "hinweis"
+    }
+   ],
+   "richtig": "B",
+   "bild": {
+    "pixabay": 1101210,
+    "pos": "50% 35%"
+   },
+   "gefuehl": "Schadenfreude",
+   "texte": {
+    "de": {
+     "titel": "Schoggikugeln: Darf Aldi sie verkaufen?",
+     "sachverhalt": [
+      "Lindt verkauft seit Jahren die rot verpackten Lindor-Kugeln.",
+      "Aldi Suisse bringt eigene Schoggikugeln: ebenfalls rund, ebenfalls in Rot.",
+      "Lindt klagt: Das sei eine Nachahmung. Aldi sagt: Kugeln in Folie gibt es überall."
+     ],
+     "frage": "Darf Aldi die roten Kugeln weiter verkaufen?",
+     "optionen": {
+      "A": "Ja, Kugeln in roter Folie darf jeder machen.",
+      "B": "Nein, die roten Kugeln sind zu ähnlich."
+     },
+     "ergebnis": "Richtig: Nein, die roten Kugeln bleiben verboten.",
+     "headline": "Zu nah am Original",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Das Bundesgericht bestätigt das Verkaufsverbot für die roten Aldi-Kugeln. Die blauen dürfen bleiben."
+      ],
+      [
+       "Warum",
+       "Die roten Kugeln lehnen sich unlauter an den Ruf von Lindor an. Die Kugelform allein ist aber nicht geschützt."
+      ],
+      [
+       "Gut zu wissen",
+       "Aldi muss Umsatzzahlen offenlegen, damit Lindt Schadenersatz berechnen kann."
+      ]
+     ],
+     "quelle": "Bundesgericht, Urteil vom 20.10.2026, 4A_207/2026",
+     "gilt": "Gilt für die Schweiz",
+     "teilen": "Wer isst bei dir die meisten Schoggikugeln? Schick's weiter.",
+     "hashtags": [
+      "#schokolade",
+      "#weihnachten",
+      "#schweiz",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Schoggi-Streit: Aldi-Kugeln zu [ähnlich]?",
+      "stempel": "KOPIERT?!",
+      "zeilen": [
+       [
+        "🍫",
+        "Lindt verkauft seit Jahren die roten [Lindor]-Kugeln."
+       ],
+       [
+        "🛒",
+        "Aldi bringt eigene Kugeln: rund und ebenfalls [rot] verpackt."
+       ],
+       [
+        "⚖️",
+        "Lindt klagt. Aldi sagt: Kugeln in Folie gibt es überall."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-19",
+     "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-24"
+  },
+  {
+   "nr": "039",
+   "status": "geplant",
+   "land": "AT",
+   "bereich": "Internet",
+   "thema": "Internet: Zeitung veröffentlicht private Chats",
+   "gericht": "OGH",
+   "datum": "2026-11-25",
+   "aktenzeichen": "6 Ob 174/26w",
+   "rechtskraft": "Höchstgericht",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "OGH 6 Ob 174/26w",
+     "url": "https://www.ogh.gv.at/entscheidungen/entscheidungen-ogh/veroeffentlichung-von-auszuegen-aus-chat-protokollen/",
+     "art": "primaer"
+    },
+    {
+     "titel": "RIS-Volltext",
+     "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20261125_OGH0002_0060OB00174_26W0000_000",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "A",
+   "bild": {
+    "pixabay": 4378283,
+    "pos": "50% 35%"
+   },
+   "gefuehl": "Neugier",
+   "texte": {
+    "de": {
+     "titel": "Private Chats: Darf die Zeitung sie zeigen?",
+     "sachverhalt": [
+      "Ein Chef in einem öffentlichen Unternehmen schreibt einer Mitarbeiterin viele Chat-Nachrichten.",
+      "Er erklärt öffentlich: Das sei gegenseitig und einvernehmlich gewesen.",
+      "Eine Zeitung veröffentlicht Auszüge aus den Chats. Er will das verbieten lassen."
+     ],
+     "frage": "Durfte die Zeitung die Chats veröffentlichen?",
+     "optionen": {
+      "A": "Ja, das durfte sie.",
+      "B": "Nein, private Chats sind tabu."
+     },
+     "ergebnis": "Richtig: Ja, das durfte sie.",
+     "headline": "Wer selbst an die Öffentlichkeit geht, muss mit Widerspruch rechnen",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Der Oberste Gerichtshof bestätigt: Die Veröffentlichung war zulässig."
+      ],
+      [
+       "Warum",
+       "Der Chef hatte die Chats selbst öffentlich bewertet. Darum durfte die Zeitung mit den echten Nachrichten zeigen, ob das stimmt."
+      ],
+      [
+       "Gut zu wissen",
+       "Private Chats sind grundsätzlich geschützt. Es kommt immer auf die Abwägung im Einzelfall an."
+      ]
+     ],
+     "quelle": "OGH, 25.11.2026, 6 Ob 174/26w",
+     "gilt": "Gilt für Österreich",
+     "teilen": "Wer schreibt dir die längsten Chats? Schick's weiter.",
+     "hashtags": [
+      "#chat",
+      "#medien",
+      "#österreich",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Seine [Chats] landen in der Zeitung",
+      "stempel": "PEINLICH?!",
+      "zeilen": [
+       [
+        "💬",
+        "Ein Chef schreibt einer Mitarbeiterin viele [Nachrichten]."
+       ],
+       [
+        "🎙️",
+        "Öffentlich sagt er: Das war alles gegenseitig."
+       ],
+       [
+        "📰",
+        "Eine Zeitung druckt Auszüge aus den Chats. Er will das [verbieten]."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-19",
+     "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-25"
+  },
+  {
+   "nr": "040",
+   "status": "geplant",
+   "land": "CH",
+   "bereich": "Tiere",
+   "thema": "Tiere: Hund rennt auf Velofahrer zu, der schwer stürzt",
+   "gericht": "Bundesgericht",
+   "datum": "2026-10-27",
+   "aktenzeichen": "6B_745/2025",
+   "rechtskraft": "Höchstgericht",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "Bundesgericht 6B_745/2025",
+     "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza://27-10-2026-6B_745-2025&lang=de&type=show_document",
+     "art": "primaer"
+    },
+    {
+     "titel": "Beobachter",
+     "url": "https://www.beobachter.ch/gesetze-recht/justiz/velofahrer-liegt-einen-monat-im-koma-wegen-eines-hundes-987407",
+     "art": "hinweis"
+    }
+   ],
+   "richtig": "A",
+   "bild": {
+    "pixabay": 8501579,
+    "pos": "50% 35%"
+   },
+   "gefuehl": "Angst",
+   "texte": {
+    "de": {
+     "titel": "Hund ohne Leine: Ist die Halterin schuld?",
+     "sachverhalt": [
+      "Eine Frau lässt ihren jungen Hund auf einem Feldweg frei laufen.",
+      "Der Hund rennt auf einen Velofahrer zu. Ob er ihn berührt, ist unklar.",
+      "Der Mann stürzt und liegt über einen Monat im Koma."
+     ],
+     "frage": "Ist die Halterin für den Sturz verantwortlich?",
+     "optionen": {
+      "A": "Ja, sie hätte den Hund anleinen müssen.",
+      "B": "Nein, der Hund hat ihn nicht berührt."
+     },
+     "ergebnis": "Richtig: Ja, sie ist verantwortlich.",
+     "headline": "Wer den Hund laufen lässt, haftet",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Das Bundesgericht hebt den Freispruch auf: Die Halterin hat ihre Sorgfaltspflicht verletzt. Das Kantonsgericht entscheidet neu über Strafe und Schadenersatz."
+      ],
+      [
+       "Warum",
+       "Entscheidend ist, dass der heranstürmende Hund den Sturz ausgelöst hat – mit oder ohne Berührung. Sie wusste, dass er schon früher Velos gejagt hatte."
+      ],
+      [
+       "Gut zu wissen",
+       "Ein junger Hund ist unberechenbar. Das verlangt mehr Vorsicht, nicht weniger."
+      ]
+     ],
+     "quelle": "Bundesgericht, Urteil vom 27.10.2026, 6B_745/2025",
+     "gilt": "Gilt für die Schweiz",
+     "teilen": "Kennst du Hundehalter oder Velofahrer? Schick's weiter.",
+     "hashtags": [
+      "#hund",
+      "#velo",
+      "#schweiz",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Hund jagt Velofahrer – [Koma]",
+      "stempel": "SCHULDIG?",
+      "zeilen": [
+       [
+        "🐕",
+        "Eine Frau lässt ihren jungen Hund [frei] laufen."
+       ],
+       [
+        "🚲",
+        "Er rennt auf einen Velofahrer zu. Ob er ihn berührt, ist unklar."
+       ],
+       [
+        "🏥",
+        "Der Mann stürzt und liegt über einen Monat im [Koma]."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-19",
+     "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-26"
   }
  ]
 }

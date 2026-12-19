@@ -1,0 +1,140 @@
+{
+ "datum": "2026-12-23",
+ "thema": "Versicherung: Essen ausgeliefert mit dem Privatauto",
+ "land": "DE",
+ "quellen": [
+  {
+   "titel": "AG München, Pressemitteilung 36/2026",
+   "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/amtsgerichte/muenchen/presse/2026/36.php",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "037",
+  "land": "DE",
+  "bild": "../../img/358029.jpg",
+  "bild_pos": "50% 50%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "Versicherung will [6334 €] zurück – wegen Pizza",
+  "stempel": "ZURÜCK?!",
+  "zeilen": [
+   [
+    "🚗",
+    "Ein Mann versichert sein Auto [privat]."
+   ],
+   [
+    "🍕",
+    "Im Minijob liefert er damit ab und zu Essen aus."
+   ],
+   [
+    "💸",
+    "Nach einem Unfall will die Versicherung ihr Geld [zurück]."
+   ]
+  ],
+  "frage": "Muss er der Versicherung die 6334 Euro zurückzahlen?",
+  "optionen": {
+   "A": "Ja, er hat das Auto gewerblich genutzt.",
+   "B": "Nein, er darf das Geld behalten."
+  },
+  "gestern": {
+   "nr": "036",
+   "titel": "Jobsuche an Weihnachten",
+   "richtig": "A",
+   "text": "Ja, er hätte 5 Bewerbungen schreiben müssen."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "DE",
+    "label": "Auflösung · Fall 037",
+    "ergebnis": {
+     "key": "B",
+     "text": "Richtig: Nein, er darf es behalten."
+    },
+    "headline": "Ein bisschen Lieferdienst ist noch privat",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Das Amtsgericht München weist die Klage der Versicherung ab. Der Fahrer muss nichts zurückzahlen."
+     ],
+     [
+      "Warum",
+      "Den Job begann er erst Monate nach Vertragsschluss. Nur etwa 9 Prozent seiner Fahrten waren Lieferfahrten – das Auto wurde weiter überwiegend privat genutzt."
+     ],
+     [
+      "Gut zu wissen",
+      "Wer sein Auto regelmässig beruflich nutzt, sollte das der Versicherung melden."
+     ]
+    ],
+    "quelle": "AG München, Urteil vom 09.10.2026, 338 C 7276/26 (rechtskräftig)",
+    "hinweis": "Gilt für Deutschland · Keine Rechtsberatung",
+    "bild": "../../img/358029.jpg",
+    "bild_pos": "50% 50%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/358029.jpg",
+    "bild_pos": "50% 50%",
+    "position": "unten",
+    "label": "Fall 037",
+    "badge": "DE",
+    "titel": "Pizza-Job mit Privatauto: Geld zurück?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 037",
+    "badge": "DE",
+    "sachverhalt": [
+     "Ein Mann versichert sein Auto für die private Nutzung.",
+     "Später fährt er im Minijob gelegentlich Essen aus, etwa 5 Stunden pro Woche.",
+     "Nach einem Unfall zahlt die Versicherung – und verlangt dann 6334 Euro zurück."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 037",
+    "badge": "DE",
+    "frage": "Muss er der Versicherung die 6334 Euro zurückzahlen?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, er hat das Auto gewerblich genutzt."
+     },
+     {
+      "key": "B",
+      "text": "Nein, er darf das Geld behalten."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Pizza-Job mit Privatauto – muss er der Versicherung die 6334 Euro zurückzahlen?\nA: Ja, er hat das Auto gewerblich genutzt.\nB: Nein, er darf das Geld behalten.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nKennst du jemanden mit Lieferjob? Schick's weiter.\n\nFall 037: AG München, Urteil vom 09.10.2026, 338 C 7276/26 (rechtskräftig) · Gilt für Deutschland · Keine Rechtsberatung · Mit KI erstellt\n#versicherung #auto #deutschland #urteil"
+}

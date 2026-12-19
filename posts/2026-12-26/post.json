@@ -1,0 +1,145 @@
+{
+ "datum": "2026-12-26",
+ "thema": "Tiere: Hund rennt auf Velofahrer zu, der schwer stürzt",
+ "land": "CH",
+ "quellen": [
+  {
+   "titel": "Bundesgericht 6B_745/2025",
+   "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza://27-10-2026-6B_745-2025&lang=de&type=show_document",
+   "art": "primaer"
+  },
+  {
+   "titel": "Beobachter",
+   "url": "https://www.beobachter.ch/gesetze-recht/justiz/velofahrer-liegt-einen-monat-im-koma-wegen-eines-hundes-987407",
+   "art": "hinweis"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "040",
+  "land": "CH",
+  "bild": "../../img/8501579.jpg",
+  "bild_pos": "50% 35%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "Hund jagt Velofahrer – [Koma]",
+  "stempel": "SCHULDIG?",
+  "zeilen": [
+   [
+    "🐕",
+    "Eine Frau lässt ihren jungen Hund [frei] laufen."
+   ],
+   [
+    "🚲",
+    "Er rennt auf einen Velofahrer zu. Ob er ihn berührt, ist unklar."
+   ],
+   [
+    "🏥",
+    "Der Mann stürzt und liegt über einen Monat im [Koma]."
+   ]
+  ],
+  "frage": "Ist die Halterin für den Sturz verantwortlich?",
+  "optionen": {
+   "A": "Ja, sie hätte den Hund anleinen müssen.",
+   "B": "Nein, der Hund hat ihn nicht berührt."
+  },
+  "gestern": {
+   "nr": "039",
+   "titel": "Private Chats",
+   "richtig": "A",
+   "text": "Ja, das durfte sie."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "CH",
+    "label": "Auflösung · Fall 040",
+    "ergebnis": {
+     "key": "A",
+     "text": "Richtig: Ja, sie ist verantwortlich."
+    },
+    "headline": "Wer den Hund laufen lässt, haftet",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Das Bundesgericht hebt den Freispruch auf: Die Halterin hat ihre Sorgfaltspflicht verletzt. Das Kantonsgericht entscheidet neu über Strafe und Schadenersatz."
+     ],
+     [
+      "Warum",
+      "Entscheidend ist, dass der heranstürmende Hund den Sturz ausgelöst hat – mit oder ohne Berührung. Sie wusste, dass er schon früher Velos gejagt hatte."
+     ],
+     [
+      "Gut zu wissen",
+      "Ein junger Hund ist unberechenbar. Das verlangt mehr Vorsicht, nicht weniger."
+     ]
+    ],
+    "quelle": "Bundesgericht, Urteil vom 27.10.2026, 6B_745/2025",
+    "hinweis": "Gilt für die Schweiz · Keine Rechtsberatung",
+    "bild": "../../img/8501579.jpg",
+    "bild_pos": "50% 35%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/8501579.jpg",
+    "bild_pos": "50% 35%",
+    "position": "unten",
+    "label": "Fall 040",
+    "badge": "CH",
+    "titel": "Hund ohne Leine: Ist die Halterin schuld?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 040",
+    "badge": "CH",
+    "sachverhalt": [
+     "Eine Frau lässt ihren jungen Hund auf einem Feldweg frei laufen.",
+     "Der Hund rennt auf einen Velofahrer zu. Ob er ihn berührt, ist unklar.",
+     "Der Mann stürzt und liegt über einen Monat im Koma."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 040",
+    "badge": "CH",
+    "frage": "Ist die Halterin für den Sturz verantwortlich?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, sie hätte den Hund anleinen müssen."
+     },
+     {
+      "key": "B",
+      "text": "Nein, der Hund hat ihn nicht berührt."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Hund ohne Leine – ist die Halterin für den Sturz verantwortlich?\nA: Ja, sie hätte den Hund anleinen müssen.\nB: Nein, der Hund hat ihn nicht berührt.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nKennst du Hundehalter oder Velofahrer? Schick's weiter.\n\nFall 040: Bundesgericht, Urteil vom 27.10.2026, 6B_745/2025 · Gilt für die Schweiz · Keine Rechtsberatung · Mit KI erstellt\n#hund #velo #schweiz #urteil"
+}

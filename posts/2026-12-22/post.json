@@ -1,0 +1,145 @@
+{
+ "datum": "2026-12-22",
+ "thema": "Arbeit: Bewerbungen über Weihnachten",
+ "land": "CH",
+ "quellen": [
+  {
+   "titel": "Bundesgericht 8C_109/2026",
+   "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?lang=de&type=show_document&highlight_docid=aza://15-09-2026-8C_109-2026",
+   "art": "primaer"
+  },
+  {
+   "titel": "Beobachter",
+   "url": "https://www.beobachter.ch/gesetze-recht/arbeitslose-mussen-uber-weihnachten-liefern-wahrend-behorden-monatelang-trodeln-980785",
+   "art": "hinweis"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "036",
+  "land": "CH",
+  "bild": "../../img/6816316.jpg",
+  "bild_pos": "75% 50%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "Gekündigt – und [Bewerbungen] an Weihnachten?",
+  "stempel": "KEINE PAUSE!",
+  "zeilen": [
+   [
+    "📩",
+    "Einem Mann wird am [13. Dezember] gekündigt."
+   ],
+   [
+    "🎄",
+    "Über die Feiertage schreibt er 3 Bewerbungen. Das Amt verlangt 5."
+   ],
+   [
+    "✂️",
+    "Zur Strafe streicht es ihm [8 Tage] Taggeld."
+   ]
+  ],
+  "frage": "Durfte das Amt ihn bestrafen?",
+  "optionen": {
+   "A": "Ja, er hätte 5 Bewerbungen schreiben müssen.",
+   "B": "Nein, über die Feiertage reichen 3."
+  },
+  "gestern": {
+   "nr": "035",
+   "titel": "Rettung bei Rot",
+   "richtig": "A",
+   "text": "Ja, den ganzen Schaden."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "CH",
+    "label": "Auflösung · Fall 036",
+    "ergebnis": {
+     "key": "A",
+     "text": "Richtig: Ja, die Strafe gilt."
+    },
+    "headline": "Die Jobsuche macht keine Weihnachtspause",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Das Bundesgericht gibt dem Arbeitsamt recht. Die 8 Einstelltage bleiben."
+     ],
+     [
+      "Warum",
+      "Wer gekündigt ist, muss sofort und ohne Unterbruch eine Stelle suchen. Bewerbungen gehen per E-Mail auch an Feiertagen."
+     ],
+     [
+      "Gut zu wissen",
+      "Ob in den Firmen zwischen den Feiertagen jemand arbeitet, spielt keine Rolle."
+     ]
+    ],
+    "quelle": "Bundesgericht, Urteil vom 15.09.2026, 8C_109/2026",
+    "hinweis": "Gilt für die Schweiz · Keine Rechtsberatung",
+    "bild": "../../img/6816316.jpg",
+    "bild_pos": "75% 50%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/6816316.jpg",
+    "bild_pos": "75% 50%",
+    "position": "unten",
+    "label": "Fall 036",
+    "badge": "CH",
+    "titel": "Jobsuche an Weihnachten: Pause erlaubt?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 036",
+    "badge": "CH",
+    "sachverhalt": [
+     "Einem Mann in Genf wird am 13. Dezember gekündigt.",
+     "Über die Feiertage schreibt er 3 Bewerbungen. Das Amt verlangt 5 und streicht ihm 8 Tage Taggeld.",
+     "Er findet: Zwischen Weihnachten und Neujahr stellt doch niemand ein."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 036",
+    "badge": "CH",
+    "frage": "Durfte das Amt ihn bestrafen?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, er hätte 5 Bewerbungen schreiben müssen."
+     },
+     {
+      "key": "B",
+      "text": "Nein, über die Feiertage reichen 3."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Jobsuche an Weihnachten – durfte das Amt ihn bestrafen?\nA: Ja, er hätte 5 Bewerbungen schreiben müssen.\nB: Nein, über die Feiertage reichen 3.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nKennst du jemanden auf Jobsuche? Schick's weiter.\n\nFall 036: Bundesgericht, Urteil vom 15.09.2026, 8C_109/2026 · Gilt für die Schweiz · Keine Rechtsberatung · Mit KI erstellt\n#arbeit #arbeitslos #schweiz #urteil"
+}

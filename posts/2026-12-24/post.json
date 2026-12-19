@@ -1,0 +1,145 @@
+{
+ "datum": "2026-12-24",
+ "thema": "Einkaufen: Rote Schoggikugeln von Aldi zu ähnlich wie Lindor",
+ "land": "CH",
+ "quellen": [
+  {
+   "titel": "Bundesgericht 4A_207/2026",
+   "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza://20-10-2026-4A_207-2026&lang=de&type=show_document",
+   "art": "primaer"
+  },
+  {
+   "titel": "SRF",
+   "url": "https://www.srf.ch/news/schweiz/urteil-des-bundesgerichts-streit-um-schoggi-kugeln-lindt-bekommt-teilweise-recht",
+   "art": "hinweis"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "038",
+  "land": "CH",
+  "bild": "../../img/1101210.jpg",
+  "bild_pos": "50% 35%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "Schoggi-Streit: Aldi-Kugeln zu [ähnlich]?",
+  "stempel": "KOPIERT?!",
+  "zeilen": [
+   [
+    "🍫",
+    "Lindt verkauft seit Jahren die roten [Lindor]-Kugeln."
+   ],
+   [
+    "🛒",
+    "Aldi bringt eigene Kugeln: rund und ebenfalls [rot] verpackt."
+   ],
+   [
+    "⚖️",
+    "Lindt klagt. Aldi sagt: Kugeln in Folie gibt es überall."
+   ]
+  ],
+  "frage": "Darf Aldi die roten Kugeln weiter verkaufen?",
+  "optionen": {
+   "A": "Ja, Kugeln in roter Folie darf jeder machen.",
+   "B": "Nein, die roten Kugeln sind zu ähnlich."
+  },
+  "gestern": {
+   "nr": "037",
+   "titel": "Pizza-Job mit Privatauto",
+   "richtig": "B",
+   "text": "Nein, er darf das Geld behalten."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "CH",
+    "label": "Auflösung · Fall 038",
+    "ergebnis": {
+     "key": "B",
+     "text": "Richtig: Nein, die roten Kugeln bleiben verboten."
+    },
+    "headline": "Zu nah am Original",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Das Bundesgericht bestätigt das Verkaufsverbot für die roten Aldi-Kugeln. Die blauen dürfen bleiben."
+     ],
+     [
+      "Warum",
+      "Die roten Kugeln lehnen sich unlauter an den Ruf von Lindor an. Die Kugelform allein ist aber nicht geschützt."
+     ],
+     [
+      "Gut zu wissen",
+      "Aldi muss Umsatzzahlen offenlegen, damit Lindt Schadenersatz berechnen kann."
+     ]
+    ],
+    "quelle": "Bundesgericht, Urteil vom 20.10.2026, 4A_207/2026",
+    "hinweis": "Gilt für die Schweiz · Keine Rechtsberatung",
+    "bild": "../../img/1101210.jpg",
+    "bild_pos": "50% 35%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/1101210.jpg",
+    "bild_pos": "50% 35%",
+    "position": "unten",
+    "label": "Fall 038",
+    "badge": "CH",
+    "titel": "Schoggikugeln: Darf Aldi sie verkaufen?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 038",
+    "badge": "CH",
+    "sachverhalt": [
+     "Lindt verkauft seit Jahren die rot verpackten Lindor-Kugeln.",
+     "Aldi Suisse bringt eigene Schoggikugeln: ebenfalls rund, ebenfalls in Rot.",
+     "Lindt klagt: Das sei eine Nachahmung. Aldi sagt: Kugeln in Folie gibt es überall."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 038",
+    "badge": "CH",
+    "frage": "Darf Aldi die roten Kugeln weiter verkaufen?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, Kugeln in roter Folie darf jeder machen."
+     },
+     {
+      "key": "B",
+      "text": "Nein, die roten Kugeln sind zu ähnlich."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Schoggikugeln – darf Aldi die roten Kugeln weiter verkaufen?\nA: Ja, Kugeln in roter Folie darf jeder machen.\nB: Nein, die roten Kugeln sind zu ähnlich.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nWer isst bei dir die meisten Schoggikugeln? Schick's weiter.\n\nFall 038: Bundesgericht, Urteil vom 20.10.2026, 4A_207/2026 · Gilt für die Schweiz · Keine Rechtsberatung · Mit KI erstellt\n#schokolade #weihnachten #schweiz #urteil"
+}

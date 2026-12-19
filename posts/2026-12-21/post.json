@@ -1,0 +1,145 @@
+{
+ "datum": "2026-12-21",
+ "thema": "Verkehr: Rettungswagen fährt bei Rot in die Kreuzung",
+ "land": "AT",
+ "quellen": [
+  {
+   "titel": "OGH 2 Ob 84/26f",
+   "url": "https://www.ogh.gv.at/entscheidungen/entscheidungen-ogh/verkehrsunfall-bei-einer-einsatzfahrt-der-wiener-berufsrettung/",
+   "art": "primaer"
+  },
+  {
+   "titel": "RIS-Volltext",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20260915_OGH0002_0020OB00084_26F0000_000",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "035",
+  "land": "AT",
+  "bild": "../../img/4166901.jpg",
+  "bild_pos": "38% 50%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "Rettungswagen kracht bei [Rot] in ein Auto",
+  "stempel": "CRASH!",
+  "zeilen": [
+   [
+    "🚑",
+    "Ein Rettungswagen rast mit [Blaulicht] auf eine Kreuzung zu."
+   ],
+   [
+    "🚦",
+    "Seine Ampel zeigt Rot, ein Lastwagen verdeckt die Sicht."
+   ],
+   [
+    "💥",
+    "Er kracht in ein Auto, das bei [Grün] fährt."
+   ]
+  ],
+  "frage": "Muss die Rettung den ganzen Schaden am Auto zahlen?",
+  "optionen": {
+   "A": "Ja, den ganzen Schaden.",
+   "B": "Nein, nur die Hälfte – es war ein Einsatz."
+  },
+  "gestern": {
+   "nr": "034",
+   "titel": "Werkstattrechnung",
+   "richtig": "B",
+   "text": "Nein, laut Auftrag zahlt der Händler."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "AT",
+    "label": "Auflösung · Fall 035",
+    "ergebnis": {
+     "key": "A",
+     "text": "Richtig: Ja, den ganzen Schaden."
+    },
+    "headline": "Blaulicht ist kein Freibrief",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Der Oberste Gerichtshof stellt das erste Urteil wieder her: Die Rettung muss den ganzen Schaden ersetzen."
+     ],
+     [
+      "Warum",
+      "Der Lenker des Rettungswagens war allein schuld. Er fuhr ohne Sicht bei Rot in die Kreuzung. Das zählt auch bei einer Einsatzfahrt."
+     ],
+     [
+      "Gut zu wissen",
+      "Einsatzfahrzeuge dürfen bei Rot fahren – aber nur, wenn sie niemanden gefährden."
+     ]
+    ],
+    "quelle": "OGH, 15.09.2026, 2 Ob 84/26f",
+    "hinweis": "Gilt für Österreich · Keine Rechtsberatung",
+    "bild": "../../img/4166901.jpg",
+    "bild_pos": "38% 50%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/4166901.jpg",
+    "bild_pos": "38% 50%",
+    "position": "unten",
+    "label": "Fall 035",
+    "badge": "AT",
+    "titel": "Rettung bei Rot: Wer zahlt den Unfall?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 035",
+    "badge": "AT",
+    "sachverhalt": [
+     "Ein Rettungswagen fährt mit Blaulicht auf eine Kreuzung zu. Seine Ampel zeigt Rot.",
+     "Ein Lastwagen verdeckt die Sicht. Trotzdem fährt der Lenker hinein.",
+     "Er kracht in ein Auto, das bei Grün fährt. Dessen Lenker hat das Martinshorn nur einmal gehört."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 035",
+    "badge": "AT",
+    "frage": "Muss die Rettung den ganzen Schaden am Auto zahlen?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, den ganzen Schaden."
+     },
+     {
+      "key": "B",
+      "text": "Nein, nur die Hälfte – es war ein Einsatz."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Rettung bei Rot – muss die Rettung den ganzen Schaden am Auto zahlen?\nA: Ja, den ganzen Schaden.\nB: Nein, nur die Hälfte – es war ein Einsatz.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nFährst du oft durch die Stadt? Schick's weiter.\n\nFall 035: OGH, 15.09.2026, 2 Ob 84/26f · Gilt für Österreich · Keine Rechtsberatung · Mit KI erstellt\n#verkehr #rettung #österreich #urteil"
+}
