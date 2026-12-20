@@ -2837,7 +2837,7 @@
   },
   {
    "nr": "034",
-   "status": "geplant",
+   "status": "verwendet",
    "land": "DE",
    "bereich": "Auto",
    "thema": "Auto: Hersteller schickt Rechnung für Garantiereparatur",
@@ -2925,7 +2925,7 @@
      "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
     }
    ],
-   "verwendet_am": null,
+   "verwendet_am": "2026-12-20",
    "geplant_fuer": "2026-12-20"
   },
   {

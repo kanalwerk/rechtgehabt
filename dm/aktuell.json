@@ -5,19 +5,19 @@
   "messages": [
    {
     "type": "text",
-    "text": "Deine Antwort gilt für Fall 033 «Balkonkraftwerk»."
+    "text": "Deine Antwort gilt für Fall 034 «Werkstattrechnung»."
    }
   ],
   "actions": [
    {
     "action": "set_field_value",
     "field_name": "fall",
-    "value": "033"
+    "value": "034"
    },
    {
     "action": "set_field_value",
     "field_name": "fall_titel",
-    "value": "Balkonkraftwerk"
+    "value": "Werkstattrechnung"
    }
   ],
   "quick_replies": []
