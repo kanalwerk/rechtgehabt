@@ -5,19 +5,19 @@
   "messages": [
    {
     "type": "text",
-    "text": "Deine Antwort gilt für Fall 034 «Werkstattrechnung»."
+    "text": "Deine Antwort gilt für Fall 035 «Rettung bei Rot»."
    }
   ],
   "actions": [
    {
     "action": "set_field_value",
     "field_name": "fall",
-    "value": "034"
+    "value": "035"
    },
    {
     "action": "set_field_value",
     "field_name": "fall_titel",
-    "value": "Werkstattrechnung"
+    "value": "Rettung bei Rot"
    }
   ],
   "quick_replies": []
