@@ -5,19 +5,19 @@
   "messages": [
    {
     "type": "text",
-    "text": "Deine Antwort gilt für Fall 035 «Rettung bei Rot»."
+    "text": "Deine Antwort gilt für Fall 036 «Jobsuche an Weihnachten»."
    }
   ],
   "actions": [
    {
     "action": "set_field_value",
     "field_name": "fall",
-    "value": "035"
+    "value": "036"
    },
    {
     "action": "set_field_value",
     "field_name": "fall_titel",
-    "value": "Rettung bei Rot"
+    "value": "Jobsuche an Weihnachten"
    }
   ],
   "quick_replies": []

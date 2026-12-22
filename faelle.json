@@ -3027,7 +3027,7 @@
   },
   {
    "nr": "036",
-   "status": "geplant",
+   "status": "verwendet",
    "land": "CH",
    "bereich": "Arbeit",
    "thema": "Arbeit: Bewerbungen über Weihnachten",
@@ -3119,7 +3119,7 @@
      "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
     }
    ],
-   "verwendet_am": null,
+   "verwendet_am": "2026-12-22",
    "geplant_fuer": "2026-12-22"
   },
   {
