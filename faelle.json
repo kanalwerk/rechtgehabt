@@ -3124,7 +3124,7 @@
   },
   {
    "nr": "037",
-   "status": "geplant",
+   "status": "verwendet",
    "land": "DE",
    "bereich": "Versicherung",
    "thema": "Versicherung: Essen ausgeliefert mit dem Privatauto",
@@ -3211,7 +3211,7 @@
      "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
     }
    ],
-   "verwendet_am": null,
+   "verwendet_am": "2026-12-23",
    "geplant_fuer": "2026-12-23"
   },
   {
