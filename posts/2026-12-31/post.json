@@ -1,0 +1,145 @@
+{
+ "datum": "2026-12-31",
+ "thema": "Verträge: Online-Kündigung im Fitnessstudio mit Pause-Angebot",
+ "land": "DE",
+ "quellen": [
+  {
+   "titel": "BGH, Pressemitteilung 128/2026",
+   "url": "https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026128.html",
+   "art": "primaer"
+  },
+  {
+   "titel": "LTO",
+   "url": "https://www.lto.de/recht/nachrichten/n/bgh-izr20025-online-kuendigung-fitnessstudio-vertrag-kein-hinweis-auf-pausieren",
+   "art": "hinweis"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "045",
+  "land": "DE",
+  "bild": "../../img/1850268.jpg",
+  "bild_pos": "55% 35%",
+  "foto_y": 250,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "Fitness kündigen? Erst kommt die [Pause]",
+  "stempel": "TRICK?!",
+  "zeilen": [
+   [
+    "🏋️",
+    "Ein Fitnessstudio hat online einen Knopf: Vertrag [kündigen]."
+   ],
+   [
+    "⏸️",
+    "Wer klickt, sieht zuerst gross: Vertrag lieber [pausieren]?"
+   ],
+   [
+    "⚖️",
+    "Verbraucherschützer klagen: Das lenke vom Kündigen ab."
+   ]
+  ],
+  "frage": "Darf das Studio die Pause anbieten?",
+  "optionen": {
+   "A": "Ja, das ist nur eine Information.",
+   "B": "Nein, die Seite ist nur zum Kündigen da."
+  },
+  "gestern": {
+   "nr": "044",
+   "titel": "Pferde in der Garage",
+   "richtig": "A",
+   "text": "Ja, wohin genau, darf sie später sagen."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "DE",
+    "label": "Auflösung · Fall 045",
+    "ergebnis": {
+     "key": "B",
+     "text": "Richtig: Nein, nur kündigen – sonst nichts."
+    },
+    "headline": "Wer kündigen will, soll kündigen können",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Der Bundesgerichtshof gibt den Verbraucherschützern recht. Die Kette darf die Seite so nicht mehr verwenden."
+     ],
+     [
+      "Warum",
+      "Das Gesetz legt genau fest, was auf die Bestätigungsseite gehört: Angaben zur Kündigung und ein Knopf. Eine Pause gehört nicht dazu."
+     ],
+     [
+      "Gut zu wissen",
+      "Wer online einen Vertrag abschliessen kann, muss ihn auch online kündigen können."
+     ]
+    ],
+    "quelle": "BGH, Urteil vom 16.07.2026, I ZR 200/25",
+    "hinweis": "Gilt für Deutschland · Keine Rechtsberatung",
+    "bild": "../../img/1850268.jpg",
+    "bild_pos": "55% 35%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/1850268.jpg",
+    "bild_pos": "55% 35%",
+    "position": "unten",
+    "label": "Fall 045",
+    "badge": "DE",
+    "titel": "Fitness-Abo kündigen: Pause erlaubt?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 045",
+    "badge": "DE",
+    "sachverhalt": [
+     "Eine Fitnessstudio-Kette hat auf ihrer Webseite einen Knopf «Vertrag kündigen».",
+     "Wer klickt, sieht oben gross: Vertrag lieber beitragsfrei pausieren – mit eigenem Knopf.",
+     "Verbraucherschützer klagen: Das lenke vom Kündigen ab."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 045",
+    "badge": "DE",
+    "frage": "Darf das Studio die Pause anbieten?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, das ist nur eine Information."
+     },
+     {
+      "key": "B",
+      "text": "Nein, die Seite ist nur zum Kündigen da."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Fitness-Abo kündigen – darf das Studio die Pause anbieten?\nA: Ja, das ist nur eine Information.\nB: Nein, die Seite ist nur zum Kündigen da.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nWer hat sich fürs neue Jahr Sport vorgenommen? Schick's weiter.\n\nFall 045: BGH, Urteil vom 16.07.2026, I ZR 200/25 · Gilt für Deutschland · Keine Rechtsberatung · Mit KI erstellt\n#fitnessstudio #kündigung #deutschland #urteil"
+}

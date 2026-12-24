@@ -1,0 +1,140 @@
+{
+ "datum": "2026-12-30",
+ "thema": "Tiere: Zwei Pferde in der Doppelgarage ohne Bewilligung",
+ "land": "CH",
+ "quellen": [
+  {
+   "titel": "Bundesgericht 1C_517/2026",
+   "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza://11-12-2026-1C_517-2026&lang=de&type=show_document",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "044",
+  "land": "CH",
+  "bild": "../../img/7289707.jpg",
+  "bild_pos": "40% 40%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "Polizei soll die [Pferde] aus der Garage holen",
+  "stempel": "RAUS?!",
+  "zeilen": [
+   [
+    "🐴",
+    "Ein Paar hält zwei [Pferde] in der Doppelgarage, ohne Bewilligung."
+   ],
+   [
+    "🚓",
+    "Die Gemeinde droht: Sonst holt die [Polizei] die Tiere ab."
+   ],
+   [
+    "❓",
+    "Das Paar wehrt sich: Zuerst müsse klar sein, wohin sie kommen."
+   ]
+  ],
+  "frage": "Darf die Gemeinde die Pferde wegbringen?",
+  "optionen": {
+   "A": "Ja, wohin genau, darf sie später sagen.",
+   "B": "Nein, erst muss der neue Stall feststehen."
+  },
+  "gestern": {
+   "nr": "043",
+   "titel": "Anwältin online gebucht",
+   "richtig": "B",
+   "text": "Nein, die Frau durfte widerrufen."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "CH",
+    "label": "Auflösung · Fall 044",
+    "ergebnis": {
+     "key": "A",
+     "text": "Richtig: Ja, das darf sie."
+    },
+    "headline": "Eine Garage ist kein Pferdestall",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Das Bundesgericht weist die Beschwerde ab. Bleiben die Pferde, darf die Gemeinde sie mit der Polizei umplatzieren lassen."
+     ],
+     [
+      "Warum",
+      "Die Verfügung sagt, ab wann und was passiert. Der neue Stall hängt von freien Plätzen ab und darf kurz vorher bestimmt werden."
+     ],
+     [
+      "Gut zu wissen",
+      "Auch eine neue Nutzung braucht eine Baubewilligung."
+     ]
+    ],
+    "quelle": "Bundesgericht, Urteil vom 11.12.2026, 1C_517/2026",
+    "hinweis": "Gilt für die Schweiz · Keine Rechtsberatung",
+    "bild": "../../img/7289707.jpg",
+    "bild_pos": "40% 40%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/7289707.jpg",
+    "bild_pos": "40% 40%",
+    "position": "unten",
+    "label": "Fall 044",
+    "badge": "CH",
+    "titel": "Pferde in der Garage: Darf die Polizei sie holen?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 044",
+    "badge": "CH",
+    "sachverhalt": [
+     "Ein Paar im Kanton Schaffhausen hält zwei Pferde in seiner Doppelgarage, ohne Bewilligung.",
+     "Die Gemeinde verbietet das. Sonst holt die Polizei die Tiere auf Kosten des Paars ab.",
+     "Das Paar wehrt sich: Zuerst müsse klar sein, wohin die Pferde kommen."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 044",
+    "badge": "CH",
+    "frage": "Darf die Gemeinde die Pferde wegbringen?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, wohin genau, darf sie später sagen."
+     },
+     {
+      "key": "B",
+      "text": "Nein, erst muss der neue Stall feststehen."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Pferde in der Garage – darf die Gemeinde die Pferde wegbringen?\nA: Ja, wohin genau, darf sie später sagen.\nB: Nein, erst muss der neue Stall feststehen.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nKennst du jemanden mit Pferden? Schick's weiter.\n\nFall 044: Bundesgericht, Urteil vom 11.12.2026, 1C_517/2026 · Gilt für die Schweiz · Keine Rechtsberatung · Mit KI erstellt\n#pferde #baubewilligung #schweiz #urteil"
+}

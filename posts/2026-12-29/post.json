@@ -1,0 +1,140 @@
+{
+ "datum": "2026-12-29",
+ "thema": "Internet: Online gebuchte Anwältin widerrufen – Geld zurück?",
+ "land": "DE",
+ "quellen": [
+  {
+   "titel": "AG München, Pressemitteilung 37/2026",
+   "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/amtsgerichte/muenchen/presse/2026/37.php",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "043",
+  "land": "DE",
+  "bild": "../../img/1005464.jpg",
+  "bild_pos": "55% 50%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "[550 €] für die Anwältin – dann bereut",
+  "stempel": "WIDERRUF?!",
+  "zeilen": [
+   [
+    "💻",
+    "Eine Frau bucht online eine Anwältin, Festpreis [550 €]."
+   ],
+   [
+    "📂",
+    "Die Anwältin legt sofort los und beantragt Akteneinsicht."
+   ],
+   [
+    "↩️",
+    "Zwei Wochen später widerruft die Frau und will ihr Geld [zurück]."
+   ]
+  ],
+  "frage": "Darf die Anwältin alle 550 Euro behalten?",
+  "optionen": {
+   "A": "Ja, sie hat ja schon gearbeitet.",
+   "B": "Nein, die Frau durfte widerrufen."
+  },
+  "gestern": {
+   "nr": "042",
+   "titel": "Laute Heizung",
+   "richtig": "A",
+   "text": "Ja, die Heizung gehört zur Wohnung."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "DE",
+    "label": "Auflösung · Fall 043",
+    "ergebnis": {
+     "key": "B",
+     "text": "Richtig: Nein, die Hälfte geht zurück."
+    },
+    "headline": "Auch eine Anwältin kann man widerrufen",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Das Amtsgericht München verurteilt die Anwältin, 275 Euro zurückzuzahlen. Die andere Hälfte darf sie für ihre Arbeit behalten."
+     ],
+     [
+      "Warum",
+      "Der Vertrag kam online zustande. Die Frau widerrief innerhalb von 14 Tagen, als der Auftrag noch nicht erledigt war."
+     ],
+     [
+      "Gut zu wissen",
+      "Für Arbeit, die schon gemacht ist, schuldet man trotz Widerruf einen Teil."
+     ]
+    ],
+    "quelle": "AG München, Urteil vom 13.07.2026, 191 C 7214/26 (rechtskräftig)",
+    "hinweis": "Gilt für Deutschland · Keine Rechtsberatung",
+    "bild": "../../img/1005464.jpg",
+    "bild_pos": "55% 50%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/1005464.jpg",
+    "bild_pos": "55% 50%",
+    "position": "unten",
+    "label": "Fall 043",
+    "badge": "DE",
+    "titel": "Anwältin online gebucht: Geld zurück?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 043",
+    "badge": "DE",
+    "sachverhalt": [
+     "Eine Frau bucht über ein Online-Portal eine Anwältin zum Festpreis von 550 Euro.",
+     "Die Anwältin legt sofort los und beantragt Akteneinsicht.",
+     "Zwei Wochen später widerruft die Frau den Vertrag und will ihr Geld zurück."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 043",
+    "badge": "DE",
+    "frage": "Darf die Anwältin alle 550 Euro behalten?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, sie hat ja schon gearbeitet."
+     },
+     {
+      "key": "B",
+      "text": "Nein, die Frau durfte widerrufen."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Anwältin online gebucht – darf die Anwältin alle 550 Euro behalten?\nA: Ja, sie hat ja schon gearbeitet.\nB: Nein, die Frau durfte widerrufen.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nHast du schon mal etwas online gebucht und bereut? Schick's weiter.\n\nFall 043: AG München, Urteil vom 13.07.2026, 191 C 7214/26 (rechtskräftig) · Gilt für Deutschland · Keine Rechtsberatung · Mit KI erstellt\n#anwalt #widerruf #deutschland #urteil"
+}

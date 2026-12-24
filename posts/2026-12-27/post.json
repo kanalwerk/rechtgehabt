@@ -1,0 +1,140 @@
+{
+ "datum": "2026-12-27",
+ "thema": "Einkaufen: Tuning-Teil kommt zu spät – Umbau doppelt bezahlen?",
+ "land": "DE",
+ "quellen": [
+  {
+   "titel": "AG München, Pressemitteilung 39/2026",
+   "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/amtsgerichte/muenchen/presse/2026/39.php",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "041",
+  "land": "DE",
+  "bild": "../../img/3695423.jpg",
+  "bild_pos": "50% 45%",
+  "foto_y": 120,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "Tuning-Teil zu spät – wer zahlt [364 €]?",
+  "stempel": "LUXUS?!",
+  "zeilen": [
+   [
+    "🏎️",
+    "Ein Mann bestellt einen Kühlergrill aus Carbon für [810 €]."
+   ],
+   [
+    "🔧",
+    "Er kommt nicht. Der Mann lässt schon mal einen Frontspoiler montieren."
+   ],
+   [
+    "💸",
+    "Für den Ersatz-Grill muss der Spoiler wieder ab: [364 €]."
+   ]
+  ],
+  "frage": "Muss der Händler die 364 Euro zahlen?",
+  "optionen": {
+   "A": "Ja, er hat ja zu spät geliefert.",
+   "B": "Nein, der Mann hätte warten müssen."
+  },
+  "gestern": {
+   "nr": "040",
+   "titel": "Hund ohne Leine",
+   "richtig": "A",
+   "text": "Ja, sie hätte den Hund anleinen müssen."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "DE",
+    "label": "Auflösung · Fall 041",
+    "ergebnis": {
+     "key": "B",
+     "text": "Richtig: Nein, der Käufer zahlt selbst."
+    },
+    "headline": "Ein «reines Luxusproblem»",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Das Amtsgericht München ersetzt ihm nur den Aufpreis für den Ersatz-Grill. Die 364 Euro für den Umbau bekommt er nicht."
+     ],
+     [
+      "Warum",
+      "Er hätte mit dem Spoiler warten müssen, bis der neue Grill da ist. Der Grill dient nur der Optik."
+     ],
+     [
+      "Gut zu wissen",
+      "Wer einen Schaden hat, muss ihn klein halten. Was Ungeduld extra kostet, zahlt man selbst."
+     ]
+    ],
+    "quelle": "AG München, Urteil vom 25.06.2026, 132 C 7105/26 (rechtskräftig)",
+    "hinweis": "Gilt für Deutschland · Keine Rechtsberatung",
+    "bild": "../../img/3695423.jpg",
+    "bild_pos": "50% 45%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/3695423.jpg",
+    "bild_pos": "50% 45%",
+    "position": "unten",
+    "label": "Fall 041",
+    "badge": "DE",
+    "titel": "Tuning-Teil zu spät: Wer zahlt den Umbau?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 041",
+    "badge": "DE",
+    "sachverhalt": [
+     "Ein Mann bestellt für sein Auto einen Kühlergrill aus Carbon für 810 Euro.",
+     "Der Händler liefert nicht. Der Mann tritt zurück und lässt schon mal einen Frontspoiler montieren.",
+     "Für den Ersatz-Grill muss der Spoiler wieder ab: 364 Euro extra."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 041",
+    "badge": "DE",
+    "frage": "Muss der Händler die 364 Euro zahlen?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, er hat ja zu spät geliefert."
+     },
+     {
+      "key": "B",
+      "text": "Nein, der Mann hätte warten müssen."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Tuning-Teil zu spät – muss der Händler die 364 Euro zahlen?\nA: Ja, er hat ja zu spät geliefert.\nB: Nein, der Mann hätte warten müssen.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nKennst du einen Auto-Tuner? Schick's weiter.\n\nFall 041: AG München, Urteil vom 25.06.2026, 132 C 7105/26 (rechtskräftig) · Gilt für Deutschland · Keine Rechtsberatung · Mit KI erstellt\n#tuning #auto #deutschland #urteil"
+}

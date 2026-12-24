@@ -1,5 +1,5 @@
 {
- "naechste_nr": 41,
+ "naechste_nr": 47,
  "faelle": [
   {
    "nr": "001",
@@ -3504,6 +3504,579 @@
    ],
    "verwendet_am": null,
    "geplant_fuer": "2026-12-26"
+  },
+  {
+   "nr": "041",
+   "status": "geplant",
+   "land": "DE",
+   "bereich": "Einkaufen und Verträge",
+   "thema": "Einkaufen: Tuning-Teil kommt zu spät – Umbau doppelt bezahlen?",
+   "gericht": "AG München",
+   "datum": "2026-06-25",
+   "aktenzeichen": "132 C 7105/26",
+   "rechtskraft": "rechtskräftig",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "AG München, Pressemitteilung 39/2026",
+     "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/amtsgerichte/muenchen/presse/2026/39.php",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "B",
+   "bild": {
+    "pixabay": 3695423,
+    "pos": "50% 45%",
+    "reel_y": 120
+   },
+   "gefuehl": "Schadenfreude",
+   "texte": {
+    "de": {
+     "titel": "Tuning-Teil zu spät: Wer zahlt den Umbau?",
+     "sachverhalt": [
+      "Ein Mann bestellt für sein Auto einen Kühlergrill aus Carbon für 810 Euro.",
+      "Der Händler liefert nicht. Der Mann tritt zurück und lässt schon mal einen Frontspoiler montieren.",
+      "Für den Ersatz-Grill muss der Spoiler wieder ab: 364 Euro extra."
+     ],
+     "frage": "Muss der Händler die 364 Euro zahlen?",
+     "optionen": {
+      "A": "Ja, er hat ja zu spät geliefert.",
+      "B": "Nein, der Mann hätte warten müssen."
+     },
+     "ergebnis": "Richtig: Nein, der Käufer zahlt selbst.",
+     "headline": "Ein «reines Luxusproblem»",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Das Amtsgericht München ersetzt ihm nur den Aufpreis für den Ersatz-Grill. Die 364 Euro für den Umbau bekommt er nicht."
+      ],
+      [
+       "Warum",
+       "Er hätte mit dem Spoiler warten müssen, bis der neue Grill da ist. Der Grill dient nur der Optik."
+      ],
+      [
+       "Gut zu wissen",
+       "Wer einen Schaden hat, muss ihn klein halten. Was Ungeduld extra kostet, zahlt man selbst."
+      ]
+     ],
+     "quelle": "AG München, Urteil vom 25.06.2026, 132 C 7105/26 (rechtskräftig)",
+     "gilt": "Gilt für Deutschland",
+     "teilen": "Kennst du einen Auto-Tuner? Schick's weiter.",
+     "hashtags": [
+      "#tuning",
+      "#auto",
+      "#deutschland",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Tuning-Teil zu spät – wer zahlt [364 €]?",
+      "stempel": "LUXUS?!",
+      "zeilen": [
+       [
+        "🏎️",
+        "Ein Mann bestellt einen Kühlergrill aus Carbon für [810 €]."
+       ],
+       [
+        "🔧",
+        "Er kommt nicht. Der Mann lässt schon mal einen Frontspoiler montieren."
+       ],
+       [
+        "💸",
+        "Für den Ersatz-Grill muss der Spoiler wieder ab: [364 €]."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-24",
+     "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-27"
+  },
+  {
+   "nr": "042",
+   "status": "geplant",
+   "land": "AT",
+   "bereich": "Wohnen und Miete",
+   "thema": "Wohnen: Heizung klopft und schlägt – muss die Vermieterin reparieren?",
+   "gericht": "OGH",
+   "datum": "2024-01-11",
+   "aktenzeichen": "5 Ob 51/23w",
+   "rechtskraft": "Höchstgericht",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "OGH 5 Ob 51/23w",
+     "url": "https://www.ogh.gv.at/entscheidungen/entscheidungen-ogh/erhaltungspflicht-des-vermieters-umfasst-auch-heizkoerper/",
+     "art": "primaer"
+    },
+    {
+     "titel": "RIS-Volltext",
+     "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20240111_OGH0002_0050OB00051_23W0000_000",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "A",
+   "bild": {
+    "pixabay": 7185943,
+    "pos": "35% 30%",
+    "reel_y": 300,
+    "stempel_y": 760
+   },
+   "gefuehl": "Ärger",
+   "texte": {
+    "de": {
+     "titel": "Laute Heizung: Wer muss reparieren?",
+     "sachverhalt": [
+      "In einer Wiener Mietwohnung klopft und schlägt es in den Heizkörpern, sobald die Therme heizt.",
+      "Schuld sind schlecht verlegte Rohre und falsch montierte Heizkörper.",
+      "Die Familie muss wählen: heizen oder schlafen. Die Vermieterin wehrt sich gegen die Reparatur."
+     ],
+     "frage": "Muss die Vermieterin das reparieren?",
+     "optionen": {
+      "A": "Ja, die Heizung gehört zur Wohnung.",
+      "B": "Nein, in der Wohnung ist der Mieter dran."
+     },
+     "ergebnis": "Richtig: Ja, die Vermieterin muss ran.",
+     "headline": "Heizen und schlafen muss möglich sein",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Der Oberste Gerichtshof bestätigt: Die Vermieterin muss die Rohre entkoppeln und die Heizkörper richtig montieren lassen."
+      ],
+      [
+       "Warum",
+       "Seit 2015 muss der Vermieter Thermen und Boiler in der Wohnung erhalten. Dazu gehören auch Heizkörper und Rohre."
+      ],
+      [
+       "Gut zu wissen",
+       "Eine Heizung, die nur mit Lärm läuft, ist ein Mangel – auch wenn sie warm gibt."
+      ]
+     ],
+     "quelle": "OGH, 11.01.2024, 5 Ob 51/23w",
+     "gilt": "Gilt für Österreich",
+     "teilen": "Wer hat auch eine laute Heizung? Schick's weiter.",
+     "hashtags": [
+      "#heizung",
+      "#mietrecht",
+      "#österreich",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Die Heizung [klopft] – jede Nacht",
+      "stempel": "SCHLAFLOS!",
+      "zeilen": [
+       [
+        "🔥",
+        "Sobald die Therme heizt, [klopft] und schlägt es in den Heizkörpern."
+       ],
+       [
+        "😩",
+        "Die Familie muss wählen: [heizen] oder schlafen."
+       ],
+       [
+        "🔧",
+        "Der Mieter will, dass die Vermieterin das reparieren lässt."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-24",
+     "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-28"
+  },
+  {
+   "nr": "043",
+   "status": "geplant",
+   "land": "DE",
+   "bereich": "Internet und Handy",
+   "thema": "Internet: Online gebuchte Anwältin widerrufen – Geld zurück?",
+   "gericht": "AG München",
+   "datum": "2026-07-13",
+   "aktenzeichen": "191 C 7214/26",
+   "rechtskraft": "rechtskräftig",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "AG München, Pressemitteilung 37/2026",
+     "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/amtsgerichte/muenchen/presse/2026/37.php",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "B",
+   "bild": {
+    "pixabay": 1005464,
+    "pos": "55% 50%"
+   },
+   "gefuehl": "Neugier",
+   "texte": {
+    "de": {
+     "titel": "Anwältin online gebucht: Geld zurück?",
+     "sachverhalt": [
+      "Eine Frau bucht über ein Online-Portal eine Anwältin zum Festpreis von 550 Euro.",
+      "Die Anwältin legt sofort los und beantragt Akteneinsicht.",
+      "Zwei Wochen später widerruft die Frau den Vertrag und will ihr Geld zurück."
+     ],
+     "frage": "Darf die Anwältin alle 550 Euro behalten?",
+     "optionen": {
+      "A": "Ja, sie hat ja schon gearbeitet.",
+      "B": "Nein, die Frau durfte widerrufen."
+     },
+     "ergebnis": "Richtig: Nein, die Hälfte geht zurück.",
+     "headline": "Auch eine Anwältin kann man widerrufen",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Das Amtsgericht München verurteilt die Anwältin, 275 Euro zurückzuzahlen. Die andere Hälfte darf sie für ihre Arbeit behalten."
+      ],
+      [
+       "Warum",
+       "Der Vertrag kam online zustande. Die Frau widerrief innerhalb von 14 Tagen, als der Auftrag noch nicht erledigt war."
+      ],
+      [
+       "Gut zu wissen",
+       "Für Arbeit, die schon gemacht ist, schuldet man trotz Widerruf einen Teil."
+      ]
+     ],
+     "quelle": "AG München, Urteil vom 13.07.2026, 191 C 7214/26 (rechtskräftig)",
+     "gilt": "Gilt für Deutschland",
+     "teilen": "Hast du schon mal etwas online gebucht und bereut? Schick's weiter.",
+     "hashtags": [
+      "#anwalt",
+      "#widerruf",
+      "#deutschland",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "[550 €] für die Anwältin – dann bereut",
+      "stempel": "WIDERRUF?!",
+      "zeilen": [
+       [
+        "💻",
+        "Eine Frau bucht online eine Anwältin, Festpreis [550 €]."
+       ],
+       [
+        "📂",
+        "Die Anwältin legt sofort los und beantragt Akteneinsicht."
+       ],
+       [
+        "↩️",
+        "Zwei Wochen später widerruft die Frau und will ihr Geld [zurück]."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-24",
+     "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-29"
+  },
+  {
+   "nr": "044",
+   "status": "geplant",
+   "land": "CH",
+   "bereich": "Tiere",
+   "thema": "Tiere: Zwei Pferde in der Doppelgarage ohne Bewilligung",
+   "gericht": "Bundesgericht",
+   "datum": "2026-12-11",
+   "aktenzeichen": "1C_517/2026",
+   "rechtskraft": "Höchstgericht",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "Bundesgericht 1C_517/2026",
+     "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza://11-12-2026-1C_517-2026&lang=de&type=show_document",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "A",
+   "bild": {
+    "pixabay": 7289707,
+    "pos": "40% 40%"
+   },
+   "gefuehl": "Mitleid",
+   "texte": {
+    "de": {
+     "titel": "Pferde in der Garage: Darf die Polizei sie holen?",
+     "sachverhalt": [
+      "Ein Paar im Kanton Schaffhausen hält zwei Pferde in seiner Doppelgarage, ohne Bewilligung.",
+      "Die Gemeinde verbietet das. Sonst holt die Polizei die Tiere auf Kosten des Paars ab.",
+      "Das Paar wehrt sich: Zuerst müsse klar sein, wohin die Pferde kommen."
+     ],
+     "frage": "Darf die Gemeinde die Pferde wegbringen?",
+     "optionen": {
+      "A": "Ja, wohin genau, darf sie später sagen.",
+      "B": "Nein, erst muss der neue Stall feststehen."
+     },
+     "ergebnis": "Richtig: Ja, das darf sie.",
+     "headline": "Eine Garage ist kein Pferdestall",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Das Bundesgericht weist die Beschwerde ab. Bleiben die Pferde, darf die Gemeinde sie mit der Polizei umplatzieren lassen."
+      ],
+      [
+       "Warum",
+       "Die Verfügung sagt, ab wann und was passiert. Der neue Stall hängt von freien Plätzen ab und darf kurz vorher bestimmt werden."
+      ],
+      [
+       "Gut zu wissen",
+       "Auch eine neue Nutzung braucht eine Baubewilligung."
+      ]
+     ],
+     "quelle": "Bundesgericht, Urteil vom 11.12.2026, 1C_517/2026",
+     "gilt": "Gilt für die Schweiz",
+     "teilen": "Kennst du jemanden mit Pferden? Schick's weiter.",
+     "hashtags": [
+      "#pferde",
+      "#baubewilligung",
+      "#schweiz",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Polizei soll die [Pferde] aus der Garage holen",
+      "stempel": "RAUS?!",
+      "zeilen": [
+       [
+        "🐴",
+        "Ein Paar hält zwei [Pferde] in der Doppelgarage, ohne Bewilligung."
+       ],
+       [
+        "🚓",
+        "Die Gemeinde droht: Sonst holt die [Polizei] die Tiere ab."
+       ],
+       [
+        "❓",
+        "Das Paar wehrt sich: Zuerst müsse klar sein, wohin sie kommen."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-24",
+     "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-30"
+  },
+  {
+   "nr": "045",
+   "status": "geplant",
+   "land": "DE",
+   "bereich": "Einkaufen und Verträge",
+   "thema": "Verträge: Online-Kündigung im Fitnessstudio mit Pause-Angebot",
+   "gericht": "BGH",
+   "datum": "2026-07-16",
+   "aktenzeichen": "I ZR 200/25",
+   "rechtskraft": "Höchstgericht",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "BGH, Pressemitteilung 128/2026",
+     "url": "https://www.bundesgerichtshof.de/SharedDocs/Pressemitteilungen/DE/2026/2026128.html",
+     "art": "primaer"
+    },
+    {
+     "titel": "LTO",
+     "url": "https://www.lto.de/recht/nachrichten/n/bgh-izr20025-online-kuendigung-fitnessstudio-vertrag-kein-hinweis-auf-pausieren",
+     "art": "hinweis"
+    }
+   ],
+   "richtig": "B",
+   "bild": {
+    "pixabay": 1850268,
+    "pos": "55% 35%",
+    "reel_y": 250
+   },
+   "gefuehl": "Empörung",
+   "texte": {
+    "de": {
+     "titel": "Fitness-Abo kündigen: Pause erlaubt?",
+     "sachverhalt": [
+      "Eine Fitnessstudio-Kette hat auf ihrer Webseite einen Knopf «Vertrag kündigen».",
+      "Wer klickt, sieht oben gross: Vertrag lieber beitragsfrei pausieren – mit eigenem Knopf.",
+      "Verbraucherschützer klagen: Das lenke vom Kündigen ab."
+     ],
+     "frage": "Darf das Studio die Pause anbieten?",
+     "optionen": {
+      "A": "Ja, das ist nur eine Information.",
+      "B": "Nein, die Seite ist nur zum Kündigen da."
+     },
+     "ergebnis": "Richtig: Nein, nur kündigen – sonst nichts.",
+     "headline": "Wer kündigen will, soll kündigen können",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Der Bundesgerichtshof gibt den Verbraucherschützern recht. Die Kette darf die Seite so nicht mehr verwenden."
+      ],
+      [
+       "Warum",
+       "Das Gesetz legt genau fest, was auf die Bestätigungsseite gehört: Angaben zur Kündigung und ein Knopf. Eine Pause gehört nicht dazu."
+      ],
+      [
+       "Gut zu wissen",
+       "Wer online einen Vertrag abschliessen kann, muss ihn auch online kündigen können."
+      ]
+     ],
+     "quelle": "BGH, Urteil vom 16.07.2026, I ZR 200/25",
+     "gilt": "Gilt für Deutschland",
+     "teilen": "Wer hat sich fürs neue Jahr Sport vorgenommen? Schick's weiter.",
+     "hashtags": [
+      "#fitnessstudio",
+      "#kündigung",
+      "#deutschland",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Fitness kündigen? Erst kommt die [Pause]",
+      "stempel": "TRICK?!",
+      "zeilen": [
+       [
+        "🏋️",
+        "Ein Fitnessstudio hat online einen Knopf: Vertrag [kündigen]."
+       ],
+       [
+        "⏸️",
+        "Wer klickt, sieht zuerst gross: Vertrag lieber [pausieren]?"
+       ],
+       [
+        "⚖️",
+        "Verbraucherschützer klagen: Das lenke vom Kündigen ab."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-24",
+     "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2026-12-31"
+  },
+  {
+   "nr": "046",
+   "status": "geplant",
+   "land": "AT",
+   "bereich": "Kurioses",
+   "thema": "Kurioses: Rubbellos mit dreimal 5000-Euro-Symbol – Hauptgewinn?",
+   "gericht": "OGH",
+   "datum": "2026-01-28",
+   "aktenzeichen": "4 Ob 140/25d",
+   "rechtskraft": "Höchstgericht",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "OGH 4 Ob 140/25d und 1 Ob 181/25m",
+     "url": "https://www.ogh.gv.at/entscheidungen/entscheidungen-ogh/zur-auslegung-von-gewinnbedingungen-von-rubbellosen/",
+     "art": "primaer"
+    },
+    {
+     "titel": "RIS-Volltext 4 Ob 140/25d",
+     "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20260128_OGH0002_0040OB00140_25D0000_000",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "B",
+   "bild": {
+    "pixabay": 6018251,
+    "pos": "50% 35%",
+    "reel_y": 300,
+    "stempel_y": 640
+   },
+   "gefuehl": "Schadenfreude",
+   "texte": {
+    "de": {
+     "titel": "Rubbellos: Dreimal 5000 – Hauptgewinn?",
+     "sachverhalt": [
+      "Ein Mann kauft Rubbellose der Serie «1 Jahr Weihnachten» für je 3 Euro.",
+      "Auf jedem Los findet er dreimal das 5000-Euro-Symbol, verteilt auf «Spiel 1» und «Spiel 2».",
+      "Laut Rückseite gibt es dafür 5000 Euro im Monat, ein Jahr lang. Die Lotterie zahlt nicht."
+     ],
+     "frage": "Bekommt er den Hauptgewinn?",
+     "optionen": {
+      "A": "Ja, dreimal ist dreimal.",
+      "B": "Nein, es braucht 3 Symbole pro Spiel."
+     },
+     "ergebnis": "Richtig: Nein, kein Hauptgewinn.",
+     "headline": "Drei Symbole – aber im selben Spiel",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Der Oberste Gerichtshof lässt die Abweisung der Klage stehen. Auch andere Käufer gehen leer aus."
+      ],
+      [
+       "Warum",
+       "Direkt vor dem Satz zum Hauptgewinn steht: 3 gleiche Beträge «pro Spiel». Das gilt auch für den Hauptgewinn."
+      ],
+      [
+       "Gut zu wissen",
+       "Spielregeln liest man als Ganzes, nicht Satz für Satz. Ein einzelner Satz reicht nicht für den Gewinn."
+      ]
+     ],
+     "quelle": "OGH, 28.01.2026, 4 Ob 140/25d",
+     "gilt": "Gilt für Österreich",
+     "teilen": "Wer rubbelt gern? Schick's weiter.",
+     "hashtags": [
+      "#rubbellos",
+      "#glück",
+      "#österreich",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Dreimal [5000 €] gerubbelt – und nichts?",
+      "stempel": "GEWONNEN?!",
+      "zeilen": [
+       [
+        "🎟️",
+        "Ein Mann rubbelt Lose der Serie «1 Jahr Weihnachten» frei."
+       ],
+       [
+        "💶",
+        "Auf jedem Los: dreimal das [5000-Euro]-Symbol."
+       ],
+       [
+        "🧐",
+        "Laut Rückseite gibt es 5000 € im Monat. Die Lotterie zahlt [nicht]."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-24",
+     "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2027-01-01"
   }
  ]
 }

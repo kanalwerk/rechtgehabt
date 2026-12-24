@@ -1,0 +1,145 @@
+{
+ "datum": "2026-12-28",
+ "thema": "Wohnen: Heizung klopft und schlägt – muss die Vermieterin reparieren?",
+ "land": "AT",
+ "quellen": [
+  {
+   "titel": "OGH 5 Ob 51/23w",
+   "url": "https://www.ogh.gv.at/entscheidungen/entscheidungen-ogh/erhaltungspflicht-des-vermieters-umfasst-auch-heizkoerper/",
+   "art": "primaer"
+  },
+  {
+   "titel": "RIS-Volltext",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20240111_OGH0002_0050OB00051_23W0000_000",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "042",
+  "land": "AT",
+  "bild": "../../img/7185943.jpg",
+  "bild_pos": "35% 30%",
+  "foto_y": 300,
+  "stempel_y": 760,
+  "vor": "Ab vor Gericht",
+  "gross": "Die Heizung [klopft] – jede Nacht",
+  "stempel": "SCHLAFLOS!",
+  "zeilen": [
+   [
+    "🔥",
+    "Sobald die Therme heizt, [klopft] und schlägt es in den Heizkörpern."
+   ],
+   [
+    "😩",
+    "Die Familie muss wählen: [heizen] oder schlafen."
+   ],
+   [
+    "🔧",
+    "Der Mieter will, dass die Vermieterin das reparieren lässt."
+   ]
+  ],
+  "frage": "Muss die Vermieterin das reparieren?",
+  "optionen": {
+   "A": "Ja, die Heizung gehört zur Wohnung.",
+   "B": "Nein, in der Wohnung ist der Mieter dran."
+  },
+  "gestern": {
+   "nr": "041",
+   "titel": "Tuning-Teil zu spät",
+   "richtig": "B",
+   "text": "Nein, der Mann hätte warten müssen."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "AT",
+    "label": "Auflösung · Fall 042",
+    "ergebnis": {
+     "key": "A",
+     "text": "Richtig: Ja, die Vermieterin muss ran."
+    },
+    "headline": "Heizen und schlafen muss möglich sein",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Der Oberste Gerichtshof bestätigt: Die Vermieterin muss die Rohre entkoppeln und die Heizkörper richtig montieren lassen."
+     ],
+     [
+      "Warum",
+      "Seit 2015 muss der Vermieter Thermen und Boiler in der Wohnung erhalten. Dazu gehören auch Heizkörper und Rohre."
+     ],
+     [
+      "Gut zu wissen",
+      "Eine Heizung, die nur mit Lärm läuft, ist ein Mangel – auch wenn sie warm gibt."
+     ]
+    ],
+    "quelle": "OGH, 11.01.2024, 5 Ob 51/23w",
+    "hinweis": "Gilt für Österreich · Keine Rechtsberatung",
+    "bild": "../../img/7185943.jpg",
+    "bild_pos": "35% 30%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/7185943.jpg",
+    "bild_pos": "35% 30%",
+    "position": "unten",
+    "label": "Fall 042",
+    "badge": "AT",
+    "titel": "Laute Heizung: Wer muss reparieren?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 042",
+    "badge": "AT",
+    "sachverhalt": [
+     "In einer Wiener Mietwohnung klopft und schlägt es in den Heizkörpern, sobald die Therme heizt.",
+     "Schuld sind schlecht verlegte Rohre und falsch montierte Heizkörper.",
+     "Die Familie muss wählen: heizen oder schlafen. Die Vermieterin wehrt sich gegen die Reparatur."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 042",
+    "badge": "AT",
+    "frage": "Muss die Vermieterin das reparieren?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, die Heizung gehört zur Wohnung."
+     },
+     {
+      "key": "B",
+      "text": "Nein, in der Wohnung ist der Mieter dran."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Laute Heizung – muss die Vermieterin das reparieren?\nA: Ja, die Heizung gehört zur Wohnung.\nB: Nein, in der Wohnung ist der Mieter dran.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nWer hat auch eine laute Heizung? Schick's weiter.\n\nFall 042: OGH, 11.01.2024, 5 Ob 51/23w · Gilt für Österreich · Keine Rechtsberatung · Mit KI erstellt\n#heizung #mietrecht #österreich #urteil"
+}

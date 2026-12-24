@@ -1,0 +1,145 @@
+{
+ "datum": "2027-01-01",
+ "thema": "Kurioses: Rubbellos mit dreimal 5000-Euro-Symbol – Hauptgewinn?",
+ "land": "AT",
+ "quellen": [
+  {
+   "titel": "OGH 4 Ob 140/25d und 1 Ob 181/25m",
+   "url": "https://www.ogh.gv.at/entscheidungen/entscheidungen-ogh/zur-auslegung-von-gewinnbedingungen-von-rubbellosen/",
+   "art": "primaer"
+  },
+  {
+   "titel": "RIS-Volltext 4 Ob 140/25d",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20260128_OGH0002_0040OB00140_25D0000_000",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "046",
+  "land": "AT",
+  "bild": "../../img/6018251.jpg",
+  "bild_pos": "50% 35%",
+  "foto_y": 300,
+  "stempel_y": 640,
+  "vor": "Ab vor Gericht",
+  "gross": "Dreimal [5000 €] gerubbelt – und nichts?",
+  "stempel": "GEWONNEN?!",
+  "zeilen": [
+   [
+    "🎟️",
+    "Ein Mann rubbelt Lose der Serie «1 Jahr Weihnachten» frei."
+   ],
+   [
+    "💶",
+    "Auf jedem Los: dreimal das [5000-Euro]-Symbol."
+   ],
+   [
+    "🧐",
+    "Laut Rückseite gibt es 5000 € im Monat. Die Lotterie zahlt [nicht]."
+   ]
+  ],
+  "frage": "Bekommt er den Hauptgewinn?",
+  "optionen": {
+   "A": "Ja, dreimal ist dreimal.",
+   "B": "Nein, es braucht 3 Symbole pro Spiel."
+  },
+  "gestern": {
+   "nr": "045",
+   "titel": "Fitness-Abo kündigen",
+   "richtig": "B",
+   "text": "Nein, die Seite ist nur zum Kündigen da."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "AT",
+    "label": "Auflösung · Fall 046",
+    "ergebnis": {
+     "key": "B",
+     "text": "Richtig: Nein, kein Hauptgewinn."
+    },
+    "headline": "Drei Symbole – aber im selben Spiel",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Der Oberste Gerichtshof lässt die Abweisung der Klage stehen. Auch andere Käufer gehen leer aus."
+     ],
+     [
+      "Warum",
+      "Direkt vor dem Satz zum Hauptgewinn steht: 3 gleiche Beträge «pro Spiel». Das gilt auch für den Hauptgewinn."
+     ],
+     [
+      "Gut zu wissen",
+      "Spielregeln liest man als Ganzes, nicht Satz für Satz. Ein einzelner Satz reicht nicht für den Gewinn."
+     ]
+    ],
+    "quelle": "OGH, 28.01.2026, 4 Ob 140/25d",
+    "hinweis": "Gilt für Österreich · Keine Rechtsberatung",
+    "bild": "../../img/6018251.jpg",
+    "bild_pos": "50% 35%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/6018251.jpg",
+    "bild_pos": "50% 35%",
+    "position": "unten",
+    "label": "Fall 046",
+    "badge": "AT",
+    "titel": "Rubbellos: Dreimal 5000 – Hauptgewinn?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 046",
+    "badge": "AT",
+    "sachverhalt": [
+     "Ein Mann kauft Rubbellose der Serie «1 Jahr Weihnachten» für je 3 Euro.",
+     "Auf jedem Los findet er dreimal das 5000-Euro-Symbol, verteilt auf «Spiel 1» und «Spiel 2».",
+     "Laut Rückseite gibt es dafür 5000 Euro im Monat, ein Jahr lang. Die Lotterie zahlt nicht."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 046",
+    "badge": "AT",
+    "frage": "Bekommt er den Hauptgewinn?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, dreimal ist dreimal."
+     },
+     {
+      "key": "B",
+      "text": "Nein, es braucht 3 Symbole pro Spiel."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Rubbellos – bekommt er den Hauptgewinn?\nA: Ja, dreimal ist dreimal.\nB: Nein, es braucht 3 Symbole pro Spiel.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nWer rubbelt gern? Schick's weiter.\n\nFall 046: OGH, 28.01.2026, 4 Ob 140/25d · Gilt für Österreich · Keine Rechtsberatung · Mit KI erstellt\n#rubbellos #glück #österreich #urteil"
+}
