@@ -3313,7 +3313,7 @@
   },
   {
    "nr": "039",
-   "status": "geplant",
+   "status": "verwendet",
    "land": "AT",
    "bereich": "Internet",
    "thema": "Internet: Zeitung veröffentlicht private Chats",
@@ -3405,7 +3405,7 @@
      "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
     }
    ],
-   "verwendet_am": null,
+   "verwendet_am": "2026-12-25",
    "geplant_fuer": "2026-12-25"
   },
   {

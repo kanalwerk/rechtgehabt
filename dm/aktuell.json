@@ -5,19 +5,19 @@
   "messages": [
    {
     "type": "text",
-    "text": "Deine Antwort gilt für Fall 038 «Schoggikugeln»."
+    "text": "Deine Antwort gilt für Fall 039 «Private Chats»."
    }
   ],
   "actions": [
    {
     "action": "set_field_value",
     "field_name": "fall",
-    "value": "038"
+    "value": "039"
    },
    {
     "action": "set_field_value",
     "field_name": "fall_titel",
-    "value": "Schoggikugeln"
+    "value": "Private Chats"
    }
   ],
   "quick_replies": []
