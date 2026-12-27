@@ -3507,7 +3507,7 @@
   },
   {
    "nr": "041",
-   "status": "geplant",
+   "status": "verwendet",
    "land": "DE",
    "bereich": "Einkaufen und Verträge",
    "thema": "Einkaufen: Tuning-Teil kommt zu spät – Umbau doppelt bezahlen?",
@@ -3595,7 +3595,7 @@
      "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
     }
    ],
-   "verwendet_am": null,
+   "verwendet_am": "2026-12-27",
    "geplant_fuer": "2026-12-27"
   },
   {

@@ -5,19 +5,19 @@
   "messages": [
    {
     "type": "text",
-    "text": "Deine Antwort gilt für Fall 040 «Hund ohne Leine»."
+    "text": "Deine Antwort gilt für Fall 041 «Tuning-Teil zu spät»."
    }
   ],
   "actions": [
    {
     "action": "set_field_value",
     "field_name": "fall",
-    "value": "040"
+    "value": "041"
    },
    {
     "action": "set_field_value",
     "field_name": "fall_titel",
-    "value": "Hund ohne Leine"
+    "value": "Tuning-Teil zu spät"
    }
   ],
   "quick_replies": []
