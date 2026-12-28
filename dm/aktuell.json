@@ -5,19 +5,19 @@
   "messages": [
    {
     "type": "text",
-    "text": "Deine Antwort gilt für Fall 041 «Tuning-Teil zu spät»."
+    "text": "Deine Antwort gilt für Fall 042 «Laute Heizung»."
    }
   ],
   "actions": [
    {
     "action": "set_field_value",
     "field_name": "fall",
-    "value": "041"
+    "value": "042"
    },
    {
     "action": "set_field_value",
     "field_name": "fall_titel",
-    "value": "Tuning-Teil zu spät"
+    "value": "Laute Heizung"
    }
   ],
   "quick_replies": []

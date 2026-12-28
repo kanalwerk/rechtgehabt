@@ -3600,7 +3600,7 @@
   },
   {
    "nr": "042",
-   "status": "geplant",
+   "status": "verwendet",
    "land": "AT",
    "bereich": "Wohnen und Miete",
    "thema": "Wohnen: Heizung klopft und schlägt – muss die Vermieterin reparieren?",
@@ -3694,7 +3694,7 @@
      "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
     }
    ],
-   "verwendet_am": null,
+   "verwendet_am": "2026-12-28",
    "geplant_fuer": "2026-12-28"
   },
   {
