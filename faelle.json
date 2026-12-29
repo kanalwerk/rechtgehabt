@@ -3699,7 +3699,7 @@
   },
   {
    "nr": "043",
-   "status": "geplant",
+   "status": "verwendet",
    "land": "DE",
    "bereich": "Internet und Handy",
    "thema": "Internet: Online gebuchte Anwältin widerrufen – Geld zurück?",
@@ -3786,7 +3786,7 @@
      "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
     }
    ],
-   "verwendet_am": null,
+   "verwendet_am": "2026-12-29",
    "geplant_fuer": "2026-12-29"
   },
   {
