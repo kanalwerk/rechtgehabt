@@ -5,19 +5,19 @@
   "messages": [
    {
     "type": "text",
-    "text": "Deine Antwort gilt für Fall 043 «Anwältin online gebucht»."
+    "text": "Deine Antwort gilt für Fall 044 «Pferde in der Garage»."
    }
   ],
   "actions": [
    {
     "action": "set_field_value",
     "field_name": "fall",
-    "value": "043"
+    "value": "044"
    },
    {
     "action": "set_field_value",
     "field_name": "fall_titel",
-    "value": "Anwältin online gebucht"
+    "value": "Pferde in der Garage"
    }
   ],
   "quick_replies": []

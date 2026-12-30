@@ -3791,7 +3791,7 @@
   },
   {
    "nr": "044",
-   "status": "geplant",
+   "status": "verwendet",
    "land": "CH",
    "bereich": "Tiere",
    "thema": "Tiere: Zwei Pferde in der Doppelgarage ohne Bewilligung",
@@ -3878,7 +3878,7 @@
      "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
     }
    ],
-   "verwendet_am": null,
+   "verwendet_am": "2026-12-30",
    "geplant_fuer": "2026-12-30"
   },
   {
