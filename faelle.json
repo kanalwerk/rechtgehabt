@@ -3883,7 +3883,7 @@
   },
   {
    "nr": "045",
-   "status": "geplant",
+   "status": "verwendet",
    "land": "DE",
    "bereich": "Einkaufen und Verträge",
    "thema": "Verträge: Online-Kündigung im Fitnessstudio mit Pause-Angebot",
@@ -3976,7 +3976,7 @@
      "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
     }
    ],
-   "verwendet_am": null,
+   "verwendet_am": "2026-12-31",
    "geplant_fuer": "2026-12-31"
   },
   {
