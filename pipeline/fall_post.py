@@ -3,6 +3,7 @@
   python3 pipeline/fall_post.py <nr> <JJJJ-MM-TT>
 Schreibt posts/<datum>/post.json (Reel, DM-Auflösungskarte, 3 Story-Bilder, Bildunterschrift),
 dm/fall/<nr>-A.json, -B.json (auch ohne führende Nullen) und setzt im Fall status «geplant» + geplant_fuer.
+Fälle mit texte.de.foto: python3 pipeline/reel_foto.py posts/<datum>/post.json <out> --audio musik.wav (Reel + story.png).
 Danach rendern: python3 pipeline/rendern.py posts/<datum>/post.json <out> --design design.json --ohne-reel
 und das Reel: python3 pipeline/reel_hook.py posts/<datum>/post.json <out> --audio musik.wav (Fälle mit texte.de.reel)
 und karten/<nr>/aufloesung.png aus <out>/dm_aufloesung.png kopieren.
@@ -23,7 +24,7 @@ def dm(nr, richtig_gewaehlt):
     return {"version": "v2", "content": {"type": "instagram", "messages": [
         {"type": "text", "text": text},
         {"type": "image", "url": f"{PAGES}/karten/{nr}/aufloesung.png"},
-        {"type": "text", "text": "Kennst du jemanden, den das interessiert? Schick ihm das Reel. Morgen kommt der nächste Fall."}],
+        {"type": "text", "text": "Kennst du jemanden, den das interessiert? Schick ihm das Reel. Bald kommt der nächste Fall."}],
         "actions": [], "quick_replies": []}}
 
 
@@ -32,8 +33,10 @@ def bildunterschrift(f):
     kopf = t["titel"].replace("­", "").split(":")[0].strip()
     frage = t["frage"][0].lower() + t["frage"][1:]
     tags = " ".join(h for h in t["hashtags"] if h != "#rechtgehabt")
+    aufruf = ("Hattest du A oder B? Schreib's in die Kommentare – das Warum kommt per DM." if t.get("foto")
+              else "Kommentiere A oder B – die Auflösung kommt sofort per DM.")
     return (f"{kopf} – {frage}\nA: {t['optionen']['A']}\nB: {t['optionen']['B']}\n\n"
-            f"Kommentiere A oder B – die Auflösung kommt sofort per DM.\n{t['teilen']}\n\n"
+            f"{aufruf}\n{t['teilen']}\n\n"
             f"Fall {f['nr']}: {t['quelle']} · {GILT[f['land']]} · Keine Rechtsberatung · Mit KI erstellt\n{tags}")
 
 
@@ -66,8 +69,11 @@ def post(f, datum, alle=()):
         reel = {"art": "hook", "datei": "reel.mp4", "cover": "cover.jpg", "nr": nr, "land": land, "bild": bild,
                 "bild_pos": pos, "foto_y": f["bild"].get("reel_y", 0), "stempel_y": f["bild"].get("stempel_y", 380), "vor": h.get("vor", "Ab vor Gericht"), "gross": h["gross"], "stempel": h["stempel"],
                 "zeilen": h["zeilen"], "frage": t["frage"], "optionen": t["optionen"], "gestern": gestern}
+    if t.get("foto"):  # seit 31.12.2026: Foto-Akte mit Gesichtern und Auflösung im Reel -> pipeline/reel_foto.py
+        reel = {"art": "foto", "datei": "reel.mp4", "cover": "cover.jpg", "nr": nr, "land": land, "richtig": f["richtig"],
+                "quelle": t["quelle"], "foto": dict({"teilen": t["teilen"]}, **t["foto"]), "bilder": f["bild"]["foto"]}
     sv_dauer = 6.6 if sum(len(s) for s in t["sachverhalt"]) > 240 else 6.0
-    if not t.get("reel"):
+    if not t.get("reel") and not t.get("foto"):
         reel = {"datei": "reel.mp4", "cover": "cover.jpg", "schleife": True, "szenen": [
             {"dauer": 4.0, "folie": einstieg},
             {"dauer": sv_dauer, "folie": dict(sv_kurz, aufruf="Kommentiere A oder B")}]}
@@ -80,10 +86,11 @@ def post(f, datum, alle=()):
                 "ergebnis": {"key": f["richtig"], "text": t["ergebnis"]}, "headline": t["headline"],
                 "punkte": t["punkte"], "quelle": t["quelle"], "hinweis": f"{GILT[land]} · Keine Rechtsberatung",
                 "bild": bild, "bild_pos": pos}},
+        ] + ([] if t.get("foto") else [
             {"datei": "story_1_titel.png", "format": "story", "folie": titel},
             {"datei": "story_2_fall.png", "format": "story", "folie": dict(fall, label=f"Fall {nr}")},
             {"datei": "story_3_frage.png", "format": "story", "folie": dict(
-                frage, label=f"Fall {nr}", aufruf="Antworte mit A oder B – die Auflösung kommt per DM.")}],
+                frage, label=f"Fall {nr}", aufruf="Antworte mit A oder B – die Auflösung kommt per DM.")}]),
         "bildunterschrift": bildunterschrift(f)}
 
 
