@@ -5,6 +5,7 @@ Liest post["reel"] mit art «hook»: nr, land, bild, bild_pos, foto_y (Foto in p
 optionen {A, B}. [eckige Klammern] im Text werden gelb markiert. Schreibt <out>/reel.mp4, cover.jpg und
 <out>/pruefung/reel_kontaktbogen.png. Ablauf: Einstieg mit Foto und Stempel (2,8 s) · Fall Zeile für Zeile
 (je 1,8 s, danach 3 s Lesezeit) · Frage mit A/B und Aufruf (4,4 s) · Schluss: Auflösung von gestern (post.reel.gestern) und Bitte zu folgen (3,4 s).
+Optional in post.reel: cta_text (Zeile unter A/B) und folge_text (Folge-Box) – z. B. für das letzte Reel vor dem Formatwechsel 04.01.2027.
 """
 import base64
 import html
@@ -145,7 +146,7 @@ def seite(r, design, base):
               f'<div class="atitel">Fall {g["nr"]}</div></div>'
               f'<div class="karte" id="karte"><img src="data:image/png;base64,{b64}"></div>'
               f'<div class="folgek" id="folge"><div class="folge1">Folge<b>@rechtgehabt</b></div>'
-              f'<div class="folge2">Jeden Abend ein neuer echter Fall – und morgen die Auflösung von heute.</div></div></div>')
+              f'<div class="folge2">{html.escape(r.get("folge_text", "Jeden Abend ein neuer echter Fall – und morgen die Auflösung von heute."))}</div></div></div>')
     else:
         s4 = None
     if g:
@@ -171,7 +172,7 @@ def seite(r, design, base):
   <div class="o" id="oa"><span class="k" style="background:#2457C5">A</span><span class="ot">{html.escape(r["optionen"]["A"])}</span></div>
   <div class="o" id="ob"><span class="k" style="background:#D9822B">B</span><span class="ot">{html.escape(r["optionen"]["B"])}</span></div>
   <div class="cta" id="cta"><div class="cta1">Kommentiere <b>A</b> oder <b>B</b> 👇</div>
-   <div class="balken"><i id="bar"></i></div><div class="cta2">Auflösung sofort per DM – oder morgen hier.</div></div></div></div>
+   <div class="balken"><i id="bar"></i></div><div class="cta2">{html.escape(r.get("cta_text", "Auflösung sofort per DM – oder morgen hier."))}</div></div></div></div>
 {s4}"""
     js = f"const T1={t1},T2={t2:.2f},END={ende:.2f};const ZEILEN={json.dumps([f'z{i}' for i in range(n)])};" + JS
     return f'<!doctype html><html><head><meta charset="utf-8"><style>{CSS}</style></head><body>{body}<script>{js}</script></body></html>', ende + 4.0

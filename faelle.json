@@ -1,5 +1,5 @@
 {
- "naechste_nr": 47,
+ "naechste_nr": 53,
  "faelle": [
   {
    "nr": "001",
@@ -4077,6 +4077,691 @@
    ],
    "verwendet_am": null,
    "geplant_fuer": "2027-01-01"
+  },
+  {
+   "nr": "047",
+   "status": "geplant",
+   "land": "DE",
+   "bereich": "Einkaufen und Verträge",
+   "thema": "Einkaufen: Mehl statt Laptop im Paket – muss der Paketdienst zahlen?",
+   "gericht": "AG München",
+   "datum": "2024-09-26",
+   "aktenzeichen": "123 C 14610/24",
+   "rechtskraft": "rechtskräftig",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "AG München, Pressemitteilung 20/2025",
+     "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/amtsgerichte/muenchen/presse/2025/20.php",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "A",
+   "bild": {
+    "pixabay": 5914345,
+    "pos": "50% 30%"
+   },
+   "gefuehl": "Empörung",
+   "texte": {
+    "de": {
+     "titel": "Mehl statt Laptop: Zahlt der Paket­dienst?",
+     "sachverhalt": [
+      "Ein Mann verkauft seinen gebrauchten Laptop für 2924,21 Euro an einen Onlinehändler.",
+      "Er gibt ihn versichert bei einem Paketdienst auf. Beim Händler kommen nur drei Packungen Mehl an.",
+      "Der Paketdienst zahlt nicht: Ein Laptop sei gar nicht drin gewesen."
+     ],
+     "frage": "Muss der Paketdienst zahlen?",
+     "optionen": {
+      "A": "Ja, den Laptop und das Porto.",
+      "B": "Nein, niemand weiss, was drin war."
+     },
+     "ergebnis": "Richtig: Ja, 2977,41 Euro.",
+     "headline": "Mehl im Paket: Der Paketdienst zahlt",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Der Paketdienst muss 2924,21 Euro für den Laptop und 53,20 Euro Porto zahlen."
+      ],
+      [
+       "Warum",
+       "Kaufbeleg, Quittung und Fotos mit der Sendungsnummer überzeugten das Gericht. Ein Mitarbeiter des Händlers fand im Paket nur Mehl."
+      ],
+      [
+       "Gut zu wissen",
+       "Teure Ware versichert verschicken und alle Belege aufbewahren. Fotos vom Packen helfen als Beweis."
+      ]
+     ],
+     "quelle": "AG München, Urteil vom 26.09.2024, 123 C 14610/24 (rechtskräftig)",
+     "gilt": "Gilt für Deutschland",
+     "teilen": "Wer verkauft gerade etwas online? Schick's weiter.",
+     "hashtags": [
+      "#paket",
+      "#onlinehandel",
+      "#deutschland",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Laptop verschickt – im Paket nur [Mehl]",
+      "stempel": "MEHL?!",
+      "zeilen": [
+       [
+        "💻",
+        "Ein Mann verkauft seinen Laptop für [2924,21 Euro] an einen Onlinehändler."
+       ],
+       [
+        "📦",
+        "Er verschickt ihn versichert. Im Paket: nur drei Packungen [Mehl]."
+       ],
+       [
+        "🤷",
+        "Der Paketdienst sagt: «Ein Laptop war nie drin!»"
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-31",
+     "lauf": "woche (Primärquelle gelesen)"
+    },
+    {
+     "datum": "2026-12-31",
+     "lauf": "woche, zweite Prüfung (Primärquelle nach dem Rendern erneut gelesen, Bogen verglichen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2027-01-02"
+  },
+  {
+   "nr": "048",
+   "status": "geplant",
+   "land": "CH",
+   "bereich": "Auto und Verkehr",
+   "thema": "Verkehr: Auffahrunfall mit Abstandsassistent – Busse trotzdem?",
+   "gericht": "Bundesgericht",
+   "datum": "2026-06-15",
+   "aktenzeichen": "6B_909/2025",
+   "rechtskraft": "Höchstgericht",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "Bundesgericht 6B_909/2025",
+     "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza://15-06-2026-6B_909-2025&lang=de&type=show_document",
+     "art": "primaer"
+    },
+    {
+     "titel": "Beobachter",
+     "url": "https://www.beobachter.ch/gesetze-recht/strassenverkehr/bundesgericht-bremst-technik-glaubigen-autofahrer-aus-953414",
+     "art": "hinweis"
+    }
+   ],
+   "richtig": "B",
+   "bild": {
+    "pixabay": 2940,
+    "pos": "60% 50%"
+   },
+   "gefuehl": "Schadenfreude",
+   "texte": {
+    "de": {
+     "titel": "Fahrassistent: Muss er die Busse zahlen?",
+     "sachverhalt": [
+      "Auf der Autobahn muss vor einem Autofahrer eine Frau voll bremsen. Er prallt in ihr Heck.",
+      "Er bekommt eine Busse von 500 Franken.",
+      "Er wehrt sich: Sein Abstandsassistent sei eingestellt gewesen, die Technik habe versagt."
+     ],
+     "frage": "Muss er die Busse zahlen?",
+     "optionen": {
+      "A": "Nein, die Technik hat versagt.",
+      "B": "Ja, bremsen muss der Mensch."
+     },
+     "ergebnis": "Richtig: Ja, die Busse bleibt.",
+     "headline": "Bremsen muss immer der Mensch",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Das Bundesgericht bestätigt die Busse von 500 Franken. Dazu kommen 3000 Franken Gerichtskosten."
+      ],
+      [
+       "Warum",
+       "Ob der Assistent funktionierte, spielt keine Rolle. Der Fahrer muss jederzeit selbst bremsen können. Sein Abstand war zu klein."
+      ],
+      [
+       "Gut zu wissen",
+       "Bei rund 110 km/h braucht es etwa 55 Meter Abstand. Er hatte nur rund 36 Meter."
+      ]
+     ],
+     "quelle": "Bundesgericht, Urteil vom 15.06.2026, 6B_909/2025",
+     "gilt": "Gilt für die Schweiz",
+     "teilen": "Wer fährt mit Abstandsassistent? Schick's weiter.",
+     "hashtags": [
+      "#autobahn",
+      "#fahrassistent",
+      "#schweiz",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "reel": {
+      "gross": "Er prallt ins Auto vor ihm – schuld sei der [Assistent]",
+      "stempel": "SCHULD?!",
+      "zeilen": [
+       [
+        "🚗",
+        "Autobahn, rund [110 km/h]: Vor ihm bremst eine Frau voll."
+       ],
+       [
+        "💥",
+        "Er kann nicht mehr halten und prallt in ihr Heck."
+       ],
+       [
+        "🤖",
+        "Er sagt: «Mein Abstandsassistent hat versagt!» Busse: [500 Franken]."
+       ]
+      ]
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-31",
+     "lauf": "woche (Primärquelle gelesen)"
+    },
+    {
+     "datum": "2026-12-31",
+     "lauf": "woche, zweite Prüfung (Primärquelle nach dem Rendern erneut gelesen, Bogen verglichen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2027-01-03"
+  },
+  {
+   "nr": "049",
+   "status": "geplant",
+   "land": "AT",
+   "bereich": "Wohnen und Miete",
+   "thema": "Wohnen: Wasserschaden im Urlaub – zahlt die Versicherung?",
+   "gericht": "OGH",
+   "datum": "2026-06-24",
+   "aktenzeichen": "7 Ob 80/26d",
+   "rechtskraft": "Höchstgericht",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "OGH 7 Ob 80/26d",
+     "url": "https://www.ogh.gv.at/entscheidungen/entscheidungen-ogh/versicherungsstreit-um-bewohnen-beziehungsweise-benutzen/",
+     "art": "primaer"
+    },
+    {
+     "titel": "RIS-Volltext 7 Ob 80/26d (Sanierungskosten 51’193,74 Euro, eingeklagt 20’000 Euro)",
+     "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20260624_OGH0002_0070OB00080_26D0000_000",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "A",
+   "bild": {
+    "pixabay": 2149781,
+    "pos": "50% 50%",
+    "foto": {
+     "szene": {
+      "pixabay": 2149781,
+      "pos": "30% 50%"
+     },
+     "vorher": {
+      "pixabay": 2175161,
+      "pos": "45% 85%",
+      "zoom": 1.0,
+      "name": "Der Hausbesitzer"
+     },
+     "gegenseite": {
+      "pixabay": 544180,
+      "pos": "70% 20%",
+      "zoom": 2.4,
+      "name": "Die Versicherung"
+     },
+     "nachher": {
+      "pixabay": 3351720,
+      "pos": "50% 24%",
+      "zoom": 1.0
+     }
+    }
+   },
+   "gefuehl": "Angst",
+   "texte": {
+    "de": {
+     "titel": "Wasserschaden im Urlaub: Zahlt die Versicherung?",
+     "sachverhalt": [
+      "Ein Mann fährt 14 Tage in den Urlaub und dreht das Wasser im Haus nicht ab.",
+      "Seine Tochter wohnt nebenan. Sie schaut alle zwei Tage nach dem Rechten, giesst Pflanzen und holt die Post.",
+      "Dann entdeckt sie einen Wasserschaden. Die Versicherung zahlt nicht."
+     ],
+     "frage": "Muss die Versicherung zahlen?",
+     "optionen": {
+      "A": "Ja, das Haus wurde ja genutzt.",
+      "B": "Nein, er hätte absperren müssen."
+     },
+     "ergebnis": "Richtig: Ja, 20’000 Euro.",
+     "headline": "Wer nach dem Haus schaut, nutzt es",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Die Versicherung muss die eingeklagten 20’000 Euro zahlen. Der Oberste Gerichtshof lässt die Urteile der Vorinstanzen stehen."
+      ],
+      [
+       "Warum",
+       "Abdrehen muss man nur, wenn das Haus über 72 Stunden weder bewohnt noch benutzt wird. Die Besuche der Tochter gelten als Benutzen."
+      ],
+      [
+       "Gut zu wissen",
+       "Nur kurz vorbeischauen reicht nicht. Im Zweifel das Wasser abdrehen."
+      ]
+     ],
+     "quelle": "OGH, 24.06.2026, 7 Ob 80/26d",
+     "gilt": "Gilt für Österreich",
+     "teilen": "Schick's allen, die bald verreisen.",
+     "hashtags": [
+      "#wasserschaden",
+      "#versicherung",
+      "#österreich",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "foto": {
+      "titel": [
+       "Wasserschaden!",
+       "Versichert?"
+      ],
+      "zeilen": [
+       "14 Tage [Urlaub] – das Wasser|bleibt aufgedreht",
+       "Die Tochter schaut alle [2 Tage]|nach dem Haus",
+       "Dann ein [Wasserschaden] –|die Versicherung zahlt nicht"
+      ],
+      "blase": "«Sie hätten absperren müssen!»",
+      "a": "Ja, das Haus wurde genutzt",
+      "b": "Nein, nicht abgesperrt",
+      "ausgang": "gut",
+      "auftakt": "Ja! Er bekommt",
+      "unter": "Teil der 51’194 € Sanierungskosten",
+      "grund": "Die Besuche der Tochter|zählen als [Benutzen].",
+      "stempel": "RECHT GEHABT!",
+      "betrag": 20000,
+      "waehrung": "€"
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-31",
+     "lauf": "woche (Primärquelle gelesen)"
+    },
+    {
+     "datum": "2026-12-31",
+     "lauf": "woche, zweite Prüfung (Primärquelle nach dem Rendern erneut gelesen, Bogen verglichen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2027-01-04"
+  },
+  {
+   "nr": "050",
+   "status": "geplant",
+   "land": "DE",
+   "bereich": "Einkaufen und Verträge",
+   "thema": "Verträge: Küche unterschrieben – Schadensersatz fürs Möbelhaus?",
+   "gericht": "LG Frankenthal",
+   "datum": "2026-05-08",
+   "aktenzeichen": "2 S 132/24",
+   "rechtskraft": "rechtskräftig (Berufung zurückgenommen)",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "LG Frankenthal, Entscheidung des Monats Mai 2026",
+     "url": "https://lgft.justiz.rlp.de/presse-aktuelles/detail/entscheidung-des-monats-mai-2026-1",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "B",
+   "bild": {
+    "pixabay": 6914223,
+    "pos": "40% 50%",
+    "foto": {
+     "szene": {
+      "pixabay": 6914223,
+      "pos": "35% 50%"
+     },
+     "vorher": {
+      "pixabay": 3079071,
+      "pos": "50% 20%",
+      "zoom": 2.2,
+      "name": "Die Kundin"
+     },
+     "gegenseite": {
+      "pixabay": 852766,
+      "pos": "50% 25%",
+      "zoom": 1.3,
+      "name": "Das Möbelhaus"
+     },
+     "nachher": {
+      "pixabay": 3126450,
+      "pos": "50% 20%",
+      "zoom": 1.8
+     }
+    }
+   },
+   "gefuehl": "Empörung",
+   "texte": {
+    "de": {
+     "titel": "Küche unterschrieben: Muss sie zahlen?",
+     "sachverhalt": [
+      "Eine Frau besucht Küchen-Aktionstage im Möbelhaus und unterschreibt ein Formular «Kaufvertrag».",
+      "Die Küche soll über 12’000 Euro kosten. Später fühlt sie sich überrumpelt und sagt ab.",
+      "Das Möbelhaus verlangt ein Viertel des Preises als Schadensersatz."
+     ],
+     "frage": "Muss sie Schadensersatz zahlen?",
+     "optionen": {
+      "A": "Ja, sie hat ja unterschrieben.",
+      "B": "Nein, es gibt gar keinen Vertrag."
+     },
+     "ergebnis": "Richtig: Nein, sie zahlt nichts.",
+     "headline": "Unterschrift allein macht keinen Kauf",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Das Möbelhaus bekommt keinen Schadensersatz. Es nahm seine Berufung nach einem Hinweis des Landgerichts zurück."
+      ],
+      [
+       "Warum",
+       "Welche Geräte zur Küche gehören und was sie genau kostet, stand nicht fest. Ohne diese Punkte gibt es keinen gültigen Vertrag."
+      ],
+      [
+       "Gut zu wissen",
+       "Vor dem Unterschreiben prüfen: Stehen alle Teile und der Endpreis im Vertrag?"
+      ]
+     ],
+     "quelle": "LG Frankenthal, Beschluss vom 08.05.2026, 2 S 132/24 (rechtskräftig)",
+     "gilt": "Gilt für Deutschland",
+     "teilen": "Schick's allen, die eine Küche planen.",
+     "hashtags": [
+      "#küche",
+      "#kaufvertrag",
+      "#deutschland",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "foto": {
+      "titel": [
+       "Unterschrieben!",
+       "Muss sie zahlen?"
+      ],
+      "zeilen": [
+       "Küchen-Aktionstage: Sie|unterschreibt einen [«Kaufvertrag»]",
+       "Die Küche soll|über [12’000 €] kosten",
+       "Sie sagt ab. Das Möbelhaus|will [ein Viertel] des Preises"
+      ],
+      "blase": "«Die Küche ist verbindlich gekauft!»",
+      "a": "Ja, Vertrag ist Vertrag",
+      "b": "Nein, gar kein Vertrag",
+      "ausgang": "gut",
+      "auftakt": "Nein! Sie zahlt",
+      "gross": "nichts",
+      "unter": "kein Schadensersatz fürs Möbelhaus",
+      "grund": "Was gekauft ist und was|es kostet, war [unklar].",
+      "stempel": "RECHT GEHABT!"
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-31",
+     "lauf": "woche (Primärquelle gelesen)"
+    },
+    {
+     "datum": "2026-12-31",
+     "lauf": "woche, zweite Prüfung (Primärquelle nach dem Rendern erneut gelesen, Bogen verglichen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2027-01-06"
+  },
+  {
+   "nr": "051",
+   "status": "geplant",
+   "land": "CH",
+   "bereich": "Nachbarn",
+   "thema": "Nachbarn: Staubsauger-Lärm im Terrassenhaus – müssen die Nachbarn isolieren?",
+   "gericht": "Bundesgericht",
+   "datum": "2026-08-10",
+   "aktenzeichen": "5A_171/2026",
+   "rechtskraft": "Höchstgericht",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "Bundesgericht 5A_171/2026",
+     "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza://10-08-2026-5A_171-2026&lang=de&type=show_document",
+     "art": "primaer"
+    },
+    {
+     "titel": "Beobachter",
+     "url": "https://www.beobachter.ch/gesetze-recht/streit-wegen-staubsauger-larm-landet-vor-gericht-965108",
+     "art": "hinweis"
+    }
+   ],
+   "richtig": "A",
+   "bild": {
+    "pixabay": 268161,
+    "pos": "40% 55%",
+    "foto": {
+     "szene": {
+      "pixabay": 268161,
+      "pos": "30% 60%"
+     },
+     "vorher": {
+      "pixabay": 1447067,
+      "pos": "50% 20%",
+      "zoom": 1.4,
+      "name": "Die Nachbarin unten"
+     },
+     "nachher": {
+      "pixabay": 1447077,
+      "pos": "58% 32%",
+      "zoom": 1.3
+     }
+    }
+   },
+   "gefuehl": "Ärger",
+   "texte": {
+    "de": {
+     "titel": "Staubsauger-Lärm: Müssen die Nachbarn isolieren?",
+     "sachverhalt": [
+      "Eine Frau wohnt in einem Terrassenhaus. Über ihr saugen die Nachbarn zweimal pro Woche Staub, je etwa 25 Minuten.",
+      "Sie hört ein Quietschen und Kratzen.",
+      "Sie verlangt, dass die Nachbarn eine Trittschallisolation einbauen."
+     ],
+     "frage": "Müssen die Nachbarn isolieren?",
+     "optionen": {
+      "A": "Nein, Staubsaugen ist normal.",
+      "B": "Ja, das Quietschen ist zu viel."
+     },
+     "ergebnis": "Richtig: Nein, das ist normal.",
+     "headline": "Staubsaugen gehört zum Wohnen",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Das Bundesgericht weist ihre Beschwerde ab. Die Frau trägt 3000 Franken Gerichtskosten."
+      ],
+      [
+       "Warum",
+       "Das Obergericht fand: Zweimal 25 Minuten pro Woche sind wenig, die Grenzwerte knapp eingehalten. Das Bundesgericht sah keine Willkür."
+      ],
+      [
+       "Gut zu wissen",
+       "Gewisse Geräusche aus anderen Wohnungen muss man dulden. Nur übermässigen Lärm muss man nicht hinnehmen."
+      ]
+     ],
+     "quelle": "Bundesgericht, Urteil vom 10.08.2026, 5A_171/2026",
+     "gilt": "Gilt für die Schweiz",
+     "teilen": "Schick's jemandem mit lauten Nachbarn.",
+     "hashtags": [
+      "#nachbarn",
+      "#lärm",
+      "#schweiz",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "foto": {
+      "titel": [
+       "Nachbarn saugen.",
+       "Zu laut?"
+      ],
+      "zeilen": [
+       "Über ihr wird [2× pro Woche]|gesaugt",
+       "Sie hört ein [Quietschen] –|je 25 Minuten lang",
+       "Sie klagt: Die Nachbarn sollen|den [Boden isolieren]"
+      ],
+      "a": "Nein, das ist normal",
+      "b": "Ja, das ist zu laut",
+      "ausgang": "schlecht",
+      "auftakt": "Nein! Sie muss es",
+      "gross": "hinnehmen",
+      "unter": "und 3000 Franken Gerichtskosten zahlen",
+      "grund": "Staubsaugen gehört zum|normalen [Wohnen].",
+      "stempel": "PECH GEHABT!"
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-31",
+     "lauf": "woche (Primärquelle gelesen)"
+    },
+    {
+     "datum": "2026-12-31",
+     "lauf": "woche, zweite Prüfung (Primärquelle nach dem Rendern erneut gelesen, Bogen verglichen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2027-01-08"
+  },
+  {
+   "nr": "052",
+   "status": "geplant",
+   "land": "DE",
+   "bereich": "Versicherung",
+   "thema": "Versicherung: Bruder bar bezahlt – Geld von der Haftpflicht zurück?",
+   "gericht": "AG München",
+   "datum": "2025-11-18",
+   "aktenzeichen": "172 C 8761/25",
+   "rechtskraft": "rechtskräftig",
+   "ecli": null,
+   "quellen": [
+    {
+     "titel": "AG München, Pressemitteilung 9/2026",
+     "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/amtsgerichte/muenchen/presse/2026/9.php",
+     "art": "primaer"
+    }
+   ],
+   "richtig": "B",
+   "bild": {
+    "pixabay": 1835246,
+    "pos": "40% 60%",
+    "foto": {
+     "szene": {
+      "pixabay": 1835246,
+      "pos": "10% 70%"
+     },
+     "vorher": {
+      "pixabay": 4944455,
+      "pos": "48% 18%",
+      "zoom": 1.8,
+      "name": "Der Versicherte"
+     },
+     "gegenseite": {
+      "pixabay": 4302299,
+      "pos": "45% 48%",
+      "zoom": 1.6,
+      "name": "Die Versicherung"
+     },
+     "nachher": {
+      "pixabay": 4944444,
+      "pos": "50% 22%",
+      "zoom": 1.6
+     }
+    }
+   },
+   "gefuehl": "Mitleid",
+   "texte": {
+    "de": {
+     "titel": "Kratzer am Auto: Zahlt die Haftpflicht zurück?",
+     "sachverhalt": [
+      "Ein Mann rutscht vor dem Haus seines Bruders aus und zerkratzt dessen neuen Geländewagen.",
+      "Er zahlt dem Bruder den Schaden in bar: 3715,84 Euro.",
+      "Dann verlangt er das Geld von seiner Haftpflichtversicherung. Sie lehnt ab."
+     ],
+     "frage": "Bekommt er das Geld zurück?",
+     "optionen": {
+      "A": "Ja, dafür ist die Versicherung da.",
+      "B": "Nein, er hätte nicht selbst zahlen sollen."
+     },
+     "ergebnis": "Richtig: Nein, er bekommt nichts.",
+     "headline": "Die Haftpflicht zahlt nicht an dich",
+     "punkte": [
+      [
+       "Das Urteil",
+       "Das Amtsgericht München weist seine Klage über 3715,84 Euro ab."
+      ],
+      [
+       "Warum",
+       "Die Haftpflicht zahlt an Geschädigte oder wehrt unberechtigte Ansprüche ab. Was man selbst bezahlt hat, muss sie einem nicht ersetzen."
+      ],
+      [
+       "Gut zu wissen",
+       "Schaden zuerst der Versicherung melden und nicht vorschnell selbst zahlen. Hier hatte sie Zweifel am Hergang."
+      ]
+     ],
+     "quelle": "AG München, Urteil vom 18.11.2025, 172 C 8761/25 (rechtskräftig)",
+     "gilt": "Gilt für Deutschland",
+     "teilen": "Schick's allen mit Haftpflicht.",
+     "hashtags": [
+      "#haftpflicht",
+      "#versicherung",
+      "#deutschland",
+      "#urteil",
+      "#rechtgehabt"
+     ],
+     "foto": {
+      "titel": [
+       "Kratzer am Auto.",
+       "Geld zurück?"
+      ],
+      "zeilen": [
+       "Er rutscht aus – [Kratzer]|am Auto seines Bruders",
+       "Er zahlt dem Bruder|[3715,84 €] in bar",
+       "Seine [Haftpflicht] soll ihm|das Geld erstatten"
+      ],
+      "blase": "«Wir zahlen Ihnen nichts!»",
+      "a": "Ja, dafür ist sie da",
+      "b": "Nein, nicht an ihn selbst",
+      "ausgang": "schlecht",
+      "auftakt": "Nein! Er bekommt",
+      "gross": "nichts",
+      "unter": "von seinen 3715,84 € zurück",
+      "grund": "Die Haftpflicht ersetzt nicht,|was er [selbst bezahlt] hat.",
+      "stempel": "PECH GEHABT!"
+     }
+    }
+   },
+   "geprueft": [
+    {
+     "datum": "2026-12-31",
+     "lauf": "woche (Primärquelle gelesen)"
+    },
+    {
+     "datum": "2026-12-31",
+     "lauf": "woche, zweite Prüfung (Primärquelle nach dem Rendern erneut gelesen, Bogen verglichen)"
+    }
+   ],
+   "verwendet_am": null,
+   "geplant_fuer": "2027-01-10"
   }
  ]
 }

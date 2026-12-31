@@ -1,0 +1,101 @@
+{
+ "datum": "2027-01-06",
+ "thema": "Verträge: Küche unterschrieben – Schadensersatz fürs Möbelhaus?",
+ "land": "DE",
+ "quellen": [
+  {
+   "titel": "LG Frankenthal, Entscheidung des Monats Mai 2026",
+   "url": "https://lgft.justiz.rlp.de/presse-aktuelles/detail/entscheidung-des-monats-mai-2026-1",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "foto",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "050",
+  "land": "DE",
+  "richtig": "B",
+  "quelle": "LG Frankenthal, Beschluss vom 08.05.2026, 2 S 132/24 (rechtskräftig)",
+  "foto": {
+   "teilen": "Schick's allen, die eine Küche planen.",
+   "titel": [
+    "Unterschrieben!",
+    "Muss sie zahlen?"
+   ],
+   "zeilen": [
+    "Küchen-Aktionstage: Sie|unterschreibt einen [«Kaufvertrag»]",
+    "Die Küche soll|über [12’000 €] kosten",
+    "Sie sagt ab. Das Möbelhaus|will [ein Viertel] des Preises"
+   ],
+   "blase": "«Die Küche ist verbindlich gekauft!»",
+   "a": "Ja, Vertrag ist Vertrag",
+   "b": "Nein, gar kein Vertrag",
+   "ausgang": "gut",
+   "auftakt": "Nein! Sie zahlt",
+   "gross": "nichts",
+   "unter": "kein Schadensersatz fürs Möbelhaus",
+   "grund": "Was gekauft ist und was|es kostet, war [unklar].",
+   "stempel": "RECHT GEHABT!"
+  },
+  "bilder": {
+   "szene": {
+    "pixabay": 6914223,
+    "pos": "35% 50%"
+   },
+   "vorher": {
+    "pixabay": 3079071,
+    "pos": "50% 20%",
+    "zoom": 2.2,
+    "name": "Die Kundin"
+   },
+   "gegenseite": {
+    "pixabay": 852766,
+    "pos": "50% 25%",
+    "zoom": 1.3,
+    "name": "Das Möbelhaus"
+   },
+   "nachher": {
+    "pixabay": 3126450,
+    "pos": "50% 20%",
+    "zoom": 1.8
+   }
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "DE",
+    "label": "Auflösung · Fall 050",
+    "ergebnis": {
+     "key": "B",
+     "text": "Richtig: Nein, sie zahlt nichts."
+    },
+    "headline": "Unterschrift allein macht keinen Kauf",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Das Möbelhaus bekommt keinen Schadensersatz. Es nahm seine Berufung nach einem Hinweis des Landgerichts zurück."
+     ],
+     [
+      "Warum",
+      "Welche Geräte zur Küche gehören und was sie genau kostet, stand nicht fest. Ohne diese Punkte gibt es keinen gültigen Vertrag."
+     ],
+     [
+      "Gut zu wissen",
+      "Vor dem Unterschreiben prüfen: Stehen alle Teile und der Endpreis im Vertrag?"
+     ]
+    ],
+    "quelle": "LG Frankenthal, Beschluss vom 08.05.2026, 2 S 132/24 (rechtskräftig)",
+    "hinweis": "Gilt für Deutschland · Keine Rechtsberatung",
+    "bild": "../../img/6914223.jpg",
+    "bild_pos": "40% 50%"
+   }
+  }
+ ],
+ "bildunterschrift": "Küche unterschrieben – muss sie Schadensersatz zahlen?\nA: Ja, sie hat ja unterschrieben.\nB: Nein, es gibt gar keinen Vertrag.\n\nHattest du A oder B? Schreib's in die Kommentare – das Warum kommt per DM.\nSchick's allen, die eine Küche planen.\n\nFall 050: LG Frankenthal, Beschluss vom 08.05.2026, 2 S 132/24 (rechtskräftig) · Gilt für Deutschland · Keine Rechtsberatung · Mit KI erstellt\n#küche #kaufvertrag #deutschland #urteil"
+}

@@ -1,0 +1,107 @@
+{
+ "datum": "2027-01-04",
+ "thema": "Wohnen: Wasserschaden im Urlaub – zahlt die Versicherung?",
+ "land": "AT",
+ "quellen": [
+  {
+   "titel": "OGH 7 Ob 80/26d",
+   "url": "https://www.ogh.gv.at/entscheidungen/entscheidungen-ogh/versicherungsstreit-um-bewohnen-beziehungsweise-benutzen/",
+   "art": "primaer"
+  },
+  {
+   "titel": "RIS-Volltext 7 Ob 80/26d (Sanierungskosten 51’193,74 Euro, eingeklagt 20’000 Euro)",
+   "url": "https://www.ris.bka.gv.at/Dokument.wxe?Abfrage=Justiz&Dokumentnummer=JJT_20260624_OGH0002_0070OB00080_26D0000_000",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "foto",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "049",
+  "land": "AT",
+  "richtig": "A",
+  "quelle": "OGH, 24.06.2026, 7 Ob 80/26d",
+  "foto": {
+   "teilen": "Schick's allen, die bald verreisen.",
+   "titel": [
+    "Wasserschaden!",
+    "Versichert?"
+   ],
+   "zeilen": [
+    "14 Tage [Urlaub] – das Wasser|bleibt aufgedreht",
+    "Die Tochter schaut alle [2 Tage]|nach dem Haus",
+    "Dann ein [Wasserschaden] –|die Versicherung zahlt nicht"
+   ],
+   "blase": "«Sie hätten absperren müssen!»",
+   "a": "Ja, das Haus wurde genutzt",
+   "b": "Nein, nicht abgesperrt",
+   "ausgang": "gut",
+   "auftakt": "Ja! Er bekommt",
+   "unter": "Teil der 51’194 € Sanierungskosten",
+   "grund": "Die Besuche der Tochter|zählen als [Benutzen].",
+   "stempel": "RECHT GEHABT!",
+   "betrag": 20000,
+   "waehrung": "€"
+  },
+  "bilder": {
+   "szene": {
+    "pixabay": 2149781,
+    "pos": "30% 50%"
+   },
+   "vorher": {
+    "pixabay": 2175161,
+    "pos": "45% 85%",
+    "zoom": 1.0,
+    "name": "Der Hausbesitzer"
+   },
+   "gegenseite": {
+    "pixabay": 544180,
+    "pos": "70% 20%",
+    "zoom": 2.4,
+    "name": "Die Versicherung"
+   },
+   "nachher": {
+    "pixabay": 3351720,
+    "pos": "50% 24%",
+    "zoom": 1.0
+   }
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "AT",
+    "label": "Auflösung · Fall 049",
+    "ergebnis": {
+     "key": "A",
+     "text": "Richtig: Ja, 20’000 Euro."
+    },
+    "headline": "Wer nach dem Haus schaut, nutzt es",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Die Versicherung muss die eingeklagten 20’000 Euro zahlen. Der Oberste Gerichtshof lässt die Urteile der Vorinstanzen stehen."
+     ],
+     [
+      "Warum",
+      "Abdrehen muss man nur, wenn das Haus über 72 Stunden weder bewohnt noch benutzt wird. Die Besuche der Tochter gelten als Benutzen."
+     ],
+     [
+      "Gut zu wissen",
+      "Nur kurz vorbeischauen reicht nicht. Im Zweifel das Wasser abdrehen."
+     ]
+    ],
+    "quelle": "OGH, 24.06.2026, 7 Ob 80/26d",
+    "hinweis": "Gilt für Österreich · Keine Rechtsberatung",
+    "bild": "../../img/2149781.jpg",
+    "bild_pos": "50% 50%"
+   }
+  }
+ ],
+ "bildunterschrift": "Wasserschaden im Urlaub – muss die Versicherung zahlen?\nA: Ja, das Haus wurde ja genutzt.\nB: Nein, er hätte absperren müssen.\n\nHattest du A oder B? Schreib's in die Kommentare – das Warum kommt per DM.\nSchick's allen, die bald verreisen.\n\nFall 049: OGH, 24.06.2026, 7 Ob 80/26d · Gilt für Österreich · Keine Rechtsberatung · Mit KI erstellt\n#wasserschaden #versicherung #österreich #urteil"
+}

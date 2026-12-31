@@ -1,0 +1,147 @@
+{
+ "datum": "2027-01-03",
+ "thema": "Verkehr: Auffahrunfall mit Abstandsassistent – Busse trotzdem?",
+ "land": "CH",
+ "quellen": [
+  {
+   "titel": "Bundesgericht 6B_909/2025",
+   "url": "https://search.bger.ch/ext/eurospider/live/de/php/aza/http/index.php?highlight_docid=aza://15-06-2026-6B_909-2025&lang=de&type=show_document",
+   "art": "primaer"
+  },
+  {
+   "titel": "Beobachter",
+   "url": "https://www.beobachter.ch/gesetze-recht/strassenverkehr/bundesgericht-bremst-technik-glaubigen-autofahrer-aus-953414",
+   "art": "hinweis"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "048",
+  "land": "CH",
+  "bild": "../../img/2940.jpg",
+  "bild_pos": "60% 50%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "Er prallt ins Auto vor ihm – schuld sei der [Assistent]",
+  "stempel": "SCHULD?!",
+  "zeilen": [
+   [
+    "🚗",
+    "Autobahn, rund [110 km/h]: Vor ihm bremst eine Frau voll."
+   ],
+   [
+    "💥",
+    "Er kann nicht mehr halten und prallt in ihr Heck."
+   ],
+   [
+    "🤖",
+    "Er sagt: «Mein Abstandsassistent hat versagt!» Busse: [500 Franken]."
+   ]
+  ],
+  "frage": "Muss er die Busse zahlen?",
+  "optionen": {
+   "A": "Nein, die Technik hat versagt.",
+   "B": "Ja, bremsen muss der Mensch."
+  },
+  "gestern": {
+   "nr": "047",
+   "titel": "Mehl statt Laptop",
+   "richtig": "A",
+   "text": "Ja, den Laptop und das Porto."
+  },
+  "cta_text": "Die Auflösung kommt sofort per DM.",
+  "folge_text": "Neue echte Fälle jeden Mo, Mi, Fr und So um 18:15."
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "CH",
+    "label": "Auflösung · Fall 048",
+    "ergebnis": {
+     "key": "B",
+     "text": "Richtig: Ja, die Busse bleibt."
+    },
+    "headline": "Bremsen muss immer der Mensch",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Das Bundesgericht bestätigt die Busse von 500 Franken. Dazu kommen 3000 Franken Gerichtskosten."
+     ],
+     [
+      "Warum",
+      "Ob der Assistent funktionierte, spielt keine Rolle. Der Fahrer muss jederzeit selbst bremsen können. Sein Abstand war zu klein."
+     ],
+     [
+      "Gut zu wissen",
+      "Bei rund 110 km/h braucht es etwa 55 Meter Abstand. Er hatte nur rund 36 Meter."
+     ]
+    ],
+    "quelle": "Bundesgericht, Urteil vom 15.06.2026, 6B_909/2025",
+    "hinweis": "Gilt für die Schweiz · Keine Rechtsberatung",
+    "bild": "../../img/2940.jpg",
+    "bild_pos": "60% 50%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/2940.jpg",
+    "bild_pos": "60% 50%",
+    "position": "unten",
+    "label": "Fall 048",
+    "badge": "CH",
+    "titel": "Fahrassistent: Muss er die Busse zahlen?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 048",
+    "badge": "CH",
+    "sachverhalt": [
+     "Auf der Autobahn muss vor einem Autofahrer eine Frau voll bremsen. Er prallt in ihr Heck.",
+     "Er bekommt eine Busse von 500 Franken.",
+     "Er wehrt sich: Sein Abstandsassistent sei eingestellt gewesen, die Technik habe versagt."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 048",
+    "badge": "CH",
+    "frage": "Muss er die Busse zahlen?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Nein, die Technik hat versagt."
+     },
+     {
+      "key": "B",
+      "text": "Ja, bremsen muss der Mensch."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Fahrassistent – muss er die Busse zahlen?\nA: Nein, die Technik hat versagt.\nB: Ja, bremsen muss der Mensch.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nWer fährt mit Abstandsassistent? Schick's weiter.\n\nFall 048: Bundesgericht, Urteil vom 15.06.2026, 6B_909/2025 · Gilt für die Schweiz · Keine Rechtsberatung · Mit KI erstellt\n#autobahn #fahrassistent #schweiz #urteil"
+}

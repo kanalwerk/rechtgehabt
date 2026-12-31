@@ -1,0 +1,140 @@
+{
+ "datum": "2027-01-02",
+ "thema": "Einkaufen: Mehl statt Laptop im Paket – muss der Paketdienst zahlen?",
+ "land": "DE",
+ "quellen": [
+  {
+   "titel": "AG München, Pressemitteilung 20/2025",
+   "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/amtsgerichte/muenchen/presse/2025/20.php",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "hook",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "047",
+  "land": "DE",
+  "bild": "../../img/5914345.jpg",
+  "bild_pos": "50% 30%",
+  "foto_y": 0,
+  "stempel_y": 380,
+  "vor": "Ab vor Gericht",
+  "gross": "Laptop verschickt – im Paket nur [Mehl]",
+  "stempel": "MEHL?!",
+  "zeilen": [
+   [
+    "💻",
+    "Ein Mann verkauft seinen Laptop für [2924,21 Euro] an einen Onlinehändler."
+   ],
+   [
+    "📦",
+    "Er verschickt ihn versichert. Im Paket: nur drei Packungen [Mehl]."
+   ],
+   [
+    "🤷",
+    "Der Paketdienst sagt: «Ein Laptop war nie drin!»"
+   ]
+  ],
+  "frage": "Muss der Paketdienst zahlen?",
+  "optionen": {
+   "A": "Ja, den Laptop und das Porto.",
+   "B": "Nein, niemand weiss, was drin war."
+  },
+  "gestern": {
+   "nr": "046",
+   "titel": "Rubbellos",
+   "richtig": "B",
+   "text": "Nein, es braucht 3 Symbole pro Spiel."
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "DE",
+    "label": "Auflösung · Fall 047",
+    "ergebnis": {
+     "key": "A",
+     "text": "Richtig: Ja, 2977,41 Euro."
+    },
+    "headline": "Mehl im Paket: Der Paketdienst zahlt",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Der Paketdienst muss 2924,21 Euro für den Laptop und 53,20 Euro Porto zahlen."
+     ],
+     [
+      "Warum",
+      "Kaufbeleg, Quittung und Fotos mit der Sendungsnummer überzeugten das Gericht. Ein Mitarbeiter des Händlers fand im Paket nur Mehl."
+     ],
+     [
+      "Gut zu wissen",
+      "Teure Ware versichert verschicken und alle Belege aufbewahren. Fotos vom Packen helfen als Beweis."
+     ]
+    ],
+    "quelle": "AG München, Urteil vom 26.09.2024, 123 C 14610/24 (rechtskräftig)",
+    "hinweis": "Gilt für Deutschland · Keine Rechtsberatung",
+    "bild": "../../img/5914345.jpg",
+    "bild_pos": "50% 30%"
+   }
+  },
+  {
+   "datei": "story_1_titel.png",
+   "format": "story",
+   "folie": {
+    "layout": "titel",
+    "bild": "../../img/5914345.jpg",
+    "bild_pos": "50% 30%",
+    "position": "unten",
+    "label": "Fall 047",
+    "badge": "DE",
+    "titel": "Mehl statt Laptop: Zahlt der Paket­dienst?",
+    "unter": "Wie hat das Gericht entschieden?"
+   }
+  },
+  {
+   "datei": "story_2_fall.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "hell",
+    "label": "Fall 047",
+    "badge": "DE",
+    "sachverhalt": [
+     "Ein Mann verkauft seinen gebrauchten Laptop für 2924,21 Euro an einen Onlinehändler.",
+     "Er gibt ihn versichert bei einem Paketdienst auf. Beim Händler kommen nur drei Packungen Mehl an.",
+     "Der Paketdienst zahlt nicht: Ein Laptop sei gar nicht drin gewesen."
+    ],
+    "wortmarke": false
+   }
+  },
+  {
+   "datei": "story_3_frage.png",
+   "format": "story",
+   "folie": {
+    "layout": "frage",
+    "thema": "dunkel",
+    "label": "Fall 047",
+    "badge": "DE",
+    "frage": "Muss der Paketdienst zahlen?",
+    "optionen": [
+     {
+      "key": "A",
+      "text": "Ja, den Laptop und das Porto."
+     },
+     {
+      "key": "B",
+      "text": "Nein, niemand weiss, was drin war."
+     }
+    ],
+    "wortmarke": false,
+    "aufruf": "Antworte mit A oder B – die Auflösung kommt per DM."
+   }
+  }
+ ],
+ "bildunterschrift": "Mehl statt Laptop – muss der Paketdienst zahlen?\nA: Ja, den Laptop und das Porto.\nB: Nein, niemand weiss, was drin war.\n\nKommentiere A oder B – die Auflösung kommt sofort per DM.\nWer verkauft gerade etwas online? Schick's weiter.\n\nFall 047: AG München, Urteil vom 26.09.2024, 123 C 14610/24 (rechtskräftig) · Gilt für Deutschland · Keine Rechtsberatung · Mit KI erstellt\n#paket #onlinehandel #deutschland #urteil"
+}

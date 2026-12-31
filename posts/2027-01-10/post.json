@@ -1,0 +1,101 @@
+{
+ "datum": "2027-01-10",
+ "thema": "Versicherung: Bruder bar bezahlt – Geld von der Haftpflicht zurück?",
+ "land": "DE",
+ "quellen": [
+  {
+   "titel": "AG München, Pressemitteilung 9/2026",
+   "url": "https://www.justiz.bayern.de/gerichte-und-behoerden/amtsgerichte/muenchen/presse/2026/9.php",
+   "art": "primaer"
+  }
+ ],
+ "reel": {
+  "art": "foto",
+  "datei": "reel.mp4",
+  "cover": "cover.jpg",
+  "nr": "052",
+  "land": "DE",
+  "richtig": "B",
+  "quelle": "AG München, Urteil vom 18.11.2025, 172 C 8761/25 (rechtskräftig)",
+  "foto": {
+   "teilen": "Schick's allen mit Haftpflicht.",
+   "titel": [
+    "Kratzer am Auto.",
+    "Geld zurück?"
+   ],
+   "zeilen": [
+    "Er rutscht aus – [Kratzer]|am Auto seines Bruders",
+    "Er zahlt dem Bruder|[3715,84 €] in bar",
+    "Seine [Haftpflicht] soll ihm|das Geld erstatten"
+   ],
+   "blase": "«Wir zahlen Ihnen nichts!»",
+   "a": "Ja, dafür ist sie da",
+   "b": "Nein, nicht an ihn selbst",
+   "ausgang": "schlecht",
+   "auftakt": "Nein! Er bekommt",
+   "gross": "nichts",
+   "unter": "von seinen 3715,84 € zurück",
+   "grund": "Die Haftpflicht ersetzt nicht,|was er [selbst bezahlt] hat.",
+   "stempel": "PECH GEHABT!"
+  },
+  "bilder": {
+   "szene": {
+    "pixabay": 1835246,
+    "pos": "10% 70%"
+   },
+   "vorher": {
+    "pixabay": 4944455,
+    "pos": "48% 18%",
+    "zoom": 1.8,
+    "name": "Der Versicherte"
+   },
+   "gegenseite": {
+    "pixabay": 4302299,
+    "pos": "45% 48%",
+    "zoom": 1.6,
+    "name": "Die Versicherung"
+   },
+   "nachher": {
+    "pixabay": 4944444,
+    "pos": "50% 22%",
+    "zoom": 1.6
+   }
+  }
+ },
+ "bilder": [
+  {
+   "datei": "dm_aufloesung.png",
+   "format": "karte_lang",
+   "folie": {
+    "layout": "aufloesung",
+    "thema": "hell",
+    "badge": "DE",
+    "label": "Auflösung · Fall 052",
+    "ergebnis": {
+     "key": "B",
+     "text": "Richtig: Nein, er bekommt nichts."
+    },
+    "headline": "Die Haftpflicht zahlt nicht an dich",
+    "punkte": [
+     [
+      "Das Urteil",
+      "Das Amtsgericht München weist seine Klage über 3715,84 Euro ab."
+     ],
+     [
+      "Warum",
+      "Die Haftpflicht zahlt an Geschädigte oder wehrt unberechtigte Ansprüche ab. Was man selbst bezahlt hat, muss sie einem nicht ersetzen."
+     ],
+     [
+      "Gut zu wissen",
+      "Schaden zuerst der Versicherung melden und nicht vorschnell selbst zahlen. Hier hatte sie Zweifel am Hergang."
+     ]
+    ],
+    "quelle": "AG München, Urteil vom 18.11.2025, 172 C 8761/25 (rechtskräftig)",
+    "hinweis": "Gilt für Deutschland · Keine Rechtsberatung",
+    "bild": "../../img/1835246.jpg",
+    "bild_pos": "40% 60%"
+   }
+  }
+ ],
+ "bildunterschrift": "Kratzer am Auto – bekommt er das Geld zurück?\nA: Ja, dafür ist die Versicherung da.\nB: Nein, er hätte nicht selbst zahlen sollen.\n\nHattest du A oder B? Schreib's in die Kommentare – das Warum kommt per DM.\nSchick's allen mit Haftpflicht.\n\nFall 052: AG München, Urteil vom 18.11.2025, 172 C 8761/25 (rechtskräftig) · Gilt für Deutschland · Keine Rechtsberatung · Mit KI erstellt\n#haftpflicht #versicherung #deutschland #urteil"
+}
