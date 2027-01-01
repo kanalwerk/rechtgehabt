@@ -3981,7 +3981,7 @@
   },
   {
    "nr": "046",
-   "status": "geplant",
+   "status": "verwendet",
    "land": "AT",
    "bereich": "Kurioses",
    "thema": "Kurioses: Rubbellos mit dreimal 5000-Euro-Symbol – Hauptgewinn?",
@@ -4075,7 +4075,7 @@
      "lauf": "woche (Primärquelle bzw. Volltext/Pressemitteilung gelesen)"
     }
    ],
-   "verwendet_am": null,
+   "verwendet_am": "2027-01-01",
    "geplant_fuer": "2027-01-01"
   },
   {
