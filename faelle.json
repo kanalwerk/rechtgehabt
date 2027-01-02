@@ -4080,7 +4080,7 @@
   },
   {
    "nr": "047",
-   "status": "geplant",
+   "status": "verwendet",
    "land": "DE",
    "bereich": "Einkaufen und Verträge",
    "thema": "Einkaufen: Mehl statt Laptop im Paket – muss der Paketdienst zahlen?",
@@ -4171,7 +4171,7 @@
      "lauf": "woche, zweite Prüfung (Primärquelle nach dem Rendern erneut gelesen, Bogen verglichen)"
     }
    ],
-   "verwendet_am": null,
+   "verwendet_am": "2027-01-02",
    "geplant_fuer": "2027-01-02"
   },
   {
